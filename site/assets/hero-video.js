@@ -1,10 +1,9 @@
-// Homepage hero film controls: autoplay muted (unless reduced motion), pause/play, sound toggle.
+// Homepage hero film controls: autoplay muted (unless reduced motion), pause/play.
 const box = document.querySelector("[data-hero-video]");
 if (box) {
   const main = box.querySelector(".hv-main");
   const fill = box.querySelector(".hv-fill");
   const playBtn = box.querySelector(".hv-play");
-  const soundBtn = box.querySelector(".hv-sound");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const vids = [main, fill].filter(Boolean);
   let userPaused = reduce;
@@ -35,16 +34,6 @@ if (box) {
       pause();
     }
   });
-  soundBtn.addEventListener("click", () => {
-    main.muted = !main.muted;
-    soundBtn.setAttribute("aria-pressed", String(!main.muted));
-    soundBtn.setAttribute("aria-label", main.muted ? "Turn sound on" : "Turn sound off");
-    if (!main.muted && main.paused) {
-      userPaused = false;
-      play();
-    }
-  });
-
   // Pause when scrolled away, resume when back (unless the visitor paused it).
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(([e]) => {

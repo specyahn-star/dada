@@ -137,7 +137,7 @@
   // Each returns [x, y, z, rotateX, rotateY, rotateZ] for offset d (index − scroll position).
   const layouts = {
     skewed(d, u) {
-      return [d * 92 * u, -d * 62 * u, -d * 150 * u, 6, -16, 0, 9];
+      return [d * 128 * u, -d * 64 * u, -d * 190 * u, 6, -16, 0, 9];
     },
     shelf(d, u) {
       const a = Math.min(Math.abs(d), 1);
@@ -145,10 +145,10 @@
       return [x, 0, (-a * 190 - Math.max(0, Math.abs(d) - 1) * 24) * u, 0, Math.max(-58, Math.min(58, -d * 58)), 0, 8];
     },
     arc(d, u) {
-      return [d * 250 * u, (d * d * 16 - 20) * u, (-Math.abs(d) * 170 + 120) * u, 6, Math.max(-60, Math.min(60, -d * 14)), d * 3, 5];
+      return [d * 300 * u, (d * d * 12 - 10) * u, (-Math.abs(d) * 150 + 40) * u, 4, Math.max(-50, Math.min(50, -d * 12)), d * 2, 5];
     },
   };
-  const offsets = { skewed: [-120, 90], shelf: [0, 0], arc: [-60, 10] };
+  const offsets = { skewed: [-150, 70], shelf: [0, 0], arc: [0, 0] };
   let layout = "skewed";
 
   // ---------- State & render ----------
@@ -208,13 +208,15 @@
     const mobile = stageW < 760;
     const x = mobile ? 0 : -stageW * 0.13;
     const y = mobile ? -stageH * 0.2 : -stageH * 0.03;
-    const z = mobile ? 60 : 150;
+    const z = mobile ? 40 : 60;
     selected.el.style.display = "";
     const im = selected.el.querySelector("img");
     if (im && !im.src && im.dataset.src) im.src = im.dataset.src;
     selected.el.style.opacity = "1";
     selected.el.style.zIndex = "2000";
-    selected.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateX(${detailRX}deg) rotateY(${detailRY}deg) scale(${mobile ? 1.15 : 1.45})`;
+    const w = parseFloat(getComputedStyle(selected.el).width) || 300;
+    const fit = Math.min(mobile ? 1.15 : 1.45, (stageH * (mobile ? 0.5 : 0.72)) / w);
+    selected.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateX(${detailRX}deg) rotateY(${detailRY}deg) scale(${fit.toFixed(3)})`;
   }
 
   function tick() {
