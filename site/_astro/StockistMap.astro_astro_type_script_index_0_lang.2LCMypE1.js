@@ -23,7 +23,8 @@ function loadLeaflet() {
 .stockist-map-canvas .leaflet-popup-content{margin:14px 16px}
 .stockist-map-canvas .leaflet-control-zoom a{border-radius:0;color:var(--ink,#171915)}
 .stockist-map-canvas .leaflet-control-attribution{font-size:9px;background:rgba(243,242,236,.85)}
-.dada-pin{background:none;border:0}`;
+.dada-pin{background:none;border:0}
+.stockist-map-canvas .map-popup-actions a{color:var(--ink,#171915)}`;
     document.head.append(style);
     const script = document.createElement("script");
     script.src = LEAFLET_JS;
