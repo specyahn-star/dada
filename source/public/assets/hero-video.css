@@ -1,0 +1,19 @@
+/* Homepage hero film: whole frame always visible (contain), blurred copy fills the rest */
+.hero-video{background:#060d14;cursor:default}
+.hero-video video{position:absolute;inset:0;width:100%;height:100%}
+.hero-video .hv-fill{object-fit:cover;filter:blur(38px) saturate(1.2) brightness(.55);transform:scale(1.2)}
+.hero-video .hv-main{object-fit:contain;z-index:0}
+.hero-video .hero-image-top{color:#e9ecef;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.hv-controls{position:absolute;z-index:2;right:28px;bottom:29px;display:flex;gap:8px}
+.hv-btn{height:38px;min-width:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(10,16,22,.55);color:#f3f2ec;font-family:var(--mono);font-size:9px;letter-spacing:.08em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:inline-flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.hv-btn:hover,.hv-btn:focus-visible{background:var(--acid);color:var(--ink);border-color:var(--acid);outline:none}
+.hv-play{padding:0;width:38px;font-size:10px}
+.hv-ico-play,.hv-play[aria-pressed="true"] .hv-ico-pause{display:none}
+.hv-play[aria-pressed="true"] .hv-ico-play{display:inline}
+.hv-ico-on,.hv-sound[aria-pressed="true"] .hv-ico-muted{display:none}
+.hv-sound[aria-pressed="true"] .hv-ico-on{display:inline}
+.hv-sound[aria-pressed="true"]{background:var(--acid);color:var(--ink);border-color:var(--acid)}
+@media(max-width:1100px){.hv-controls{right:22px}}
+@media(max-width:800px){.hv-controls{right:15px;bottom:20px}.hv-btn{height:32px;min-width:32px;font-size:8px;padding:0 10px}.hv-play{width:32px;padding:0}}
+@media(max-width:560px){.hero-image.hero-video{height:auto;aspect-ratio:834/1112}.hv-controls{right:20px;bottom:18px}.hero-video .hv-fill{display:none}}
+.hero>*{min-width:0}
