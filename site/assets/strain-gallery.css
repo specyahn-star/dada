@@ -87,14 +87,14 @@
 .sg-info a.sg-link:hover{background:var(--paper)}
 
 /* Floating flower */
-.fl{position:absolute;left:50%;top:42%;width:var(--w);height:var(--w);margin:calc(var(--w) / -2) 0 0 calc(var(--w) / -2);transform-style:preserve-3d;cursor:pointer;will-change:transform,opacity}
+.fl{position:absolute;left:50%;top:42%;width:var(--w);height:var(--w);margin:calc(var(--w) / -2) 0 0 calc(var(--w) / -2);transform-style:preserve-3d;cursor:pointer}
 .fl:focus{outline:none}
 .strain-gallery.is-morphing .fl{transition:transform .9s cubic-bezier(.65,0,.3,1),opacity .55s}
 .strain-gallery.is-detail .fl:not(.is-selected){opacity:0!important;pointer-events:none;transition:transform .9s cubic-bezier(.65,0,.3,1),opacity .45s}
 .strain-gallery.is-detail .fl.is-selected{transition:transform 1s cubic-bezier(.5,0,.2,1)}
 .strain-gallery.is-detail.is-rotating .fl.is-selected{transition:transform .12s linear}
 .fl-body{position:absolute;inset:0;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.fl-img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%;-webkit-box-reflect:below 3px linear-gradient(transparent 68%,rgba(255,255,255,.16));filter:drop-shadow(0 26px 26px rgba(0,0,0,.55)) drop-shadow(0 4px 6px rgba(0,0,0,.35));pointer-events:none;-webkit-user-drag:none;user-select:none}
+.fl-img{display:block;image-rendering:auto;width:100%;height:100%;object-fit:contain;object-position:50% 100%;-webkit-box-reflect:below 3px linear-gradient(transparent 68%,rgba(255,255,255,.16));filter:drop-shadow(0 26px 26px rgba(0,0,0,.55)) drop-shadow(0 4px 6px rgba(0,0,0,.35));pointer-events:none;-webkit-user-drag:none;user-select:none}
 .fl--photo .fl-img{object-fit:cover;border-radius:4px}
 .fl--empty .fl-img{display:none}
 .fl-ph{position:absolute;inset:12%;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;background:var(--ink);border:1px solid rgba(255,255,255,.15);font-family:var(--display);font-size:calc(var(--w) * .13);line-height:.9;text-transform:uppercase;color:var(--acid)}

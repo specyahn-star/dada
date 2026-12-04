@@ -215,7 +215,9 @@
     selected.el.style.opacity = "1";
     selected.el.style.zIndex = "2000";
     const w = parseFloat(getComputedStyle(selected.el).width) || 300;
-    const fit = Math.min(mobile ? 1.15 : 1.45, (stageH * (mobile ? 0.5 : 0.72)) / w);
+    const nat = im && im.naturalWidth ? Math.max(im.naturalWidth, im.naturalHeight) : 1000;
+    const sharpCap = (nat * 1.1) / (w * (window.devicePixelRatio || 1));
+    const fit = Math.max(1, Math.min(mobile ? 1.15 : 1.45, (stageH * (mobile ? 0.5 : 0.72)) / w, sharpCap));
     selected.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateX(${detailRX}deg) rotateY(${detailRY}deg) scale(${fit.toFixed(3)})`;
   }
 

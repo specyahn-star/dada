@@ -75,6 +75,53 @@ def cut(path, xcut=0):
     alpha = cv2.GaussianBlur(alpha, (0, 0), 1.1)
     alpha = np.clip((alpha - 0.15) / 0.7, 0, 1)
 
+    # ---- Full-resolution cleanup: carve out backdrop seen through gaps, trim pale fringes ----
+    flab = cv2.cvtColor(src, cv2.COLOR_BGR2LAB).astype(np.float32)
+    Lf = flab[..., 0] * 100 / 255
+    cf = np.hypot(flab[..., 1] - 128 - ba, flab[..., 2] - 128 - bb)
+    bgLf = cv2.resize(bgL, (W0, H0), interpolation=cv2.INTER_LINEAR)
+    dLf = bgLf - Lf
+    Lb2 = cv2.GaussianBlur(Lf, (0, 0), 0.8)
+    mu2 = cv2.blur(Lb2, (5, 5)); sd2 = np.sqrt(np.maximum(cv2.blur(Lb2 * Lb2, (5, 5)) - mu2 * mu2, 0))
+    cs = cv2.GaussianBlur(cf, (0, 0), 1.2)
+    Lsm = cv2.GaussianBlur(Lf, (0, 0), 1.5)
+    mu3 = cv2.blur(Lsm, (7, 7)); tex = np.sqrt(np.maximum(cv2.blur(Lsm * Lsm, (7, 7)) - mu3 * mu3, 0))
+    kill = np.zeros((H0, W0), np.uint8)
+    # (a) backdrop showing through: neutral and as bright as the backdrop
+    bright = ((dLf < 4) & (cs < 6)).astype(np.uint8)
+    lblB, nB = ndi.label(bright & (alpha > 0.2))
+    if nB:
+        szB = ndi.sum(np.ones_like(lblB), lblB, range(1, nB + 1))
+        kill |= np.isin(lblB, [i + 1 for i, z in enumerate(szB) if z >= 15]).astype(np.uint8)
+    # (c) shaded backdrop seen in gaps: colourless, mid-grey, very smooth
+    gap = ((cs < 6) & (dLf > -3) & (dLf < 26) & (tex < 2.0)).astype(np.uint8)
+    gap = cv2.morphologyEx(gap, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    lblG, nG = ndi.label(gap & (alpha > 0.2))
+    if nG:
+        szG = ndi.sum(np.ones_like(lblG), lblG, range(1, nG + 1))
+        kill |= np.isin(lblG, [i + 1 for i, z in enumerate(szG) if z >= 40]).astype(np.uint8)
+    # (b) cast shadows: only in the bottom strip of each column of the flower
+    m = alpha > 0.5
+    rows = np.arange(H0)[:, None]
+    has = m.any(axis=0)
+    ymax = np.where(has, H0 - 1 - np.argmax(m[::-1], axis=0), -1)
+    eligible = (rows >= (ymax - int(0.08 * H0))[None, :]) & has[None, :]
+    shadow = eligible & (cs < 9) & (dLf < 46) & (tex < 4.5)
+    kill |= shadow.astype(np.uint8)
+    kill = cv2.dilate(kill, np.ones((5, 5), np.uint8)).astype(np.float32)
+    alpha = alpha * (1 - cv2.GaussianBlur(kill, (0, 0), 0.9))
+    core = cv2.erode((alpha > 0.5).astype(np.uint8), np.ones((9, 9), np.uint8)) > 0
+    band = (alpha > 0.01) & ~core
+    soft = np.clip((11 - dLf) / 7, 0, 1) * np.clip((10 - cf) / 6, 0, 1)
+    alpha = np.where(band, alpha * (1 - soft), alpha)
+    # drop tiny islands left behind
+    lblI, nI = ndi.label(alpha > 0.3)
+    if nI:
+        szI = ndi.sum(np.ones_like(lblI), lblI, range(1, nI + 1))
+        keepI = np.isin(lblI, [i + 1 for i, z in enumerate(szI) if z >= max(400, szI.max() * 0.01)])
+        alpha = alpha * cv2.GaussianBlur(cv2.dilate(keepI.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(np.float32), (0, 0), 1)
+    alpha = np.clip(alpha, 0, 1)
+
     if path.split('/')[-1].split('_')[0] in ('sherbanger', 'papaya-cake'):
         fl = cv2.cvtColor(src, cv2.COLOR_BGR2LAB).astype(np.float32)
         fa, fb, fL = fl[..., 1] - 128, fl[..., 2] - 128, fl[..., 0] * 100 / 255
@@ -119,6 +166,5 @@ for href, p in imgs:
         print("FAILED", slug)
         continue
     im = Image.fromarray(rgba, "RGBA")
-    im.thumbnail((720, 720), Image.LANCZOS)
-    im.save(os.path.join(out_dir, f"{slug}.webp"), "WEBP", quality=84, method=6)
+    im.save(os.path.join(out_dir, f"{slug}.webp"), "WEBP", quality=92, method=6, alpha_quality=100)
     print(slug, im.size)
