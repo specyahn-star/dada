@@ -63,6 +63,7 @@
   const info = stage.querySelector(".sg-info");
 
   const cutoutBase = new URL("./cutouts/", import.meta.url);
+  const CUTOUT_VERSION = "20261203c"; // bump when cutouts are regenerated
 
   // ---------- Data from cards ----------
   const cases = new Map(); // href -> {el, data}
@@ -93,7 +94,7 @@
     const slug = d.href.replace(/\/+$/, "").split("/").pop();
     el.innerHTML = `<div class="fl-body"><img class="fl-img" alt="" draggable="false" decoding="async"><span class="fl-tag">${esc(d.code)} · ${esc(d.name)}</span></div>`;
     const img = el.querySelector("img");
-    img.dataset.src = new URL(`${slug}.webp`, cutoutBase).href;
+    img.dataset.src = new URL(`${slug}.webp?v=${CUTOUT_VERSION}`, cutoutBase).href;
     img.addEventListener("error", () => {
       if (d.img && !el.classList.contains("fl--photo")) {
         el.classList.add("fl--photo");
@@ -117,7 +118,7 @@
         entry = { data: d, el: buildCase(d) };
         cases.set(d.href, entry);
       }
-      if (!card.hidden) next.push(entry);
+      if (!card.hidden && d.img) next.push(entry); // strains without a photo (e.g. Scotty OG) stay out of the gallery
     });
     const keepHref = items[Math.round(t)]?.data.href;
     cases.forEach((e) => {
