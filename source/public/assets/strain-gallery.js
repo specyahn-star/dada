@@ -24,7 +24,7 @@
   toggle.setAttribute("aria-label", "Archive view");
   toggle.innerHTML =
     `<button type="button" data-view="list" aria-pressed="false">${icons.list}LIST</button>` +
-    `<button type="button" data-view="gallery" aria-pressed="false">${icons.gallery}GALLERY</button>`;
+    `<button type="button" data-view="gallery" class="vt-gallery" aria-pressed="false"><span class="vt-spark" aria-hidden="true">✦</span>GALLERY VIEW<span class="vt-new" aria-hidden="true">3D</span></button>`;
   (section.querySelector(".search-sort") || section.querySelector("[data-filter-toolbar]"))?.append(toggle);
 
   // ---------- Stage ----------
@@ -45,7 +45,6 @@
     <button type="button" class="sg-nav sg-next" aria-label="Next strain">→</button>
     <div class="sg-modes" role="group" aria-label="Gallery layout">
       <button type="button" data-layout="skewed" aria-pressed="true">Skewed</button>
-      <button type="button" data-layout="wave" aria-pressed="false">Wave</button>
       <button type="button" data-layout="shelf" aria-pressed="false">Shelf</button>
       <button type="button" data-layout="arc" aria-pressed="false">Arc</button>
     </div>
@@ -53,7 +52,7 @@
     <div class="sg-info" aria-live="polite">
       <p class="sg-kicker"></p><h3></h3><p class="sg-gen"></p><div class="sg-tags"></div>
       <a class="sg-link" href="#">VIEW FULL PROFILE <span aria-hidden="true">↗</span></a>
-      <p class="sg-hint">DRAG TO TURN THE CASE · CLICK IT TO OPEN OR CLOSE</p>
+      <p class="sg-hint">DRAG TO TILT · CLICK OUTSIDE TO GO BACK</p>
     </div>`;
   grid.before(stage);
   const scene = stage.querySelector(".sg-scene");
@@ -62,6 +61,8 @@
   const focusName = stage.querySelector(".sg-focus-name");
   const focusGen = stage.querySelector(".sg-focus-gen");
   const info = stage.querySelector(".sg-info");
+
+  const cutoutBase = new URL("./cutouts/", import.meta.url);
 
   // ---------- Data from cards ----------
   const cases = new Map(); // href -> {el, data}
@@ -85,19 +86,21 @@
 
   function buildCase(d) {
     const el = document.createElement("div");
-    el.className = "jc";
+    el.className = "fl";
     el.tabIndex = -1;
     el.setAttribute("role", "button");
     el.setAttribute("aria-label", `Open ${d.name}`);
-    const bg = d.img ? `background-image:url('${d.img.replace(/'/g, "%27")}')` : "";
-    el.innerHTML = `<div class="jc-body">
-      <div class="jc-f jc-tray"></div>
-      <div class="jc-f jc-insert"><i style="${bg}"></i><b>${esc(d.name)}</b><small>${esc(d.code)}</small></div>
-      <div class="jc-disc"><div class="jc-spin"><div class="jc-da" style="${bg}"><em>${esc(d.code || "DADA")}</em></div><div class="jc-db"></div></div></div>
-      <div class="jc-f jc-lid"></div>
-      <div class="jc-f jc-spine"><span><i style="${bg}"></i><b>${esc(d.name)}</b><small>${esc(d.code)}</small></span></div>
-      <div class="jc-f jc-right"></div><div class="jc-f jc-top"></div><div class="jc-f jc-bottom"></div>
-    </div>`;
+    const slug = d.href.replace(/\/+$/, "").split("/").pop();
+    el.innerHTML = `<div class="fl-body"><img class="fl-img" alt="" draggable="false" decoding="async"><span class="fl-tag">${esc(d.code)} · ${esc(d.name)}</span></div>`;
+    const img = el.querySelector("img");
+    img.dataset.src = new URL(`${slug}.webp`, cutoutBase).href;
+    img.addEventListener("error", () => {
+      if (d.img && !el.classList.contains("fl--photo")) {
+        el.classList.add("fl--photo");
+        img.src = d.img;
+      } else el.classList.add("fl--empty");
+    });
+    if (!d.img) el.querySelector(".fl-body").insertAdjacentHTML("afterbegin", `<b class="fl-ph">${esc(d.name)}<small>${esc(d.code)}</small></b>`);
     el.style.display = "none";
     scene.append(el);
     return el;
@@ -134,26 +137,19 @@
   // Each returns [x, y, z, rotateX, rotateY, rotateZ] for offset d (index − scroll position).
   const layouts = {
     skewed(d, u) {
-      return [d * 62 * u, -d * 54 * u, -d * 110 * u, 10, -26, -2, 10];
-    },
-    wave(d, u) {
-      const s = Math.sin(d * 0.55);
-      return [(d * 58 + s * 70) * u, d * 66 * u, (-Math.abs(d) * 18 + s * 30) * u, 54, 10 + Math.cos(d * 0.55) * 12, -38 + s * 16, 11];
+      return [d * 92 * u, -d * 62 * u, -d * 150 * u, 6, -16, 0, 9];
     },
     shelf(d, u) {
-      const a = Math.min(Math.abs(d), 7);
-      const x = Math.sign(d) * (a * 34 + a * a * 2.4 + Math.max(0, Math.abs(d) - 7) * 60) * u;
-      const ry = 90 - Math.max(-62, Math.min(62, d * 11));
-      return [x, 0, (-a * a * 7 + 40) * u, 0, ry, 0, 13];
+      const a = Math.min(Math.abs(d), 1);
+      const x = Math.sign(d) * (a * 200 + Math.max(0, Math.abs(d) - 1) * 105) * u;
+      return [x, 0, (-a * 190 - Math.max(0, Math.abs(d) - 1) * 24) * u, 0, Math.max(-58, Math.min(58, -d * 58)), 0, 8];
     },
     arc(d, u) {
-      return [d * 250 * u, (d * d * 16 - 20) * u, (-Math.abs(d) * 170 + 120) * u, 8, -d * 16 - 8, d * 4 - 6, 5];
+      return [d * 250 * u, (d * d * 16 - 20) * u, (-Math.abs(d) * 170 + 120) * u, 6, Math.max(-60, Math.min(60, -d * 14)), d * 3, 5];
     },
   };
-  const offsets = { skewed: [-110, 110], wave: [-150, -190], shelf: [-40, 0], arc: [-60, 10] };
+  const offsets = { skewed: [-120, 90], shelf: [0, 0], arc: [-60, 10] };
   let layout = "skewed";
-  const rad = Math.PI / 180;
-  const facingBack = (rx, ry) => Math.cos(rx * rad) * Math.cos(ry * rad) < 0;
 
   // ---------- State & render ----------
   let t = 0, target = 0, velocity = 0, dirty = true, raf = 0;
@@ -178,13 +174,14 @@
       const [x0, y0, z, rx, ry, rz, range] = fn(d, unit);
       const [ox, oy] = offsets[layout];
       const x = x0 + ox * unit, y = y0 + oy * unit;
-      e.el.classList.toggle("is-flipped", facingBack(rx, ry));
       const ad = Math.abs(d);
       if (ad > range && !stage.classList.contains("is-morphing")) {
         e.el.style.display = "none";
         return;
       }
       e.el.style.display = "";
+      const im = e.el.querySelector("img");
+      if (im && !im.src && im.dataset.src) im.src = im.dataset.src;
       const o = Math.max(0, Math.min(1, range - ad + 0.2, d < -2 && layout === "skewed" ? 1 + (d + 2) / 3 : 1));
       e.el.style.opacity = String(o);
       e.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg)`;
@@ -213,10 +210,11 @@
     const y = mobile ? -stageH * 0.2 : -stageH * 0.03;
     const z = mobile ? 60 : 150;
     selected.el.style.display = "";
+    const im = selected.el.querySelector("img");
+    if (im && !im.src && im.dataset.src) im.src = im.dataset.src;
     selected.el.style.opacity = "1";
     selected.el.style.zIndex = "2000";
-    selected.el.classList.toggle("is-flipped", facingBack(detailRX, detailRY));
-    selected.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateX(${detailRX}deg) rotateY(${detailRY}deg)`;
+    selected.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateX(${detailRX}deg) rotateY(${detailRY}deg) scale(${mobile ? 1.15 : 1.45})`;
   }
 
   function tick() {
@@ -276,8 +274,8 @@
     if (!entry || selected) return;
     selected = entry;
     target = t = entry.index;
-    detailRX = -10;
-    detailRY = 24;
+    detailRX = 4;
+    detailRY = 18;
     const d = entry.data;
     info.querySelector(".sg-kicker").textContent = `${d.code} / ${d.collection.toUpperCase()} / ${d.format}`;
     info.querySelector("h3").textContent = d.name;
@@ -291,8 +289,8 @@
     openDetail.timer = setTimeout(() => {
       if (selected === entry) {
         entry.el.classList.add("is-open");
-        detailRY = 10;
-        detailRX = -6;
+        detailRY = -6;
+        detailRX = 0;
         placeSelected();
       }
     }, reduceMotion ? 10 : 700);
@@ -319,7 +317,7 @@
   // ---------- Input ----------
   let dragging = false, moved = 0, lastX = 0, lastY = 0, lastTime = 0, downEntry = null, pointerId = null;
   const entryFromEvent = (ev) => {
-    const el = ev.target.closest?.(".jc");
+    const el = ev.target.closest?.(".fl");
     if (!el) return null;
     for (const e of items) if (e.el === el) return e;
     return null;
@@ -350,8 +348,8 @@
       }
       if (selected) {
         stage.classList.add("is-rotating");
-        detailRY += dx * 0.45;
-        detailRX = Math.max(-70, Math.min(70, detailRX - dy * 0.35));
+        detailRY = Math.max(-40, Math.min(40, detailRY + dx * 0.35));
+        detailRX = Math.max(-25, Math.min(25, detailRX - dy * 0.25));
         placeSelected();
       } else {
         const now = performance.now();
@@ -373,7 +371,7 @@
     stage.classList.remove("is-grabbing", "is-rotating");
     if (moved <= 6) {
       if (selected) {
-        if (downEntry === selected) selected.el.classList.toggle("is-open");
+        if (downEntry !== selected) closeDetail();
       } else if (downEntry) openDetail(downEntry);
     } else if (!selected) {
       loop();
