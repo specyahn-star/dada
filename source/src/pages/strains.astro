@@ -12,4 +12,6 @@ const schema = { "@context": "https://schema.org", "@type": "CollectionPage", na
   {verificationStrains.length > 0 && <section class="section verification-section"><div class="section-heading"><div><p class="eyebrow">SOURCE-BOUND RECORDS</p><h2>IN<br />VERIFICATION.</h2></div><p class="heading-aside">These records have enough attributable evidence to preserve a named batch, but not enough grow-team facts for a complete cultivar profile. We do not fill gaps with guesses.</p></div><div class="strain-grid three-col">{verificationStrains.map((strain, index) => <StrainCard strain={strain} index={index + ordered.length} />)}</div></section>}
   <link rel="stylesheet" href="/assets/strain-gallery.css" />
   <script is:inline type="module" src="/assets/strain-gallery.js"></script>
+  <link rel="stylesheet" href="/assets/strain-loupe.css" />
+  <script is:inline type="module" src="/assets/strain-loupe.js"></script>
 </Layout>
