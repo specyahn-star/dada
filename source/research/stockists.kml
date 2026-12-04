@@ -1,0 +1,1231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Find Dada</name>
+    <description>dadaexotics.com</description>
+    <Style id="icon-1899-0288D1-nodesc-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-nodesc-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Dada Locations</name>
+      <Placemark>
+        <name>My Bud 420</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.867555,40.8399195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ConBud</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9897254,40.7187635,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Planet Nugg Weed Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.4022744,40.7524366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kaya Bliss Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0308412,40.6247701,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Stashmaster Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9293804,40.6939107,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jungle Kingdom Flower Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9493781,40.6797584,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannalicious</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9859226,40.6693364,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Silver Cannabis Company Weed Dispensary Albany</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8422634,42.6872241,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Company - Chelsea Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9993306,40.7436211,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nuna Harvest Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8392738,40.9262831,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strains For Life Powered by Indoor</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9506287,40.8268688,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Flowery Dispensary Chinatown</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.992883,40.715013,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Flowery Dispensary Queens</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8501449,40.7334433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Kings House of Fire - Westchester's Largest Cannabis Dispensary]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8781613,41.3068967,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Indoor Treez: Licensed NYC Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9912466,40.7549526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannadreams Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9860282,40.7670391,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NY Elite Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7700505,40.7622906,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Flowery</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.2359474,40.5283047,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Puro Vita | Legal Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9642465,40.6976248,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannabis Realm of New York</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7886357,41.0299826,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strain Stars Riverhead</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -72.7084044,40.92318,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Strain Stars Cannabis Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.4222263,40.7449663,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Treehouse Cannabis Dispensary & Weed Delivery - Rockland County]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9333048,41.0938794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FISHKILL CANNABIS</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.92134,41.5255971,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Catskill Mountain High Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.019458,41.9378205,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Travel Agency: A Cannabis Store - Fifth Avenue</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9779636,40.7568632,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Travel Agency: A Cannabis Store - Union Square</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9912069,40.7339286,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Travel Agency: A Cannabis Store - SoHo</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9968604,40.7251272,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Travel Agency: A Cannabis Store - Downtown Brooklyn</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9783899,40.6849635,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lighthouse Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0031288,40.7181918,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Clouditude Dispensary & Weed Delivery - Staten Island]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.146691,40.5411189,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis - Staten Island</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.1143673,40.6294167,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Terp Bros Dispensary - Astoria, Queens NY</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9079341,40.7740343,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Leafology Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7645931,41.0331722,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vereleaf Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9958484,40.7492368,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strain Stars - White Plains</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7465919,40.9926307,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Root 9 Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9094587,41.5948074,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flynnstoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -76.4849699,43.4628787,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Riverbend Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7857305,42.2486805,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bronx Joint Dispensary | Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8914534,40.8203683,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>All Good Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9434102,40.6321177,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>House of Strains Cannabis Dispensary Weed Delivery NYC</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8031481,40.7713195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Farmers Choice Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8937914,41.5280611,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lenox Hill Cannabis Co. Dispensary & Weed Delivery NYC]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9562664,40.7686442,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strain Stars White Plains</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7465919,40.9926307,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bedford Club: Recreational Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.954925,40.6869895,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brooklyn Organic Buds</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9690542,40.6798372,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mister Greens</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8119954,42.7146234,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Culture House: NYC Licensed Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9872022,40.7503211,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Company - Bay Ridge</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0247679,40.6248615,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Dispensary - Staten Island</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.1143673,40.6294167,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Greene Street Weed Dispensary And Delivery Brooklyn</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9420598,40.5999325,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Say Less</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8216026,40.8257678,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>IGNYTE - Legal Cannabis Dispensary - NYC Legal Weed Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8217055,40.7868781,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>IGNYTE - Legal Cannabis Dispensary - Brooklyn Legal Weed Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0142012,40.675996,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dankley Licensed Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7453797,40.7299644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Silk Road NYC | Legal Recreational Weed Dispensary & Fast Delivery in Jamaica Queens]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7927919,40.705944,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Le Flora - Manhattan Cannabis Store</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0066009,40.7098732,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Emerald Manhattan</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9580291,40.7764654,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Emerald</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9293919,40.6978812,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Indoor Treez: Licensed NYC Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8407613,40.6611184,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Altocanna Licensed Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0083224,40.7149331,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Elevate Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8499867,40.9093075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>High Rollers Cannabis</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.6795114,43.3362204,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Twisted Vibration Dispensary Weed Delivery</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9575982,40.7084951,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bronx Joint Dispensary Cannabis</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8914534,40.8203683,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Dispensary - Staten Island</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.1143673,40.6294167,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Le Flora - Manhattan Cannabis Store</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0066009,40.7098732,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Unit by Indoor Treez</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7220412,40.725299,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Toke Cannabis Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8825451,40.9105117,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Browncroft Budz Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -77.5475067,43.1592966,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>High Tidez Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9787572,40.5756913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Central Budz Dispensary Yonkers</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8335293,40.975616,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -77.6147914,43.1575724,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flynnstoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -77.6456204,43.2029191,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Caffiend The Bushwick Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9068523,40.6969551,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flynnstoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -76.4849699,43.4628787,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Flowery Dispensary Brooklyn</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9449021,40.7113681,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[ZenZest Weed Dispensary Nassau Long Island and Queens & Cannabis Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7018525,40.7520904,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gaea’s Garden Cannabis Micro Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8337967,40.7624263,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[KushKlub Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9881508,40.722024,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BK Exotic Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.958326,40.645181,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannavita Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9158584,40.7632375,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Flowery Dispensary Newburgh</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0889411,41.5089681,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Valley Greens</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9207458,41.2904705,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flynnstoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -76.4849699,43.4628787,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -77.6147914,43.1575724,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Flynnstoned Cannabis Company</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -77.6456204,43.2029191,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Two Buds Cannabis Dispensary New York Weed Delivery</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8507822,40.9033715,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Indoor Treez - Fashion Ave</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9901007,40.7521929,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Grams Cannabis Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9441654,40.7150491,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Mighty Lucky NYC Cannabis Dispensary & Weed Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9925756,40.7232367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Weedly NYC</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9625942,40.6352667,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sparkboro</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9384746,40.847526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Midnight Moon - A Cannabis Store</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9519899,40.8195481,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sage Seeds Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7217683,40.7426561,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Black Market Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9359362,41.7058598,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Starlife Dispensary White Plains</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7593966,41.0385947,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannabuddha Cannabis Dispensary Weed Delivery Queens NYC</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7674794,40.7658831,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OC Dispensary Brooklyn</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9571793,40.672491,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannabis Huts Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0642782,41.5226977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cannabis Huts Dispensary Poughkeepsie</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8960523,41.696063,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Vault Cannabis Dispensary - Staten Island</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0812399,40.598907,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Strong Strains Cannabis Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.087132,40.898152,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Long Island Cannabis Club</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.2973395,40.7633925,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gotham Buds</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9498967,40.8093707,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Quality Roots Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9447432,40.6864276,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Green Flower Wellness Ozone Park</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.851151,40.6749084,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Green Flower Wellness Licensed Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7004877,40.7393082,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Canna Blooms Cannabis Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.0204855,40.8290926,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hampton Premium Green</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -72.3472681,40.915788,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Toke Cannabis Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0397553,41.1080741,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chelsea Cannabis Co.</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.998833,40.7402025,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[New Metro Cannabis Dispensary & Weed Delivery NYC]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7549336,40.7492728,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[The Joint Venture Cannabis Dispensary & Express Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -72.9627693,40.8165539,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[KushKlub NYC Dispensary & Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9881508,40.722024,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lenox Hill Cannabis Dispensary & Weed Delivery Upper East Side]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9562664,40.7686442,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Carnegie Hill Cannabis Co.</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9498732,40.7799514,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Good Life Collective Cannabis Dispensary & Weed Delivery Rochester]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -77.6014975,43.1507717,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Good Life Collective Cannabis Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -78.1944697,43.0015034,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Good Life Collective Cannabis Dispensary & Weed Delivery Buffalo]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -78.8775519,42.9277817,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FlynnStoned Cannabis Company - Bay Ridge Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0247679,40.6248615,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fire Escape</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9839516,40.7259217,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>FUMI Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7411398,40.7146045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Misha's Flower Shop - Cannabis Dispensary and Weed Delivery]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9234802,40.7018446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>My Bud 420</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.867555,40.8399195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Beleaf Cannabis Dispensary & Delivery - Brooklyn]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9555982,40.6795782,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Beleaf Cannabis Dispensary & Delivery - Calverton]]></name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -72.7806884,40.9286495,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Garden Club Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9931705,40.6824563,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brown Budda New York</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -72.4498185,40.8952106,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Terminal 420 Dispensary</name>
+        <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7306761,40.6652138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

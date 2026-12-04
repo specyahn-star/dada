@@ -1,0 +1,7 @@
+_site/
+node_modules/
+source/node_modules/
+source/dist/
+source/.astro/
+.env
+.DS_Store

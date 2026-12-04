@@ -1,0 +1,36 @@
+---
+import { stockistDirections, stockistPlace, stockistLocationText, type Stockist } from "../data/catalog";
+import "../styles/stockist-map.css";
+interface Props { entries: Stockist[]; }
+const { entries } = Astro.props;
+const locations = entries.map((store, index) => ({
+  id: store.id,
+  number: index + 1,
+  name: store.name,
+  region: store.region,
+  address: store.address,
+  locationText: stockistLocationText(store),
+  menuUrl: store.menuUrl,
+  directionsUrl: stockistDirections(store),
+  placeUrl: stockistPlace(store),
+  latitude: store.latitude,
+  longitude: store.longitude,
+}));
+---
+<div class="stockist-map-panel" id="stockist-map-panel">
+  <div class="stockist-map-heading">
+    <div><p class="mono">NEW YORK / THE FULL DADA STOCKIST MAP</p><h2>FIND YOUR NEXT STOP.</h2></div>
+    <button type="button" class="map-fit-button" id="map-fit" disabled>FIT VISIBLE LOCATIONS <span aria-hidden="true">↗</span></button>
+  </div>
+  <div class="stockist-map-frame">
+    <div id="stockist-map" class="stockist-map-canvas" role="region" aria-label="Interactive map of all original Dada stockist locations" aria-busy="true" tabindex="0"></div>
+    <p class="stockist-map-status" id="map-status" role="status">Loading the stockist map…</p>
+  </div>
+  <div class="stockist-map-caption"><p>Zoom in or choose a region to explore nearby stores. Choose a numbered pin for location details and directions. Search updates the map and directory together.</p><span class="mono">LOCATIONS ≠ LIVE INVENTORY</span></div>
+  <noscript><p class="map-noscript">Enable JavaScript to explore the map. All retailer names, supplied addresses and directions are available in the directory below.</p></noscript>
+</div>
+<script id="stockist-map-data" type="application/json" set:html={JSON.stringify(locations).replaceAll("<", "\\u003c")} />
+<script>
+  import { setupStockistDirectory } from "../scripts/stockist-directory";
+  setupStockistDirectory();
+</script>

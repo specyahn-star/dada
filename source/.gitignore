@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+research/*.html
+research/asset-uploads.log
+.DS_Store
+
+__pycache__/
+research/*.log

@@ -1,0 +1,203 @@
+.stockist-map-panel {
+  margin: 0 0 38px;
+  border: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+.stockist-map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 23px 26px;
+  background: var(--ink);
+  color: var(--paper);
+}
+.stockist-map-heading p {
+  color: #a8b292;
+  font-size: 9px;
+  margin-bottom: 8px;
+}
+.stockist-map-heading h2 {
+  font-size: 36px;
+  line-height: 1;
+}
+.map-fit-button {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: transparent;
+  border: 1px solid #6a725e;
+  color: var(--paper);
+  padding: 12px 14px;
+  font-family: var(--mono);
+  font-size: 9px;
+}
+.map-fit-button:hover:not(:disabled) {
+  background: var(--acid);
+  color: var(--ink);
+  border-color: var(--acid);
+}
+.map-fit-button:disabled {
+  opacity: 0.45;
+}
+.stockist-map-frame {
+  position: relative;
+  background: #e3e7df;
+}
+.stockist-map-canvas {
+  height: 480px;
+  width: 100%;
+}
+.stockist-map-status {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 420px;
+  width: calc(100% - 40px);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 20px 23px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  box-shadow: 0 4px 25px #1719150c;
+}
+.stockist-map-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--line);
+}
+.stockist-map-caption p {
+  font-size: 11px;
+  color: #6c7560;
+  max-width: 600px;
+  line-height: 1.7;
+}
+.stockist-map-caption .mono {
+  font-size: 8px;
+  white-space: nowrap;
+  color: #6c7560;
+  align-self: center;
+}
+.map-noscript {
+  padding: 16px 24px;
+  font-size: 12px;
+}
+.stockist-map-canvas img {
+  max-width: none;
+}
+.map-popup {
+  padding: 5px 4px 10px;
+  min-width: 205px;
+  max-width: 280px;
+  color: var(--ink);
+  font-family: var(--body);
+}
+.map-popup > .mono {
+  font-size: 8px;
+  color: #677354;
+  margin: 0 0 13px;
+}
+.map-popup h3 {
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  margin: 0 0 10px;
+  font-weight: 500;
+}
+.map-popup > p:not(.mono) {
+  font-size: 12px;
+  color: #69725c;
+  line-height: 1.65;
+  margin: 0;
+}
+.map-popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #d3d4ca;
+}
+.map-popup-actions a {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.stockist-card:focus {
+  outline: 2px solid #72961b;
+  outline-offset: 7px;
+}
+.stockist-number {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #929d80;
+  margin-right: 7px;
+  background: var(--acid);
+  color: var(--ink);
+  font-size: 9px;
+}
+.show-on-map {
+  font-family: var(--mono);
+  font-size: 8px;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  padding: 5px 0;
+  background: none;
+}
+.show-on-map:disabled {
+  display: none;
+}
+@media (max-width: 700px) {
+  .stockist-map-heading {
+    padding: 20px;
+    align-items: start;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .stockist-map-heading h2 {
+    font-size: 32px;
+  }
+  .stockist-map-canvas {
+    height: 370px;
+  }
+  .stockist-map-caption {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .stockist-map-caption .mono {
+    align-self: start;
+  }
+}
+
+.stockist-source-names {
+  margin: 12px 0 4px;
+  color: #657057;
+  font-size: 10px;
+  line-height: 1.6;
+}
+.stockist-source-names summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.stockist-source-names ul {
+  margin: 8px 0 0;
+  padding-left: 15px;
+}
+.stockist-source-names li + li {
+  margin-top: 4px;
+}
+.stockist-number {
+  min-width: 25px;
+  width: auto;
+  padding: 0 3px;
+}

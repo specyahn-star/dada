@@ -1,0 +1,52 @@
+---
+import { flavors } from '../data/catalog';
+interface Props { count: number; collections?: boolean; }
+const { count, collections = true } = Astro.props;
+---
+<div class="catalog-toolbar" data-filter-toolbar>
+  <div class="search-sort"><label class="search-box"><span aria-hidden="true">⌕</span><input id="catalog-search" type="search" placeholder="Search strains, genetics, terpenes…" aria-label="Search strains, genetics and terpenes" /><kbd>/</kbd></label><label class="select-field"><span class="mono">SORT</span><select id="catalog-sort" aria-label="Sort strains"><option value="curated">Archive order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label></div>
+  <div class="filter-line"><span class="mono filter-label">FLAVOR PROFILE</span><div class="filter-buttons" role="group" aria-label="Filter by flavor"><button data-flavor-filter="all" aria-pressed="true">ALL</button>{flavors.map(f => <button data-flavor-filter={f} aria-pressed="false">{f}</button>)}</div><span id="result-count" class="mono result-count" aria-live="polite">{count} STRAINS</span></div>
+  {collections && <div class="collection-filter" role="group" aria-label="Filter by collection"><button data-collection-filter="all" aria-pressed="true">All collections</button><button data-collection-filter="exotics" aria-pressed="false">Dada Exotics</button><button data-collection-filter="daily" aria-pressed="false">Dada Daily</button></div>}
+</div>
+<p class="empty-results" hidden>No strains match that combination. <button id="clear-filters" class="text-link">Clear filters ↗</button></p>
+<noscript><p class="notice">The full archive is shown below. Enable JavaScript to use search and filters.</p></noscript>
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>('[data-catalog-item]')];
+  const search = document.querySelector<HTMLInputElement>('#catalog-search');
+  const sort = document.querySelector<HTMLSelectElement>('#catalog-sort');
+  const count = document.querySelector('#result-count');
+  const empty = document.querySelector<HTMLElement>('.empty-results');
+  const params = new URLSearchParams(window.location.search);
+  const allowedFlavors = ['GAS', 'CANDY', 'FRUIT', 'CREAM', 'FUNK', 'OG'];
+  let flavor = allowedFlavors.includes(params.get('flavor') || '') ? params.get('flavor')! : 'all';
+  let collection = ['exotics', 'daily'].includes(params.get('collection') || '') ? params.get('collection')! : 'all';
+  if (search) search.value = params.get('q') || '';
+  if (sort && ['az', 'za'].includes(params.get('sort') || '')) sort.value = params.get('sort')!;
+  document.querySelectorAll('[data-flavor-filter]').forEach(x => x.setAttribute('aria-pressed', String(x.getAttribute('data-flavor-filter') === flavor)));
+  document.querySelectorAll('[data-collection-filter]').forEach(x => x.setAttribute('aria-pressed', String(x.getAttribute('data-collection-filter') === collection)));
+  const original = [...items];
+  function update() {
+    const query = search?.value.trim().toLowerCase() || '';
+    let total = 0;
+    items.forEach(item => {
+      const match = (item.dataset.search || '').includes(query) && (flavor === 'all' || (item.dataset.flavor || '').split(' ').includes(flavor)) && (collection === 'all' || (item.dataset.collection || '').split(' ').includes(collection));
+      item.hidden = !match; if (match) total++;
+    });
+    if (count) count.textContent = `${total} ${total === 1 ? 'STRAIN' : 'STRAINS'}`;
+    if (empty) empty.hidden = total !== 0;
+    const order = sort?.value === 'curated' ? original : [...items].sort((a, b) => (a.dataset.name || '').localeCompare(b.dataset.name || '') * (sort?.value === 'za' ? -1 : 1));
+    const parent = items[0]?.parentElement; order.forEach(item => parent?.append(item));
+    const next = new URLSearchParams();
+    if (query) next.set('q', search?.value.trim() || '');
+    if (flavor !== 'all') next.set('flavor', flavor);
+    if (collection !== 'all') next.set('collection', collection);
+    if (sort?.value !== 'curated' && sort?.value) next.set('sort', sort.value);
+    window.history.replaceState(null, '', window.location.pathname + (next.size ? '?' + next.toString() : ''));
+  }
+  search?.addEventListener('input', update); sort?.addEventListener('change', update);
+  document.querySelectorAll<HTMLButtonElement>('[data-flavor-filter]').forEach(b => b.addEventListener('click', () => { flavor = b.dataset.flavorFilter || 'all'; document.querySelectorAll('[data-flavor-filter]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); update(); }));
+  document.querySelectorAll<HTMLButtonElement>('[data-collection-filter]').forEach(b => b.addEventListener('click', () => { collection = b.dataset.collectionFilter || 'all'; document.querySelectorAll('[data-collection-filter]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); update(); }));
+  document.querySelector('#clear-filters')?.addEventListener('click', () => { if (search) search.value = ''; flavor = 'all'; collection = 'all'; document.querySelectorAll('[data-flavor-filter], [data-collection-filter]').forEach(x => x.setAttribute('aria-pressed', String(x.getAttribute('data-flavor-filter') === 'all' || x.getAttribute('data-collection-filter') === 'all'))); update(); });
+  document.addEventListener('keydown', e => { if (e.key === '/' && !(e.target instanceof HTMLInputElement) && !(e.target instanceof HTMLTextAreaElement)) { e.preventDefault(); search?.focus(); } });
+  update();
+</script>

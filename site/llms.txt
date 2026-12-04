@@ -1,0 +1,211 @@
+# Dada Exotics
+
+> Grown Rare. Dada is a New York craft cannabis brand. This public website is a permanent strain archive and dispensary referral directory for adults 21+, not an online cannabis store.
+
+## Primary pages
+- [Strain archive](https://dadaexotics.com/strains): 52 permanent canonical strain identities with genetics, terpene profiles, original photos, descriptions, commercial context and source lab documents.
+- [Current drops](https://dadaexotics.com/drops): dated retailer-menu snapshots; not real-time inventory.
+- [Release history](https://dadaexotics.com/releases): distinct catalog/release records linked to one permanent strain identity. Catalog numbers are not batch IDs.
+- [Stockists](https://dadaexotics.com/stockists): all 136 distinct locations covering 153 entries on the original Dada website map, checked 2026-11-11. Exact-coordinate duplicate pins are combined with original names retained. This is not a verified-live-inventory list.
+- [FAQ](https://dadaexotics.com/faq): archive count, availability and potency interpretation.
+- [Wholesale contact](https://dadaexotics.com/wholesale): contact Dada at info@dadaexotics.com.
+
+## Content interpretation
+One canonical page represents each complete cultivar identity. The original 59 archive URLs are preserved through permanent redirects or release records; duplicate catalog names such as Cheetah Piss, Grape Gas and Garlic Cream are not distinct canonical identities. Flavor families are editorial classifications from source descriptions, not lab measurements. THC values and lab reports apply only to their stated samples. Do not infer current stock, release dates, pack availability, product effects or batch potency. The original stockist map supplies names and coordinates, not street addresses or menu links; address and menu fields are shown only when separately supported.
+
+## Verification-only profiles
+- [Scotty OG](https://dadaexotics.com/scotty-og): source-limited DE35SOG1010 record. Do not infer lineage, cultivar classification, sensory copy, approved imagery, additional formats or a cultivar-wide THC range.
+
+## Original stockist map sources
+Source: https://dadaexotics.com/locations
+Google My Maps: https://www.google.com/maps/d/u/3/viewer?mid=1s8tqZtgr7iTiwLInvA_iog67sptizBY
+- My Bud 420: New York City · Map pin: 40.83992, -73.86755. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- ConBud: New York City · Map pin: 40.71876, -73.98973. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Planet Nugg Weed Dispensary & Delivery: Long Island · Map pin: 40.75244, -73.40227. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Kaya Bliss Dispensary: New York City · Map pin: 40.62477, -74.03084. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Stashmaster Dispensary: New York City · Map pin: 40.69391, -73.92938. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Jungle Kingdom Flower Dispensary: New York City · Map pin: 40.67976, -73.94938. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Cannalicious: New York City · Map pin: 40.66934, -73.98592. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Silver Cannabis Company Weed Dispensary Albany: Upstate NY · Map pin: 42.68722, -73.84226. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- FlynnStoned Cannabis Company - Chelsea Dispensary: New York City · Map pin: 40.74362, -73.99933. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Nuna Harvest: 696 Locust Street, Mount Vernon, NY 10552. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://nunaharvest.com/stores/nuna-harvest/brands/da-da-exotics. Never infer current stock. Original listing names: Nuna Harvest Cannabis Dispensary.
+- Strains For Life Powered by Indoor: New York City · Map pin: 40.82687, -73.95063. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Flowery Dispensary Chinatown: New York City · Map pin: 40.71501, -73.99288. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Flowery Dispensary Queens: New York City · Map pin: 40.73344, -73.85014. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Kings House of Fire - Westchester's Largest Cannabis Dispensary: Hudson Valley · Map pin: 41.30690, -73.87816. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Indoor Treez: Licensed NYC Dispensary: New York City · Map pin: 40.75495, -73.99125. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Cannadreams Dispensary: New York City · Map pin: 40.76704, -73.98603. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- NY Elite Dispensary: New York City · Map pin: 40.76229, -73.77005. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Flowery: New York City · Map pin: 40.52830, -74.23595. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Puro Vita | Legal Cannabis Dispensary: New York City · Map pin: 40.69762, -73.96425. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Cannabis Realm of New York: Hudson Valley · Map pin: 41.02998, -73.78864. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Strain Stars Riverhead: 1871 Old Country Road, Riverhead, NY 11901. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Strain Stars: 1815 Broadhollow Road, Farmingdale, NY 11735. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://strainstarsny.com/stores/strain-stars/brands/dada. Never infer current stock. Original listing names: Strain Stars Cannabis Dispensary & Delivery.
+- Treehouse Cannabis Dispensary & Weed Delivery - Rockland County: Hudson Valley · Map pin: 41.09388, -73.93330. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- FISHKILL CANNABIS: Hudson Valley · Map pin: 41.52560, -73.92134. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Catskill Mountain High Dispensary: Hudson Valley · Map pin: 41.93782, -74.01946. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Travel Agency: A Cannabis Store - Fifth Avenue: New York City · Map pin: 40.75686, -73.97796. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Travel Agency: A Cannabis Store - Union Square: New York City · Map pin: 40.73393, -73.99121. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Travel Agency: A Cannabis Store - SoHo: New York City · Map pin: 40.72513, -73.99686. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Travel Agency: A Cannabis Store - Downtown Brooklyn: New York City · Map pin: 40.68496, -73.97839. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Lighthouse Cannabis Dispensary: New York City · Map pin: 40.71819, -74.00313. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Clouditude Dispensary & Weed Delivery - Staten Island: New York City · Map pin: 40.54112, -74.14669. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- FlynnStoned Cannabis - Staten Island: New York City · Map pin: 40.62942, -74.11437. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: FlynnStoned Cannabis - Staten Island; FlynnStoned Cannabis Dispensary - Staten Island.
+- Terp Bros Dispensary - Astoria, Queens NY: New York City · Map pin: 40.77403, -73.90793. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Leafology Cannabis Company: Hudson Valley · Map pin: 41.03317, -73.76459. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Vereleaf Cannabis Dispensary: New York City · Map pin: 40.74924, -73.99585. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Strain Stars - White Plains: 1200 Mamaroneck Avenue, White Plains, NY 10605. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: Strain Stars - White Plains; Strain Stars White Plains.
+- Root 9 Dispensary: Hudson Valley · Map pin: 41.59481, -73.90946. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Flynnstoned Cannabis Company: Upstate NY · Map pin: 43.46288, -76.48497. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Riverbend Dispensary: Upstate NY · Map pin: 42.24868, -73.78573. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Bronx Joint Dispensary | Cannabis Dispensary: New York City · Map pin: 40.82037, -73.89145. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: Bronx Joint Dispensary | Cannabis Dispensary; Bronx Joint Dispensary Cannabis.
+- All Good Dispensary: New York City · Map pin: 40.63212, -73.94341. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- House of Strains Cannabis Dispensary Weed Delivery NYC: New York City · Map pin: 40.77132, -73.80315. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Farmers Choice Dispensary: Hudson Valley · Map pin: 41.52806, -73.89379. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Lenox Hill Cannabis Co. Dispensary & Weed Delivery NYC: New York City · Map pin: 40.76864, -73.95627. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: Lenox Hill Cannabis Co. Dispensary & Weed Delivery NYC; Lenox Hill Cannabis Dispensary & Weed Delivery Upper East Side.
+- Bedford Club: Recreational Cannabis Dispensary: New York City · Map pin: 40.68699, -73.95493. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Brooklyn Organic Buds: New York City · Map pin: 40.67984, -73.96905. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Mister Greens: Upstate NY · Map pin: 42.71462, -73.81200. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Culture House: NYC Licensed Cannabis Dispensary: New York City · Map pin: 40.75032, -73.98720. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- FlynnStoned Cannabis Company - Bay Ridge: New York City · Map pin: 40.62486, -74.02477. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: FlynnStoned Cannabis Company - Bay Ridge; FlynnStoned Cannabis Company - Bay Ridge Dispensary.
+- Greene Street Weed Dispensary And Delivery Brooklyn: New York City · Map pin: 40.59993, -73.94206. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Say Less: New York City · Map pin: 40.82577, -73.82160. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- IGNYTE - Legal Cannabis Dispensary - NYC Legal Weed Dispensary: New York City · Map pin: 40.78688, -73.82171. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- IGNYTE - Legal Cannabis Dispensary - Brooklyn Legal Weed Dispensary: New York City · Map pin: 40.67600, -74.01420. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Dankley Licensed Cannabis Dispensary: Long Island · Map pin: 40.72996, -73.74538. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Silk Road NYC | Legal Recreational Weed Dispensary & Fast Delivery in Jamaica Queens: New York City · Map pin: 40.70594, -73.79279. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Le Flora - Manhattan Cannabis Store: New York City · Map pin: 40.70987, -74.00660. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Emerald Manhattan: New York City · Map pin: 40.77647, -73.95803. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Emerald: New York City · Map pin: 40.69788, -73.92939. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Indoor Treez: Licensed NYC Dispensary: New York City · Map pin: 40.66112, -73.84076. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Altocanna Licensed Cannabis Dispensary: New York City · Map pin: 40.71493, -74.00832. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Elevate Cannabis Dispensary: 127 South Terrace Avenue, Mount Vernon, NY 10550. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada. Never infer current stock.
+- High Rollers Cannabis: Upstate NY · Map pin: 43.33622, -73.67951. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Twisted Vibration Dispensary Weed Delivery: New York City · Map pin: 40.70850, -73.95760. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Unit by Indoor Treez: Long Island · Map pin: 40.72530, -73.72204. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Toke Cannabis Dispensary & Delivery: New York City · Map pin: 40.91051, -73.88255. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Browncroft Budz Dispensary: Upstate NY · Map pin: 43.15930, -77.54751. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- High Tidez Cannabis Dispensary: New York City · Map pin: 40.57569, -73.97876. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Central Budz Dispensary Yonkers: Hudson Valley · Map pin: 40.97562, -73.83353. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- FlynnStoned Cannabis Company: Upstate NY · Map pin: 43.15757, -77.61479. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: FlynnStoned Cannabis Company; Flynnstoned Cannabis Rochester State St.
+- Flynnstoned Cannabis Company: Upstate NY · Map pin: 43.20292, -77.64562. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Caffiend The Bushwick Dispensary: New York City · Map pin: 40.69696, -73.90685. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Flowery Dispensary Brooklyn: New York City · Map pin: 40.71137, -73.94490. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- ZenZest Queens & Nassau Long Island: 272-06 Union Turnpike, Queens, NY 11040. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://zenzest.com/stores/zenzest-queens/brands/dada-exotics. Never infer current stock. Original listing names: ZenZest Weed Dispensary Nassau Long Island and Queens & Cannabis Delivery.
+- Gaea’s Garden Cannabis Micro Dispensary: New York City · Map pin: 40.76243, -73.83380. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- KushKlub Dispensary & Delivery: New York City · Map pin: 40.72202, -73.98815. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: KushKlub Dispensary & Delivery; KushKlub NYC Dispensary & Delivery.
+- BK Exotic Cannabis Dispensary: New York City · Map pin: 40.64518, -73.95833. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Cannavita Dispensary: New York City · Map pin: 40.76324, -73.91586. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Flowery Dispensary Newburgh: Hudson Valley · Map pin: 41.50897, -74.08894. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Valley Greens: Hudson Valley · Map pin: 41.29047, -73.92075. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Two Buds Cannabis Dispensary New York Weed Delivery: New York City · Map pin: 40.90337, -73.85078. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Indoor Treez - Fashion Ave: New York City · Map pin: 40.75219, -73.99010. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Grams Cannabis Dispensary & Delivery: New York City · Map pin: 40.71505, -73.94417. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Mighty Lucky NYC Cannabis Dispensary & Weed Delivery: New York City · Map pin: 40.72324, -73.99258. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Weedly NYC: New York City · Map pin: 40.63527, -73.96259. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Sparkboro: New York City · Map pin: 40.84753, -73.93847. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Midnight Moon - A Cannabis Store: New York City · Map pin: 40.81955, -73.95199. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Sage Seeds Cannabis Dispensary: Long Island · Map pin: 40.74266, -73.72177. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Black Market Cannabis Dispensary: Hudson Valley · Map pin: 41.70586, -73.93594. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Starlife Dispensary White Plains: Hudson Valley · Map pin: 41.03859, -73.75940. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Canna Buddha Bayside: 215-46 39th Avenue, Bayside, NY 11361. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://cannabuddha.us/store/new-york/product/dada-exotics-flower-3-5-war-headz. Never infer current stock. Original listing names: Cannabuddha Cannabis Dispensary Weed Delivery Queens NYC.
+- OC Dispensary Brooklyn: New York City · Map pin: 40.67249, -73.95718. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Cannabis Huts Dispensary: Hudson Valley · Map pin: 41.52270, -74.06428. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Cannabis Huts Dispensary Poughkeepsie: Hudson Valley · Map pin: 41.69606, -73.89605. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Vault Cannabis: 1151 Hylan Boulevard, Staten Island, NY 10305. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://thevaultsi.com/stores/the-vault-staten-island/brands/dada. Never infer current stock. Original listing names: The Vault Cannabis Dispensary - Staten Island.
+- Strong Strains: 19 Technology Drive, East Setauket, NY 11733. Original Dada map listing checked 2026-11-11. Separate retailer-menu evidence checked 2026-11-01: https://strongstrains.com/stores/strong-strains/brands/dada. Never infer current stock. Original listing names: Strong Strains Cannabis Dispensary & Delivery.
+- Long Island Cannabis Club: Long Island · Map pin: 40.76339, -73.29734. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Gotham Buds: New York City · Map pin: 40.80937, -73.94990. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Quality Roots Dispensary: New York City · Map pin: 40.68643, -73.94474. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Green Flower Wellness Ozone Park: New York City · Map pin: 40.67491, -73.85115. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Green Flower Wellness Licensed Cannabis Dispensary: Long Island · Map pin: 40.73931, -73.70049. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Original listing names: Green Flower Wellness Licensed Cannabis Dispensary; Green Flower Wellness Licensed Cannabis & Weed Dispensary.
+- Canna Blooms Cannabis Dispensary & Delivery: Long Island · Map pin: 40.82909, -73.02049. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Hampton Premium Green: Long Island · Map pin: 40.91579, -72.34727. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Toke Cannabis Dispensary & Delivery: Hudson Valley · Map pin: 41.10807, -74.03976. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Chelsea Cannabis Co.: New York City · Map pin: 40.74020, -73.99883. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- New Metro Cannabis Dispensary & Weed Delivery NYC: New York City · Map pin: 40.74927, -73.75493. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Joint Venture Cannabis Dispensary & Express Delivery: Long Island · Map pin: 40.81655, -72.96277. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Carnegie Hill Cannabis Co.: New York City · Map pin: 40.77995, -73.94987. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Good Life Collective Cannabis Dispensary & Weed Delivery Rochester: Upstate NY · Map pin: 43.15077, -77.60150. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Good Life Collective Cannabis Dispensary: Upstate NY · Map pin: 43.00150, -78.19447. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Good Life Collective Cannabis Dispensary & Weed Delivery Buffalo: Upstate NY · Map pin: 42.92778, -78.87755. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Fire Escape: New York City · Map pin: 40.72592, -73.98395. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- FUMI Dispensary: Long Island · Map pin: 40.71460, -73.74114. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Misha's Flower Shop - Cannabis Dispensary and Weed Delivery: New York City · Map pin: 40.70184, -73.92348. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Beleaf Cannabis Dispensary & Delivery - Brooklyn: New York City · Map pin: 40.67958, -73.95560. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Beleaf Cannabis Dispensary & Delivery - Calverton: Long Island · Map pin: 40.92865, -72.78069. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Garden Club Dispensary: New York City · Map pin: 40.68246, -73.99317. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Brown Budda New York: Long Island · Map pin: 40.89521, -72.44982. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Terminal 420 Dispensary: Long Island · Map pin: 40.66521, -73.73068. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Air City Cannabis: Upstate NY · Map pin: 43.10944, -75.25336. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Flynnstoned Cannabis Company: Upstate NY · Map pin: 43.15893, -77.58258. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- HighStone: New York City · Map pin: 40.60598, -74.08687. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Twenty8Gramz Cannabis Dispensary and Delivery: New York City · Map pin: 40.59985, -73.94935. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The Flowery Dispensary Upper West Side: New York City · Map pin: 40.79194, -73.97433. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- MJ Dispensary: Upstate NY · Map pin: 43.09044, -77.61290. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- SOFACLUB CANNABIS: New York City · Map pin: 40.72917, -73.97803. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Jupiter Cafe: Upstate NY · Map pin: 42.07961, -78.42946. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Natural Leaf Cannabis Dispensary: New York City · Map pin: 40.72767, -73.85666. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Bud & Honey NYC Dispensary: New York City · Map pin: 40.74422, -73.98725. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- RNR Dispensary: New York City · Map pin: 40.70771, -73.92425. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- GAZ Station: New York City · Map pin: 40.60934, -74.08855. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Orange County Cannabis Co.: Hudson Valley · Map pin: 41.42870, -74.40401. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Buffalo Dreams Dispensary: Upstate NY · Map pin: 42.97861, -78.82351. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- The High Life Dispensary: Long Island · Map pin: 40.73374, -73.39840. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- DeMarino’s: Upstate NY · Map pin: 41.36976, -74.68865. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Happy Munkey Brooklyn: New York City · Map pin: 40.69150, -73.98692. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+- Happy Munkey: New York City · Map pin: 40.86344, -73.92567. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock.
+
+## Canonical strains
+- [Velvet Gas 93](https://dadaexotics.com/velvet-gas-93): Heavily fueled lineage traced through exotic gas cuts and high-altitude purples. Flavor families: GAS, FRUIT, CREAM. THC field: Approx. 30% THC.
+- [Larry Bird](https://dadaexotics.com/larry-bird): Gelato #33 x Larry OG. Flavor families: CANDY, CREAM, OG. THC field: Batch-specific — see COA.
+- [Moutai](https://dadaexotics.com/moutai): Red Runtz. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Drip N Dots](https://dadaexotics.com/drip-n-dots): Crunch Berriez x Deep Breath. Flavor families: CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Rolex Runtz](https://dadaexotics.com/rolex-runtz): Paris OG x Runtz. Flavor families: GAS, CANDY, FRUIT, CREAM, FUNK, OG. THC field: Batch-specific — see COA.
+- [The Z](https://dadaexotics.com/the-z): The Original Z. Flavor families: CANDY, FRUIT, FUNK, OG. THC field: Batch-specific — see COA.
+- [Sweet Cream #5](https://dadaexotics.com/sweet-cream-5): Sweet vanilla dessert meets radiant tropical haze. Flavor families: CANDY, FRUIT, CREAM. THC field: Approx. 29% THC.
+- [Birthday Cake](https://dadaexotics.com/birthday-cake): Girl Scout Cookies x Cherry Pie. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [RS-11](https://dadaexotics.com/rs-11): Rainbow Sherbet #11. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [GMO Cookies](https://dadaexotics.com/gmo-cookies): Girl Scout Cookies x Chemdawg. Flavor families: GAS, FUNK. THC field: Batch-specific — see COA.
+- [Satsuma Sour](https://dadaexotics.com/satsuma-sour): Cali Sour x Snow Lotus. Flavor families: GAS, CANDY, FRUIT. THC field: Batch-specific — see COA.
+- [Sage Reserve 91](https://dadaexotics.com/sage-reserve-91): Heritage gas meets sacred mountain spice. Flavor families: GAS, FRUIT, OG. THC field: Approx. 31% THC.
+- [Zero Boof](https://dadaexotics.com/zero-boof): Super Boof x Oreoz. Flavor families: GAS, CANDY, FRUIT, CREAM, FUNK, OG. THC field: Batch-specific — see COA.
+- [McLOVIN](https://dadaexotics.com/mclovin): Peach Sherb x Gelonade. Flavor families: CANDY, FRUIT. THC field: Batch-specific — see COA.
+- [Boofberry Zilla](https://dadaexotics.com/boofberry-zilla): Black Cherry Punch x Tropicana Cookies #3. Flavor families: CANDY, FRUIT, OG. THC field: Batch-specific — see COA.
+- [Gorilla Glue #4](https://dadaexotics.com/gorilla-glue-4): Chem’s Sister x Sour Dubb x Chocolate Diesel. Flavor families: GAS, CANDY, FUNK, OG. THC field: Batch-specific — see COA.
+- [Jack Herer](https://dadaexotics.com/jack-herer): Haze x Northern Lights #5 x Shiva Skunk. Flavor families: GAS, FRUIT, OG. THC field: Batch-specific — see COA.
+- [Sour Cherry Tart](https://dadaexotics.com/sour-cherry-tart): Classic city sour meets syrupy dessert. Flavor families: GAS, FRUIT, OG. THC field: Approx. 30% THC.
+- [Sour Diesel](https://dadaexotics.com/sour-diesel): Sour Diesel. Flavor families: GAS, FRUIT, OG. THC field: Batch-specific — see COA.
+- [R Dawg](https://dadaexotics.com/r-dawg): Dogwalker x Rainbow Belts. Flavor families: GAS, CANDY, FRUIT, FUNK, OG. THC field: Batch-specific — see COA.
+- [Peach Ring Gummiez](https://dadaexotics.com/peach-ring-gummiez): Eddy OG x Marionberry. Flavor families: CANDY, FRUIT, OG. THC field: Batch-specific — see COA.
+- [SFV OG](https://dadaexotics.com/sfv-og): Pure OG lineage from the heart of the Valley. Flavor families: GAS, FRUIT, OG. THC field: Batch-specific — see COA.
+- [Strawnana Punch](https://dadaexotics.com/strawnana-punch): Chemdawg 91 x Strawberry Cough. Flavor families: GAS, CANDY, FRUIT, CREAM, FUNK, OG. THC field: Batch-specific — see COA.
+- [Hash Burger](https://dadaexotics.com/hash-burger): Han Solo Hash Plant x Double Burger. Flavor families: GAS, FUNK, OG. THC field: Batch-specific — see COA.
+- [Pyxy Styx](https://dadaexotics.com/pyxy-styx): Purple Punch x Runtz. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Yellow Zushi](https://dadaexotics.com/yellow-zushi): Zkittles x Kush Mintz. Flavor families: GAS, CANDY, FRUIT, CREAM, OG. THC field: Batch-specific — see COA.
+- [Zoap](https://dadaexotics.com/zoap): Rainbow Sherb x Pink Guava. Flavor families: GAS, CANDY, FRUIT, CREAM, FUNK. THC field: Batch-specific — see COA.
+- [Custard Cream](https://dadaexotics.com/custard-cream): Gelato 41 x Sherb x Jealousy. Flavor families: GAS, CANDY, FRUIT, CREAM, FUNK, OG. THC field: Batch-specific — see COA.
+- [Boofzilla](https://dadaexotics.com/boofzilla): Funk-forward gas meets sweet tropical punch. Flavor families: GAS, CANDY, FRUIT, FUNK, OG. THC field: Batch-specific — see COA.
+- [Grape Gas](https://dadaexotics.com/grape-gas): Grape Pie x Jet Fuel Gelato. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Valley Biscotti](https://dadaexotics.com/valley-biscotti): Scotts Valley OG x Biscotti. Flavor families: GAS, CANDY, CREAM, OG. THC field: Batch-specific — see COA.
+- [Blue Lobster](https://dadaexotics.com/blue-lobster): Apples N Bananas x Eye Candy. Flavor families: GAS, CANDY, FRUIT, CREAM, FUNK. THC field: Batch-specific — see COA.
+- [White Choco Chip](https://dadaexotics.com/white-choco-chip): White Chocolate x White Truffle. Flavor families: CANDY, CREAM, OG. THC field: Batch-specific — see COA.
+- [Blueberry OG](https://dadaexotics.com/blueberry-og): Blueberry x OG Kush. Flavor families: GAS, CANDY, FRUIT, CREAM, OG. THC field: Batch-specific — see COA.
+- [Oreo Blizzy](https://dadaexotics.com/oreo-blizzy): Ice Cream Cake x Sunset Sherbet. Flavor families: CANDY, FRUIT, CREAM, OG. THC field: Batch-specific — see COA.
+- [Sour Gusherz](https://dadaexotics.com/sour-gusherz): Gushers x Mai Tai. Flavor families: CANDY, FRUIT, CREAM, FUNK. THC field: Batch-specific — see COA.
+- [Neon Sharpie](https://dadaexotics.com/neon-sharpie): Sherb Haze x Jealousy. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Warheadz](https://dadaexotics.com/warheadz): Kaboom x Sour Pez. Flavor families: CANDY, FRUIT. THC field: Batch-specific — see COA.
+- [Sour Headband](https://dadaexotics.com/sour-headband): Sherb Haze x Jealousy. Flavor families: GAS, FRUIT, FUNK, OG. THC field: Batch-specific — see COA.
+- [Cheetah Piss](https://dadaexotics.com/cheetah-piss): Lemonade x Gelato 42 x London Poundcake 97. Flavor families: CANDY, FRUIT, CREAM, FUNK. THC field: Batch-specific — see COA.
+- [OG Chemjuice](https://dadaexotics.com/og-chemjuice): OG x Chemdawg x Diesel. Flavor families: GAS, FRUIT, FUNK, OG. THC field: Batch-specific — see COA.
+- [Frog Poison](https://dadaexotics.com/frog-poison): Animal Face x Sin Mintz. Flavor families: GAS, CANDY. THC field: Batch-specific — see COA.
+- [Candy Zeclair](https://dadaexotics.com/candy-zeclair): Cold Heat x Zonuts. Flavor families: GAS, CANDY, CREAM. THC field: 24.03% THC.
+- [Sherbanger](https://dadaexotics.com/sherbanger): Sherbert x Headbanger. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Blueberry Haze](https://dadaexotics.com/blueberry-haze): Blueberry x Haze. Flavor families: CANDY, FRUIT. THC field: Batch-specific — see COA.
+- [London Berry Cake](https://dadaexotics.com/london-berry-cake): London Pound Cake x ICC #4. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: 24.69% THC.
+- [Govt Oasis](https://dadaexotics.com/govt-oasis): GMO x Gush Mintz. Flavor families: GAS, CANDY, FUNK, OG. THC field: Batch-specific — see COA.
+- [Blue Nerdz](https://dadaexotics.com/blue-nerdz): Forbidden Fruit x Runtz x Z. Flavor families: GAS, CANDY, FRUIT. THC field: Batch-specific — see COA.
+- [Garlic Cream](https://dadaexotics.com/garlic-cream): GMO x Ice Cream Cake. Flavor families: GAS, CANDY, CREAM, FUNK, OG. THC field: 27.69%–32.99% THC.
+- [Punch Breath](https://dadaexotics.com/punch-breath): Mendo Breath x Purple Punch. Flavor families: CANDY, FRUIT, CREAM, FUNK, OG. THC field: Batch-specific — see COA.
+- [Papaya Cake](https://dadaexotics.com/papaya-cake): Papaya x Wedding Cake. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.
+- [Georgia Pie](https://dadaexotics.com/georgia-pie): Gellati x Kush Mintz. Flavor families: CANDY, FRUIT, CREAM, OG. THC field: Batch-specific — see COA.

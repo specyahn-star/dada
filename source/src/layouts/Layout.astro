@@ -1,0 +1,92 @@
+---
+import '../styles/global.css';
+import '../styles/team-feedback.css';
+import { metaDescription } from '../lib/copy';
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  image?: string;
+  schema?: Record<string, any>;
+  noindex?: boolean;
+}
+const { title, description: rawDescription, canonical = Astro.url.pathname, image = '/manus-storage/campaign-a_b98e72ea.jpg', schema, noindex = false } = Astro.props;
+const description = metaDescription(rawDescription);
+const origin = 'https://dadaexotics.com';
+const url = new URL(canonical, origin).href;
+const imageUrl = new URL(image, origin).href;
+const path = Astro.url.pathname;
+const nav = [['Strains', '/strains'], ['Current drops', '/drops'], ['Collections', '/collections'], ['Stockists', '/stockists'], ['About', '/about'], ['FAQ', '/faq']];
+const organization = { '@context': 'https://schema.org', '@type': 'Organization', name: 'Dada Exotics', url: origin, logo: origin + '/manus-storage/dada-logo_57573521.png', sameAs: ['https://www.instagram.com/dadaexoticsny'] };
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f2ec" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="keywords" content="Dada Exotics, New York cannabis, strain archive, cannabis genetics, Dada Daily" />
+    <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'} />
+    <link rel="canonical" href={url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:site_name" content="Dada Exotics" />
+    <meta property="og:image" content={imageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify(organization).replaceAll('<', '\\u003c')} />
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replaceAll('<', '\\u003c')} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Dada Exotics home"><img src="/manus-storage/dada-logo_57573521.png" alt="dada" width="126" height="45" /><span>EXOTICS</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="/" class:list={{ active: path === '/' || path === '/home' }}>Home</a>
+        {nav.map(([label, href]) => <a href={href} class:list={{ active: path.startsWith(href) }}>{label}</a>)}
+      </nav>
+      <div class="header-end"><span class="mono adult-mark">21+ ONLY</span><a href="/stockists" class="header-cta">FIND DADA <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button></div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="/">Home</a>{nav.map(([label, href]) => <a href={href}>{label}</a>)}</nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <div class="footer-top"><div><p class="eyebrow">NEW YORK. THROUGH AND THROUGH.</p><h2>FOR THOSE<br />WHO KNOW.</h2></div><div class="footer-links"><a href="/strains">Explore the archive ↗</a><a href="/stockists">Find a stockist ↗</a><a href="/faq">Archive FAQ ↗</a><a href="/wholesale">Wholesale & dispensary contact ↗</a><a href="https://www.instagram.com/dadaexoticsny" target="_blank" rel="noopener noreferrer">Follow the culture ↗</a><a href="mailto:info@dadaexotics.com">info@dadaexotics.com ↗</a></div></div>
+      <div class="footer-bottom"><a class="footer-logo" href="/"><img src="/manus-storage/dada-logo_57573521.png" alt="Dada" width="180" height="64" /></a><p class="mono">© {new Date().getFullYear()} DADA EXOTICS<br />GROWN RARE. NEVER ORDINARY.</p><p class="legal">For adults 21 and over. Keep out of reach of children.<br />This site is a brand archive. No direct sales.<br />Availability varies by retailer.</p><button class="mono age-reset" type="button">21+ · AGE PREFERENCES</button></div>
+    </footer>
+    <dialog id="age-dialog" class="age-dialog" aria-labelledby="age-title"><div class="age-content"><img src="/manus-storage/dada-logo_57573521.png" alt="Dada" width="180" height="64" /><p class="eyebrow">GROWN RARE. FOR ADULTS.</p><h2 id="age-title">ARE YOU<br />21 OR OVER?</h2><p>This is an adult-use cannabis brand archive. Please confirm your age to continue.</p><div class="age-actions"><button id="age-yes" class="button button-lime">YES, I'M 21+ <span>↗</span></button><button id="age-no" class="button button-outline">NOT YET</button></div><p id="age-declined" class="age-declined" hidden>This content is for adults 21 and over. Please leave this site.</p></div></dialog>
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+      const nav = document.querySelector<HTMLElement>('#mobile-nav');
+      toggle?.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        toggle.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation');
+        if (nav) nav.hidden = open;
+      });
+      const dialog = document.querySelector<HTMLDialogElement>('#age-dialog');
+      // Content is always in the initial HTML. A visitor can choose the age preference prompt.
+      document.querySelector('.age-reset')?.addEventListener('click', () => dialog?.showModal());
+      document.querySelector('#age-yes')?.addEventListener('click', () => {
+        try { localStorage.setItem('dada-age-confirmed', 'yes'); } catch {}
+        dialog?.close();
+      });
+      document.querySelector('#age-no')?.addEventListener('click', () => {
+        const message = document.querySelector<HTMLElement>('#age-declined');
+        if (message) message.hidden = false;
+      });
+      // A non-blocking entry confirmation preserves the accessible, crawlable archive.
+      document.querySelectorAll<HTMLElement>('[data-age-confirm]').forEach(button => button.addEventListener('click', () => dialog?.showModal()));
+    </script>
+  </body>
+</html>

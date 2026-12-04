@@ -1,0 +1,15 @@
+---
+import { collectionNumber, collectionNames, type Strain } from "../data/catalog";
+interface Props { strain: Strain; index?: number; }
+const { strain: s, index = 0 } = Astro.props;
+const isVerification = s.profileStatus === "verification";
+const collectionLabel = s.collections.length ? s.collections.map((collection) => collectionNames[collection]).join(" / ") : "PROFILE IN VERIFICATION";
+const code = s.collections[0] === "daily" ? "DD" : s.collections[0] === "exotics" ? "DX" : "VR";
+---
+<article class:list={["strain-card", { "verification-card": isVerification }]} data-catalog-item data-search={`${s.name} ${s.genetics} ${s.terpenes.join(" ")} ${s.flavors.join(" ")}`.toLowerCase()} data-collection={s.collections.join(" ")} data-flavor={s.flavors.join(" ")} data-type={s.type.toLowerCase()} data-name={s.name}>
+  <a href={s.path} class:list={["card-photo", { "card-photo-verification": isVerification }]} aria-label={isVerification ? `Review the ${s.name} verification record` : `Explore ${s.name}`}>
+    {s.image ? <img src={s.image} alt={`${s.name} cannabis flower — Dada's original strain photography`} width="819" height="1024" loading={index < 3 ? "eager" : "lazy"} /> : <div class="verification-card-art"><span class="mono">DADA / GROW TEAM</span><strong>PROFILE<br />IN REVIEW</strong><span class="mono">SOURCE-BOUND<br />DETAILS ONLY</span></div>}
+    <span class="card-code mono">{isVerification ? "COA RECORD" : `${code}—${collectionNumber(s)}`}</span><span class="card-arrow" aria-hidden="true">↗</span>
+  </a>
+  <div class="card-body"><div class="card-meta mono"><span>{collectionLabel}</span><span>{isVerification ? "VERIFYING" : "FLOWER"}</span></div><h3><a href={s.path}>{s.name}</a></h3><p class="card-genetics">{isVerification ? "Grow-team profile pending; batch COA available." : s.genetics}</p>{!isVerification && <div class="flavor-tags">{s.flavors.slice(0, 3).map((flavor) => <span>{flavor}</span>)}</div>}</div>
+</article>

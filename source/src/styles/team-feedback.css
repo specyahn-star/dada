@@ -1,0 +1,224 @@
+/* November 2026 archive refinement */
+.card-photo-verification,
+.detail-photo-verification {
+  background: var(--ink);
+  color: var(--paper);
+}
+.verification-card-art,
+.verification-detail-art {
+  min-height: 100%;
+  width: 100%;
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image:
+    linear-gradient(135deg, transparent 49.8%, #506038 50%, transparent 50.2%),
+    linear-gradient(45deg, transparent 49.8%, #506038 50%, transparent 50.2%);
+  background-size: 42px 42px;
+}
+.verification-card-art strong,
+.verification-detail-art strong {
+  font-family: var(--display);
+  font-size: clamp(42px, 5vw, 78px);
+  line-height: 0.84;
+  color: var(--acid);
+}
+.verification-card-art .mono,
+.verification-detail-art .mono {
+  color: #a8b192;
+  font-size: 9px;
+}
+.detail-photo-verification {
+  min-height: 510px;
+}
+.detail-photo-verification .verification-detail-art {
+  min-height: 510px;
+  padding: 25px;
+}
+.verification-section {
+  background: #e9ebdf;
+  border-top: 1px solid var(--line);
+}
+.archive-note {
+  margin-top: 22px;
+  padding: 17px 18px;
+  border-left: 3px solid var(--acid);
+  background: #eceee3;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.stockist-card {
+  min-height: 245px;
+}
+.stockist-evidence {
+  margin-top: 2px;
+  font-size: 10px !important;
+  line-height: 1.65;
+}
+.stockist-verified {
+  margin-top: 13px;
+  font-size: 8px !important;
+  color: #778169 !important;
+}
+.stockist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 17px;
+}
+.stockist-actions .text-link {
+  font-size: 8px;
+}
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+.faq-item summary {
+  display: grid;
+  grid-template-columns: 45px 1fr 26px;
+  gap: 18px;
+  padding: 24px 0;
+  cursor: pointer;
+  list-style: none;
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary .mono {
+  color: #778169;
+  font-size: 9px;
+  padding-top: 7px;
+}
+.faq-item summary > span:last-child {
+  font-size: 24px;
+  transition: transform 0.2s;
+}
+.faq-item[open] summary > span:last-child {
+  transform: rotate(45deg);
+}
+.faq-item > p {
+  max-width: 760px;
+  margin: 0 46px 24px 63px;
+  color: #62695a;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.wholesale-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 10%;
+  padding: 70px 42px 80px;
+  background: var(--ink);
+  color: var(--paper);
+}
+.wholesale-hero h1 {
+  font-size: clamp(90px, 11vw, 175px);
+  line-height: 0.78;
+}
+.wholesale-hero .eyebrow {
+  color: #aeb79b;
+}
+.wholesale-intro {
+  align-self: end;
+}
+.wholesale-intro > p:first-child {
+  max-width: 450px;
+  font-size: 20px;
+  line-height: 1.45;
+  color: #c0c8b3;
+}
+.wholesale-intro .button {
+  margin: 30px 0 5px;
+}
+.wholesale-intro .small-note {
+  color: #9da78f;
+}
+.wholesale-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+}
+.wholesale-grid article {
+  min-height: 215px;
+  padding: 27px 28px 20px 0;
+  border-right: 1px solid var(--line);
+}
+.wholesale-grid article:not(:first-child) {
+  padding-left: 28px;
+}
+.wholesale-grid article:last-child {
+  border-right: 0;
+}
+.wholesale-grid .mono {
+  color: #7b856c;
+  font-size: 10px;
+}
+.wholesale-grid h2 {
+  font-family: var(--body);
+  font-size: 21px;
+  margin: 34px 0 8px;
+  letter-spacing: -0.03em;
+}
+.wholesale-grid p {
+  max-width: 245px;
+  font-size: 12px;
+  color: #6f7667;
+  line-height: 1.7;
+}
+.wholesale-contact {
+  margin-top: 55px;
+  padding: 36px;
+  background: var(--acid);
+}
+.wholesale-contact a {
+  display: inline-block;
+  margin: 14px 0 7px;
+  font-family: var(--display);
+  font-size: clamp(42px, 7vw, 94px);
+  line-height: 0.9;
+  border-bottom: 3px solid var(--ink);
+}
+.wholesale-contact > p:last-child {
+  font-size: 11px;
+  color: #5b653f;
+}
+@media (max-width: 800px) {
+  .wholesale-hero {
+    grid-template-columns: 1fr;
+    padding: 50px 24px;
+    gap: 45px;
+  }
+  .wholesale-grid {
+    grid-template-columns: 1fr;
+  }
+  .wholesale-grid article,
+  .wholesale-grid article:not(:first-child) {
+    min-height: 0;
+    padding: 22px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .wholesale-contact {
+    padding: 24px;
+  }
+  .faq-item summary {
+    grid-template-columns: 33px 1fr 18px;
+    gap: 10px;
+    font-size: 16px;
+  }
+  .faq-item > p {
+    margin: 0 0 20px 43px;
+    font-size: 13px;
+  }
+  .detail-photo-verification,
+  .detail-photo-verification .verification-detail-art {
+    min-height: 400px;
+  }
+}

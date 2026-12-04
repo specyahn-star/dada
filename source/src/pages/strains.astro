@@ -1,0 +1,13 @@
+---
+import Layout from "../layouts/Layout.astro";
+import CatalogFilters from "../components/CatalogFilters.astro";
+import StrainCard from "../components/StrainCard.astro";
+import { completeStrains, verificationStrains } from "../data/catalog";
+const ordered = [...completeStrains].sort((a, b) => Number(b.legacyNumber || 0) - Number(a.legacyNumber || 0));
+const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Dada permanent strain archive", url: "https://dadaexotics.com/strains", mainEntity: { "@type": "ItemList", numberOfItems: ordered.length, itemListElement: ordered.map((strain, index) => ({ "@type": "ListItem", position: index + 1, name: strain.name, url: "https://dadaexotics.com" + strain.path })) } };
+---
+<Layout title="The Strain Archive — Genetics & Flavors | Dada Exotics" description={`Explore ${ordered.length} permanent Dada strain identities. Search genetics, discover flavor profiles and read original terpene notes, photography and lab reports.`} schema={schema}>
+  <section class="page-intro"><div class="intro-top mono"><span>THE PERMANENT COLLECTION</span><span>INDEX / {ordered.length} IDENTITIES</span></div><h1>THE STRAIN<br /><span class="muted">ARCHIVE.</span></h1><div class="intro-bottom"><p>The drop moves on. The genetics stay.<br />A living library of everything Dada.</p><p class="mono">SEARCH BY NAME, LINEAGE OR TERPENE.<br />DISCOVER BY FLAVOR. NEVER BY HYPE.</p></div></section>
+  <section class="section catalog-section"><CatalogFilters count={ordered.length} /><div class="strain-grid four-col">{ordered.map((strain, index) => <StrainCard strain={strain} index={index} />)}</div><p class="archive-footnote">Flavor families are Dada editorial groupings of original aroma descriptions. Catalog numbers belong to collections, not individual batches. Availability is separate from strain identity.</p></section>
+  {verificationStrains.length > 0 && <section class="section verification-section"><div class="section-heading"><div><p class="eyebrow">SOURCE-BOUND RECORDS</p><h2>IN<br />VERIFICATION.</h2></div><p class="heading-aside">These records have enough attributable evidence to preserve a named batch, but not enough grow-team facts for a complete cultivar profile. We do not fill gaps with guesses.</p></div><div class="strain-grid three-col">{verificationStrains.map((strain, index) => <StrainCard strain={strain} index={index + ordered.length} />)}</div></section>}
+</Layout>

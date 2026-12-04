@@ -1,0 +1,3230 @@
+{
+  "failures": [],
+  "findings": [
+    {
+      "kind": "typo",
+      "original": "Chemâs Sister",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The apostrophe is visibly corrupted by character-encoding artifacts in the cultivar lineage.",
+      "replacement": "Chem’s Sister",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Han solo hash plant",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The multi-word cultivar name is incorrectly lowercased in the Hash Burger lineage; capitalize it as a proper name.",
+      "replacement": "Han Solo Hash Plant",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sour diesel",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The lineage repeats the displayed cultivar name but is incorrectly lowercased.",
+      "replacement": "Sour Diesel",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "red runtz",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The cultivar name in the Moutai lineage is incorrectly lowercased.",
+      "replacement": "Red Runtz",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "paris og x runtz",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The cultivar names in the Rolex Runtz lineage are incorrectly lowercased.",
+      "replacement": "Paris OG x Runtz",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "zkittles x kush mintz",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The cultivar names in the Yellow Zushi lineage are incorrectly lowercased.",
+      "replacement": "Zkittles x Kush Mintz",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "blueberry x haze",
+      "paths": [
+        "/strains"
+      ],
+      "reason": "The cultivar names in the Blueberry Haze lineage are incorrectly lowercased.",
+      "replacement": "Blueberry x Haze",
+      "sourceHint": "src/pages/strains.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "Discover Dada Exotics exceptional genetics and the Dada Daily line",
+      "paths": [
+        "/collections"
+      ],
+      "reason": "The brand name is possessive here and needs an apostrophe before the descriptive noun phrase.",
+      "replacement": "Discover Dada Exotics' exceptional genetics and the Dada Daily line",
+      "sourceHint": "src/pages/collections.astro — description metadata"
+    },
+    {
+      "kind": "typo",
+      "original": "Chemâs Sister x Sour Dubb x Chocolate Diesel",
+      "paths": [
+        "/collections/exotics"
+      ],
+      "reason": "The apostrophe in the cultivar name is visibly corrupted by character-encoding artifacts.",
+      "replacement": "Chem’s Sister x Sour Dubb x Chocolate Diesel",
+      "sourceHint": "src/pages/collections/exotics.astro (editableSources[1])"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Han solo hash plant x Double Burger",
+      "paths": [
+        "/collections/exotics"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased in the genetics line; capitalize its proper-name words without changing the name.",
+      "replacement": "Han Solo Hash Plant x Double Burger",
+      "sourceHint": "src/pages/collections/exotics.astro (editableSources[1])"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sour diesel",
+      "paths": [
+        "/collections/exotics"
+      ],
+      "reason": "The cultivar name is visibly lowercased in the genetics line, unlike the corresponding strain heading and other proper cultivar names.",
+      "replacement": "Sour Diesel",
+      "sourceHint": "src/pages/collections/exotics.astro (editableSources[1])"
+    },
+    {
+      "kind": "capitalization",
+      "original": "red runtz",
+      "paths": [
+        "/collections/exotics"
+      ],
+      "reason": "The cultivar name is visibly lowercased in the genetics line; capitalize the proper-name words without changing the spelling.",
+      "replacement": "Red Runtz",
+      "sourceHint": "src/pages/collections/exotics.astro (editableSources[1])"
+    },
+    {
+      "kind": "capitalization",
+      "original": "paris og x runtz",
+      "paths": [
+        "/collections/exotics"
+      ],
+      "reason": "The genetic names are visibly lowercased; capitalize the proper-name words and retain the existing cultivar spellings.",
+      "replacement": "Paris OG x Runtz",
+      "sourceHint": "src/pages/collections/exotics.astro (editableSources[1])"
+    },
+    {
+      "kind": "capitalization",
+      "original": "zkittles x kush mintz",
+      "paths": [
+        "/collections/exotics"
+      ],
+      "reason": "The genetic names are visibly lowercased; capitalize the proper-name words and retain the existing branded cultivar spelling.",
+      "replacement": "Zkittles x Kush Mintz",
+      "sourceHint": "src/pages/collections/exotics.astro (editableSources[1])"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Han solo hash plant x Double Burger",
+      "paths": [
+        "/collections/daily"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased within the genetics line; the other cultivar name in the same line is title-cased.",
+      "replacement": "Han Solo Hash Plant x Double Burger",
+      "sourceHint": "src/pages/collections/daily.astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sour diesel",
+      "paths": [
+        "/collections/daily"
+      ],
+      "reason": "The cultivar name is lowercased in the genetics line despite the page’s existing strain heading using the title-cased form “Sour Diesel.”",
+      "replacement": "Sour Diesel",
+      "sourceHint": "src/pages/collections/daily.astro"
+    },
+    {
+      "kind": "punctuation",
+      "original": "source checked November 11, 2026",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The compound modifier is hyphenated when it follows the noun it modifies in this attribution line.",
+      "replacement": "source-checked November 11, 2026",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "Retailer Dada brand menu publicly displayed multiple priced, add-to-cart Dada products.",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The original stacks “priced” and “add-to-cart” as awkward, ungrammatical modifiers; the replacement makes the evidence description grammatical and clear.",
+      "replacement": "Retailer’s Dada brand menu publicly displayed multiple Dada products with prices and add-to-cart controls.",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "Retailer Dada brand menu publicly listed priced, add-to-cart Dada pre-roll products.",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The original “priced, add-to-cart” modifier construction is ungrammatical; the replacement supplies the needed relationship between products, prices, and controls.",
+      "replacement": "Retailer’s Dada brand menu publicly listed Dada pre-roll products with prices and add-to-cart controls.",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "Retailer Dada brand menu publicly listed priced, add-to-cart Dada flower and pre-roll products.",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The original “priced, add-to-cart” modifier construction is ungrammatical; the replacement supplies the needed relationship between products, prices, and controls.",
+      "replacement": "Retailer’s Dada brand menu publicly listed Dada flower and pre-roll products with prices and add-to-cart controls.",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "Retailer Dada brand menu publicly listed multiple priced, add-to-cart Dada flower products.",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The original stacks “priced” and “add-to-cart” as awkward, ungrammatical modifiers; the replacement makes the evidence description grammatical and clear.",
+      "replacement": "Retailer’s Dada brand menu publicly listed multiple Dada flower products with prices and add-to-cart controls.",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "Retailer Dada brand menu publicly displayed multiple priced, add-to-cart Dada Exotics SKUs.",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The original “priced, add-to-cart” modifier construction is ungrammatical; the replacement supplies the needed relationship between SKUs, prices, and controls.",
+      "replacement": "Retailer’s Dada brand menu publicly displayed multiple Dada Exotics SKUs with prices and add-to-cart controls.",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "grammar",
+      "original": "the brand is on shelf at its Queens location",
+      "paths": [
+        "/stockists"
+      ],
+      "reason": "The idiomatic noun phrase requires the article “the.”",
+      "replacement": "the brand is on the shelf at its Queens location",
+      "sourceHint": "src/pages/stockists.astro"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "overrip",
+      "paths": [
+        "/velvet-gas-93"
+      ],
+      "reason": "The metadata description visibly ends mid-word and leaves the sentence incomplete.",
+      "replacement": "overripe berries.",
+      "sourceHint": "src/data/strains.json: velvet-gas-93 (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "oneâs",
+      "paths": [
+        "/velvet-gas-93"
+      ],
+      "reason": "The prose contains mojibake instead of the intended apostrophe, producing a visible character-encoding error.",
+      "replacement": "one’s",
+      "sourceHint": "src/data/strains.json: velvet-gas-93 (main profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "LARRY BIRD on the court, âLarry Birdâ in the jar â this cut of Gelato #33 (Sunset Sherbet x Thin Mint GSC) is all about balance, finesse, and sm",
+      "paths": [
+        "/larry-bird"
+      ],
+      "reason": "The metadata description is visibly truncated at ‘sm’ and contains mojibake in place of quotation marks and an em dash; the replacement restores the complete sentence using the corresponding visible profile copy.",
+      "replacement": "LARRY BIRD on the court, “Larry Bird” in the jar — this cut of Gelato #33 (Sunset Sherbet x Thin Mint GSC) is all about balance, finesse, and smooth execution.",
+      "sourceHint": "src/data/strains.json: larry-bird"
+    },
+    {
+      "kind": "punctuation",
+      "original": "LARRY BIRD on the court, âLarry Birdâ in the jar â this cut of Gelato #33 (Sunset Sherbet x Thin Mint GSC) is all about balance, finesse, and smooth execution.",
+      "paths": [
+        "/larry-bird"
+      ],
+      "reason": "Visible mojibake replaces the opening and closing quotation marks and the em dash.",
+      "replacement": "LARRY BIRD on the court, “Larry Bird” in the jar — this cut of Gelato #33 (Sunset Sherbet x Thin Mint GSC) is all about balance, finesse, and smooth execution.",
+      "sourceHint": "src/data/strains.json: larry-bird"
+    },
+    {
+      "kind": "punctuation",
+      "original": "itâs rich and dessert-like upfront",
+      "paths": [
+        "/larry-bird"
+      ],
+      "reason": "Visible mojibake replaces the apostrophe in “it’s.”",
+      "replacement": "it’s rich and dessert-like upfront",
+      "sourceHint": "src/data/strains.json: larry-bird"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "moutai is elegance distilled â bold, complex, and intoxicatingly smooth. Inspired by the legendary Chinese liquor baijiu, this Red Runtz cross exude",
+      "paths": [
+        "/moutai"
+      ],
+      "reason": "The metadata description is visibly truncated and ends with the incorrect verb form “exude”; the replacement completes it using the page’s existing opening sentence.",
+      "replacement": "moutai is elegance distilled — bold, complex, and intoxicatingly smooth. Inspired by the legendary Chinese liquor baijiu, this Red Runtz cross exudes a sweet cream and tropical lychee aroma.",
+      "sourceHint": "src/data/strains.json: moutai (description)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/moutai"
+      ],
+      "reason": "Visible character-encoding corruption renders the intended em dash as mojibake.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: moutai (description and main profile copy)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "confectionerâs",
+      "paths": [
+        "/moutai"
+      ],
+      "reason": "Visible character-encoding corruption renders the apostrophe as mojibake.",
+      "replacement": "confectioner’s",
+      "sourceHint": "src/data/strains.json: moutai (main profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Drip n dots is a candy-forward hybrid that hits as good as it sounds. The aroma opens with bursts of sweet berry, sugary cereal, and a cool, airy exha",
+      "paths": [
+        "/drip-n-dots"
+      ],
+      "reason": "The metadata description is visibly truncated at \"exha\"; the cultivar name also does not match the established capitalization used by the page title and heading.",
+      "replacement": "Drip N Dots is a candy-forward hybrid that hits as good as it sounds. The aroma opens with bursts of sweet berry, sugary cereal, and a cool, airy exhale.",
+      "sourceHint": "src/data/strains.json: drip-n-dots"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Drip n dots",
+      "paths": [
+        "/drip-n-dots"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased in visible prose; the page title and headings use \"Drip N Dots\".",
+      "replacement": "Drip N Dots",
+      "sourceHint": "src/data/strains.json: drip-n-dots"
+    },
+    {
+      "kind": "typo",
+      "original": "exhale â like",
+      "paths": [
+        "/drip-n-dots"
+      ],
+      "reason": "The visible text contains a mojibake encoding artifact where an em dash should appear.",
+      "replacement": "exhale — like",
+      "sourceHint": "src/data/strains.json: drip-n-dots"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "ROLEX RUNTZ is luxury in flower form — a perfectly balanced hybrid that shines with the creamy sweetness of Runtz layered over the gassy depth of Pa",
+      "paths": [
+        "/rolex-runtz"
+      ],
+      "reason": "The metadata description is visibly truncated mid-word and lacks the completed sentence ending present in the page copy.",
+      "replacement": "ROLEX RUNTZ is luxury in flower form — a perfectly balanced hybrid that shines with the creamy sweetness of Runtz layered over the gassy depth of Paris OG.",
+      "sourceHint": "src/data/strains.json: rolex-runtz (description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "paris og x runtz",
+      "paths": [
+        "/rolex-runtz"
+      ],
+      "reason": "The genetics label uses lowercase for proper cultivar and lineage names, unlike the correctly capitalized names in the profile prose and related genetics copy.",
+      "replacement": "Paris OG x Runtz",
+      "sourceHint": "src/data/strains.json: rolex-runtz (genetics; appears in the profile identity and GENETICS field)"
+    },
+    {
+      "kind": "typo",
+      "original": "flower form â a perfectly",
+      "paths": [
+        "/rolex-runtz"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "flower form — a perfectly",
+      "sourceHint": "src/data/strains.json: rolex-runtz (profile body copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "statement piece â polished",
+      "paths": [
+        "/rolex-runtz"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "statement piece — polished",
+      "sourceHint": "src/data/strains.json: rolex-runtz (profile body copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "The Z is a flavor-forward classic that remains timeless — bright, expressive, and unmistakably sweet. Its aroma bursts out of the jar with tropical ",
+      "paths": [
+        "/the-z"
+      ],
+      "reason": "The page description ends mid-sentence after “tropical,” leaving the metadata copy visibly truncated.",
+      "replacement": "The Z is a flavor-forward classic that remains timeless — bright, expressive, and unmistakably sweet. Its aroma bursts out of the jar with tropical candy, citrus fruit, and sugary rainbow notes.",
+      "sourceHint": "src/data/strains.json: the-z"
+    },
+    {
+      "kind": "typo",
+      "original": "Indiaca Hybrid",
+      "paths": [
+        "/the-z"
+      ],
+      "reason": "“Indiaca” is a misspelling of the strain-type term “Indica.”",
+      "replacement": "Indica Hybrid",
+      "sourceHint": "src/data/strains.json: the-z"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/the-z"
+      ],
+      "reason": "The visible profile copy contains a character-encoding artifact instead of an em dash; this occurs in the sentences beginning “The Z is a flavor-forward classic” and “The high is gentle but effective.”",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: the-z"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "This creamy indic",
+      "paths": [
+        "/sweet-cream-5"
+      ],
+      "reason": "The description metadata ends mid-word and leaves the sentence truncated; the replacement completes it using the corresponding visible profile copy.",
+      "replacement": "This creamy indica hybrid wraps your mind in a euphoric fog and melts tension from the body like warm sunlight.",
+      "sourceHint": "src/data/strains.json: sweet-cream-5 (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "This isnât just dessert, itâs the dessert cart at a private dinner.",
+      "paths": [
+        "/sweet-cream-5"
+      ],
+      "reason": "The visible sentence contains mojibake in both apostrophes and nonbreaking spaces; the comma splice is also corrected with an em dash while preserving the intended wording.",
+      "replacement": "This isn’t just dessert—it’s the dessert cart at a private dinner.",
+      "sourceHint": "src/data/strains.json: sweet-cream-5 (main profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Birthday cake is dessert without the calories — decadent, sweet, and endlessly smooth. Its Girl Scout Cookies × Cherry Pie lineage delivers a rich ",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The metadata description visibly ends mid-sentence after ‘a rich’; complete it with the corresponding profile copy and normalize the cultivar name to the existing heading.",
+      "replacement": "Birthday Cake is dessert without the calories — decadent, sweet, and endlessly smooth. Its Girl Scout Cookies × Cherry Pie lineage delivers a rich vanilla frosting aroma layered with doughy gas and a hint of fruit glaze.",
+      "sourceHint": "src/data/strains.json: birthday-cake (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The terpene name is misspelled.",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: birthday-cake (TERPENE PROFILE)"
+    },
+    {
+      "kind": "grammar",
+      "original": "indica dominant",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The compound adjective requires a hyphen.",
+      "replacement": "indica-dominant",
+      "sourceHint": "src/data/strains.json: birthday-cake (STRAIN TYPE)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Birthday cake is dessert without the calories â decadent",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The cultivar name should match the existing ‘BIRTHDAY CAKE’ heading, and the em dash is visibly mojibaked.",
+      "replacement": "Birthday Cake is dessert without the calories — decadent",
+      "sourceHint": "src/data/strains.json: birthday-cake (profile body)"
+    },
+    {
+      "kind": "typo",
+      "original": "Girl Scout Cookies Ã Cherry Pie",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The multiplication sign is visibly corrupted by character-encoding mojibake.",
+      "replacement": "Girl Scout Cookies × Cherry Pie",
+      "sourceHint": "src/data/strains.json: birthday-cake (profile body)"
+    },
+    {
+      "kind": "typo",
+      "original": "youâll",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The apostrophe is visibly corrupted by character-encoding mojibake.",
+      "replacement": "you’ll",
+      "sourceHint": "src/data/strains.json: birthday-cake (profile body)"
+    },
+    {
+      "kind": "typo",
+      "original": "indulgence â a treat",
+      "paths": [
+        "/birthday-cake"
+      ],
+      "reason": "The em dash is visibly corrupted by character-encoding mojibake.",
+      "replacement": "indulgence — a treat",
+      "sourceHint": "src/data/strains.json: birthday-cake (profile body)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "RS-11 is a creamy, sherbet-forward indulgence — soft, sweet, and delicately layered. Its aroma unfolds with dessert-like citrus and light vanilla to",
+      "paths": [
+        "/rs-11"
+      ],
+      "reason": "The metadata description ends with the dangling word ‘to’ and is visibly truncated mid-sentence.",
+      "replacement": "RS-11 is a creamy, sherbet-forward indulgence — soft, sweet, and delicately layered.",
+      "sourceHint": "src/data/strains.json: rs-11 (description)"
+    },
+    {
+      "kind": "grammar",
+      "original": "hybrid (indica dominant)",
+      "paths": [
+        "/rs-11"
+      ],
+      "reason": "‘Indica-dominant’ is a compound adjective modifying the strain type and requires a hyphen.",
+      "replacement": "hybrid (indica-dominant)",
+      "sourceHint": "src/data/strains.json: rs-11 (strain type)"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/rs-11"
+      ],
+      "reason": "The terpene name is misspelled; the standard spelling is ‘caryophyllene.’",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: rs-11 (terpene profile)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "indulgence â soft",
+      "paths": [
+        "/rs-11"
+      ],
+      "reason": "The em dash is displayed as mojibake character text rather than a readable em dash.",
+      "replacement": "indulgence — soft",
+      "sourceHint": "src/data/strains.json: rs-11 (profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/gmo-cookies"
+      ],
+      "reason": "The terpene name is misspelled.",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: gmo-cookies"
+    },
+    {
+      "kind": "capitalization",
+      "original": "gmo cookies is a deeply savory profile",
+      "paths": [
+        "/gmo-cookies"
+      ],
+      "reason": "The cultivar name begins a sentence and should match the existing heading capitalization.",
+      "replacement": "GMO Cookies is a deeply savory profile",
+      "sourceHint": "src/data/strains.json: gmo-cookies"
+    },
+    {
+      "kind": "typo",
+      "original": "profile â rich, pungent, and unmistakably bold.",
+      "paths": [
+        "/gmo-cookies"
+      ],
+      "reason": "The em dash is visibly rendered as mojibake text.",
+      "replacement": "profile — rich, pungent, and unmistakably bold.",
+      "sourceHint": "src/pages/[slug].astro"
+    },
+    {
+      "kind": "typo",
+      "original": "immersive â easing the body",
+      "paths": [
+        "/gmo-cookies"
+      ],
+      "reason": "The em dash is visibly rendered as mojibake text.",
+      "replacement": "immersive — easing the body",
+      "sourceHint": "src/pages/[slug].astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "gmo cookies is a deeply savory profile — rich, pungent, and unmistakably bold.",
+      "paths": [
+        "/gmo-cookies"
+      ],
+      "reason": "The cultivar name begins the metadata description and should match the existing heading capitalization.",
+      "replacement": "GMO Cookies is a deeply savory profile — rich, pungent, and unmistakably bold.",
+      "sourceHint": "src/data/strains.json: gmo-cookies"
+    },
+    {
+      "kind": "grammar",
+      "original": "satsuma sour a zesty explosion of citrus and gas, Satsuma Sour is a sativa hybrid that electrifies the palate and sharpens the mind.",
+      "paths": [
+        "/satsuma-sour"
+      ],
+      "reason": "The opening is missing a verb, begins with accidental lowercase capitalization, and joins two independent clauses with a comma.",
+      "replacement": "Satsuma Sour is a zesty explosion of citrus and gas. As a sativa hybrid, it electrifies the palate and sharpens the mind.",
+      "sourceHint": "src/data/strains.json: satsuma-sour; src/pages/[slug].astro"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Its aroma bursts ",
+      "paths": [
+        "/satsuma-sour"
+      ],
+      "reason": "The metadata description visibly ends mid-sentence after ‘bursts’. ",
+      "replacement": "Its aroma bursts with bright tangerine peel, sour zest, and a diesel undertone.",
+      "sourceHint": "src/data/strains.json: satsuma-sour"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/satsuma-sour"
+      ],
+      "reason": "This is visibly garbled character encoding in the main profile copy; it should render as an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: satsuma-sour; src/pages/[slug].astro"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "SAGE RESERVE 91 blends the cerebral jolt of classic NYC diesel with the sacred calm of ancient hillside Kush. A pungent herbal nose cuts through with ",
+      "paths": [
+        "/sage-reserve-91"
+      ],
+      "reason": "The metadata description ends with a dangling preposition and is visibly truncated; the replacement completes it using the page’s existing sentence copy.",
+      "replacement": "SAGE RESERVE 91 blends the cerebral jolt of classic NYC diesel with the sacred calm of ancient hillside Kush. A pungent herbal nose cuts through citrus zest, old-world incense, and chem-soaked earth.",
+      "sourceHint": "src/data/strains.json: sage-reserve-91"
+    },
+    {
+      "kind": "typo",
+      "original": "thinking personâs",
+      "paths": [
+        "/sage-reserve-91"
+      ],
+      "reason": "The apostrophe is visibly mojibaked instead of rendering as the intended typographic apostrophe.",
+      "replacement": "thinking person’s",
+      "sourceHint": "src/data/strains.json: sage-reserve-91"
+    },
+    {
+      "kind": "grammar",
+      "original": "sativa hybrid mentally expansive",
+      "paths": [
+        "/sage-reserve-91"
+      ],
+      "reason": "A punctuation break is missing between the noun phrase and its explanatory descriptors.",
+      "replacement": "sativa hybrid—mentally expansive",
+      "sourceHint": "src/data/strains.json: sage-reserve-91"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Whether youâre sparking",
+      "paths": [
+        "/sage-reserve-91"
+      ],
+      "reason": "This is a dangling, visibly truncated fragment at the end of the main profile paragraph; removing it leaves the preceding sentence complete without inventing new copy.",
+      "replacement": "",
+      "sourceHint": "src/data/strains.json: sage-reserve-91"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "the unmist",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The meta description ends mid-word, leaving the sentence visibly truncated.",
+      "replacement": "the unmistakable funk of Super Boof x Oreoz.",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The terpene name is misspelled.",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "capitalization",
+      "original": "zero boof is exactly",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The cultivar name begins a sentence and should match the existing ZERO BOOF heading capitalization.",
+      "replacement": "Zero Boof is exactly",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The visible paragraph contains mojibake instead of an em dash; replace each occurrence in the profile copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "typo",
+      "original": "Ã",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The visible genetics reference contains mojibake instead of the multiplication sign.",
+      "replacement": "×",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "typo",
+      "original": "thatâs",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The visible paragraph contains mojibake instead of a curly apostrophe.",
+      "replacement": "that’s",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "capitalization",
+      "original": "red runtz",
+      "paths": [
+        "/zero-boof"
+      ],
+      "reason": "The cultivar name in the related-strain card is incorrectly lowercased.",
+      "replacement": "Red Runtz",
+      "sourceHint": "src/data/strains.json: zero-boof"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Mclovin — Genetics & Strain Profile | Dada Exotics",
+      "paths": [
+        "/mclovin"
+      ],
+      "reason": "The page consistently styles the cultivar as McLOVIN; the metadata title uses an inconsistent capitalization.",
+      "replacement": "McLOVIN — Genetics & Strain Profile | Dada Exotics",
+      "sourceHint": "src/data/strains.json: mclovin; src/pages/[slug].astro"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "McLOVIN is a playful citrus-fruit profile — juicy, bright, and lightly sweet. Its aroma opens with ripe peach and zesty citrus layered over a smooth",
+      "paths": [
+        "/mclovin"
+      ],
+      "reason": "The metadata description is visibly truncated after “smooth,” leaving an incomplete sentence.",
+      "replacement": "McLOVIN is a playful citrus-fruit profile — juicy, bright, and lightly sweet. Its aroma opens with ripe peach and zesty citrus layered over a smooth sherbet base.",
+      "sourceHint": "src/data/strains.json: mclovin"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/mclovin"
+      ],
+      "reason": "The terpene name is misspelled.",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: mclovin"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/mclovin"
+      ],
+      "reason": "The visible prose contains mojibake in place of the intended em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: mclovin"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Mclovin — Dada Exotics",
+      "paths": [
+        "/mclovin"
+      ],
+      "reason": "The release-history record uses inconsistent capitalization for the cultivar name shown elsewhere as McLOVIN.",
+      "replacement": "McLOVIN — Dada Exotics",
+      "sourceHint": "src/data/strains.json: mclovin"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/boofberry-zilla"
+      ],
+      "reason": "The terpene name is misspelled.",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: boofberry-zilla"
+    },
+    {
+      "kind": "visible_code",
+      "original": "â",
+      "paths": [
+        "/boofberry-zilla"
+      ],
+      "reason": "The em dash is displayed as mojibake character-encoding text in the visible profile copy; replace both occurrences.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: boofberry-zilla"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "boofberry zilla is lush and fruit-heavy — juicy, vibrant, and modern in profile. Its aroma blends ripe cherry sweetness with bright citrus zest and ",
+      "paths": [
+        "/boofberry-zilla"
+      ],
+      "reason": "The metadata description visibly ends with a dangling conjunction and trailing space, making the sentence truncated.",
+      "replacement": "boofberry zilla is lush and fruit-heavy — juicy, vibrant, and modern in profile. Its aroma blends ripe cherry sweetness with bright citrus zest.",
+      "sourceHint": "src/data/strains.json: boofberry-zilla"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Gorilla Glue #4 is a legendary modern hybrid — loud, resinous, and powerfully balanced. Its aroma hits with pungent diesel, earthy pine, and sour ch",
+      "paths": [
+        "/gorilla-glue-4"
+      ],
+      "reason": "The metadata description is visibly truncated mid-word and does not form a complete sentence.",
+      "replacement": "Gorilla Glue #4 is a legendary modern hybrid — loud, resinous, and powerfully balanced. Its aroma hits with pungent diesel, earthy pine, and sour chocolate funk.",
+      "sourceHint": "src/data/strains.json: gorilla-glue-4 (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "Chemâs",
+      "paths": [
+        "/gorilla-glue-4"
+      ],
+      "reason": "The cultivar name contains mojibake from an incorrect character encoding; the apostrophe renders as visible corruption.",
+      "replacement": "Chem’s",
+      "sourceHint": "src/data/strains.json: gorilla-glue-4 (genetics)"
+    },
+    {
+      "kind": "typo",
+      "original": "caryophellene",
+      "paths": [
+        "/gorilla-glue-4"
+      ],
+      "reason": "The terpene name is misspelled.",
+      "replacement": "caryophyllene",
+      "sourceHint": "src/data/strains.json: gorilla-glue-4 (terpene profile)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/gorilla-glue-4"
+      ],
+      "reason": "The em dash is visibly corrupted by incorrect character encoding.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: gorilla-glue-4 (profile copy)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "red runtz",
+      "paths": [
+        "/gorilla-glue-4"
+      ],
+      "reason": "The cultivar name is incorrectly lowercased in the related-strain card; capitalize it as a proper cultivar name.",
+      "replacement": "Red Runtz",
+      "sourceHint": "src/data/strains.json: related strain card for Moutai"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "jack herer a legendary name for a legendary strain, Jack Herer is a sativa hybrid that embodies cerebral clarity and timeless elevation. The terp prof",
+      "paths": [
+        "/jack-herer"
+      ],
+      "reason": "The metadata opening is lowercased, grammatically malformed, and visibly truncated at ‘terp prof’.",
+      "replacement": "Jack Herer, a legendary name for a legendary strain, is a sativa hybrid that embodies cerebral clarity and timeless elevation. The terp profile is a blend of spicy pine, earthy haze, and sharp citrus — a nose that's both nostalgic and invigorating.",
+      "sourceHint": "src/data/strains.json: jack-herer"
+    },
+    {
+      "kind": "grammar",
+      "original": "jack herer a legendary name for a legendary strain, Jack Herer is",
+      "paths": [
+        "/jack-herer"
+      ],
+      "reason": "The opening sentence has an unpunctuated apposition, an unnecessary repeated subject, and an incorrectly lowercased cultivar name.",
+      "replacement": "Jack Herer, a legendary name for a legendary strain, is",
+      "sourceHint": "src/data/strains.json: jack-herer"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/jack-herer"
+      ],
+      "reason": "Visible character-encoding corruption appears where an em dash should display; this occurs in the body copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: jack-herer"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/jack-herer"
+      ],
+      "reason": "Visible character-encoding corruption appears in the contraction ‘that’s’.",
+      "replacement": "’",
+      "sourceHint": "src/data/strains.json: jack-herer"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "while the e",
+      "paths": [
+        "/sour-cherry-tart"
+      ],
+      "reason": "The page description is visibly truncated mid-word and mid-sentence; complete it with the corresponding finished sentence used in the page’s main profile copy.",
+      "replacement": "while the exhale folds into candied cherry, earthy dough, and floral spice.",
+      "sourceHint": "src/data/strains.json: sour-cherry-tart (description)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "sour diesel is East Coast legacy in its purest form â sharp, loud, and full of attitude. The nose hits with piercing fuel and lemon peel, that class",
+      "paths": [
+        "/sour-diesel"
+      ],
+      "reason": "The meta description begins with an uncapitalized cultivar name, contains mojibake in place of the em dash, and ends mid-word with a dangling clause.",
+      "replacement": "Sour Diesel is East Coast legacy in its purest form — sharp, loud, and full of attitude. The nose hits with piercing fuel and lemon peel.",
+      "sourceHint": "src/data/strains.json: sour-diesel (description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sour diesel is East Coast legacy",
+      "paths": [
+        "/sour-diesel"
+      ],
+      "reason": "A complete sentence begins with a lowercase cultivar name; normalize it to the existing heading name.",
+      "replacement": "Sour Diesel is East Coast legacy",
+      "sourceHint": "src/data/strains.json: sour-diesel (mainText/profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/sour-diesel"
+      ],
+      "reason": "Visible character-encoding corruption renders the intended em dash as mojibake in the profile copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: sour-diesel (mainText/profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "r-dawg brings together the heavy, funky gas of Dogwalker with the vibrant candy zest of Rainbow Belts — a cross that howls with character. The nose ",
+      "paths": [
+        "/r-dawg"
+      ],
+      "reason": "The metadata description ends mid-sentence after “The nose”, leaving a visibly truncated fragment.",
+      "replacement": "r-dawg brings together the heavy, funky gas of Dogwalker with the vibrant candy zest of Rainbow Belts — a cross that howls with character. The nose hits first with sharp diesel, earthy kush, and a funky musk that cannabis veterans will recognize instantly.",
+      "sourceHint": "src/data/strains.json: r-dawg (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/r-dawg"
+      ],
+      "reason": "The profile prose visibly contains a mojibake-encoded em dash; replace the malformed characters with the intended punctuation. This occurs twice in the profile copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: r-dawg (profile prose)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "a deep berry undercurre",
+      "paths": [
+        "/peach-ring-gummiez"
+      ],
+      "reason": "The visible metadata description is truncated mid-word.",
+      "replacement": "a deep berry undercurrent",
+      "sourceHint": "src/data/strains.json: peach-ring-gummiez (description); renderedPage.description"
+    },
+    {
+      "kind": "visible_code",
+      "original": "â",
+      "paths": [
+        "/peach-ring-gummiez",
+        "/peach-ring-gummiez"
+      ],
+      "reason": "The em dash is visibly rendered as mojibake encoding text in the profile copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: peach-ring-gummiez (profile copy); renderedPage.mainText and renderedPage.allBodyText"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "cool mentho",
+      "paths": [
+        "/sfv-og"
+      ],
+      "reason": "The metadata description ends mid-word, leaving the sentence visibly truncated.",
+      "replacement": "cool menthol.",
+      "sourceHint": "src/data/strains.json: sfv-og"
+    },
+    {
+      "kind": "typo",
+      "original": "Itâs",
+      "paths": [
+        "/sfv-og",
+        "/releases/catalog-sfv-og"
+      ],
+      "reason": "The visible text contains mojibake in place of the apostrophe, producing an incorrect rendered word.",
+      "replacement": "It’s",
+      "sourceHint": "src/data/strains.json: sfv-og"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "smooth-smoking",
+      "paths": [
+        "/sfv-og"
+      ],
+      "reason": "The main profile sentence ends abruptly after a hyphenated modifier and is visibly incomplete.",
+      "replacement": "smooth-smoking experience.",
+      "sourceHint": "src/data/strains.json: sfv-og"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Strawnana punch is nostalgia in a jar â creamy, fruity, and uplifting all at once. The nose is unmistakable: fresh-picked strawberries drizzled with",
+      "paths": [
+        "/strawnana-punch"
+      ],
+      "reason": "The metadata description visibly ends mid-sentence after ‘drizzled with’; the replacement completes the sentence and matches the existing cultivar heading capitalization.",
+      "replacement": "Strawnana Punch is nostalgia in a jar — creamy, fruity, and uplifting all at once. The nose is unmistakable: fresh-picked strawberries drizzled with sweet cream.",
+      "sourceHint": "src/data/strains.json: strawnana-punch (description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Strawnana punch is nostalgia in a jar â creamy, fruity, and uplifting all at once.",
+      "paths": [
+        "/strawnana-punch"
+      ],
+      "reason": "The cultivar name in prose should match the existing heading name ‘Strawnana Punch’. The visible â sequence is also corrected to the intended em dash.",
+      "replacement": "Strawnana Punch is nostalgia in a jar — creamy, fruity, and uplifting all at once.",
+      "sourceHint": "src/data/strains.json: strawnana-punch; src/pages/[slug].astro"
+    },
+    {
+      "kind": "punctuation",
+      "original": "fresh-picked strawberries drizzled with sweet cream, rounded out by a subtle chem funk",
+      "paths": [
+        "/strawnana-punch"
+      ],
+      "reason": "No correction needed.",
+      "replacement": "fresh-picked strawberries drizzled with sweet cream, rounded out by a subtle chem funk",
+      "sourceHint": "src/data/strains.json: strawnana-punch"
+    },
+    {
+      "kind": "punctuation",
+      "original": "The high is bright and happy â an immediate rush of euphoria",
+      "paths": [
+        "/strawnana-punch"
+      ],
+      "reason": "The visible â sequence is mojibake and should be rendered as an em dash.",
+      "replacement": "The high is bright and happy — an immediate rush of euphoria",
+      "sourceHint": "src/data/strains.json: strawnana-punch (profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/hash-burger"
+      ],
+      "reason": "The visible copy contains mojibake instead of the intended em dash; this occurs in the profile paragraph in both mainText and allBodyText.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: hash-burger"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "over a hashy",
+      "paths": [
+        "/hash-burger"
+      ],
+      "reason": "The metadata description ends mid-phrase and lacks the completing noun and sentence punctuation.",
+      "replacement": "over a hashy base.",
+      "sourceHint": "src/data/strains.json: hash-burger"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "pyxy styx is a confectionary dream â marrying the grape soda syrup of Purple Punch with the rainbow candy explosion of Runtz. The aroma is a head-tu",
+      "paths": [
+        "/pyxy-styx"
+      ],
+      "reason": "The metadata description is lowercase at the start and visibly truncated mid-word; the replacement restores the complete sentence using the corresponding visible profile copy.",
+      "replacement": "Pyxy Styx is a confectionary dream — marrying the grape soda syrup of Purple Punch with the rainbow candy explosion of Runtz. The aroma is a head-turner.",
+      "sourceHint": "src/data/strains.json: pyxy-styx (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/pyxy-styx"
+      ],
+      "reason": "The rendered copy contains a mojibake encoding artifact instead of an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: pyxy-styx (profile copy)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "pyxy styx is a confectionary dream",
+      "paths": [
+        "/pyxy-styx"
+      ],
+      "reason": "The sentence begins with the branded cultivar name, which should use its established capitalization.",
+      "replacement": "Pyxy Styx is a confectionary dream",
+      "sourceHint": "src/data/strains.json: pyxy-styx (profile copy)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "indica Hybrid",
+      "paths": [
+        "/yellow-zushi"
+      ],
+      "reason": "The strain-type value has an inconsistent internal capitalization; the category should use title case for Indica and lowercase for the descriptive term hybrid.",
+      "replacement": "Indica hybrid",
+      "sourceHint": "src/data/strains.json: yellow-zushi (rendered mainText/allBodyText strain-type value)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/yellow-zushi"
+      ],
+      "reason": "This is mojibake for an em dash and is visibly rendered in the profile copy twice.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: yellow-zushi (description/profile prose; rendered mainText/allBodyText)"
+    },
+    {
+      "kind": "typo",
+      "original": "Hybrid (ibalance)",
+      "paths": [
+        "/zoap"
+      ],
+      "reason": "The strain-type label contains the malformed word ‘ibalance’; ‘balanced’ is the grammatical and semantic correction.",
+      "replacement": "Hybrid (balanced)",
+      "sourceHint": "src/data/strains.json: zoap"
+    },
+    {
+      "kind": "visible_code",
+      "original": "â",
+      "paths": [
+        "/zoap"
+      ],
+      "reason": "This is a mojibake character-encoding artifact rendered visibly in the profile prose; it should display as an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: zoap"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/custard-cream"
+      ],
+      "reason": "The em dash is displayed as mojibake (UTF-8 bytes rendered as text) in the profile copy; replace all four occurrences in this paragraph with a proper em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: custard-cream"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Boofzilla is a terp monster: a collision of Super Boof’s candy-coated citrus and Hash Burger’s unapologetic funky gas. The nose hits with orange zest,",
+      "paths": [
+        "/boofzilla"
+      ],
+      "reason": "The metadata description ends with a comma, leaving the final sentence visibly truncated and grammatically incomplete.",
+      "replacement": "Boofzilla is a terp monster: a collision of Super Boof’s candy-coated citrus and Hash Burger’s unapologetic funky gas. The nose hits with orange zest.",
+      "sourceHint": "src/data/strains.json: boofzilla"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "It hits the senses with ripe concord grapes, ",
+      "paths": [
+        "/grape-gas"
+      ],
+      "reason": "The metadata description ends after a comma, leaving an incomplete list and trailing whitespace.",
+      "replacement": "It hits the senses with ripe concord grapes.",
+      "sourceHint": "src/data/strains.json: grape-gas (description)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "The nose is unmistakable: buttery biscotti,",
+      "paths": [
+        "/valley-biscotti"
+      ],
+      "reason": "The metadata description ends after a comma, leaving the sentence visibly truncated; the replacement restores the complete sentence already present in the page’s profile copy.",
+      "replacement": "The nose is unmistakable: buttery biscotti, toasted nuts, and sweet cream layered over classic OG earth and fuel.",
+      "sourceHint": "src/data/strains.json: valley-biscotti (description)"
+    },
+    {
+      "kind": "typo",
+      "original": " â ",
+      "paths": [
+        "/valley-biscotti"
+      ],
+      "reason": "This is visible mojibake where an em dash should appear in the profile prose; the same encoding defect occurs at each displayed dash in that paragraph.",
+      "replacement": " — ",
+      "sourceHint": "src/data/strains.json: valley-biscotti (profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "The aroma opens with candy-coated gas and fin",
+      "paths": [
+        "/blue-lobster"
+      ],
+      "reason": "The metadata description is visibly truncated at “fin”; this restores a complete sentence using the page’s existing profile copy.",
+      "replacement": "The aroma opens with candy-coated gas and finishes with a swirl of tropical sweetness.",
+      "sourceHint": "src/pages/[slug].astro; src/data/strains.json: blue-lobster"
+    },
+    {
+      "kind": "grammar",
+      "original": "Hybrid (indica dominant)",
+      "paths": [
+        "/blue-lobster"
+      ],
+      "reason": "The two-word modifier before the implied noun should be hyphenated.",
+      "replacement": "Hybrid (indica-dominant)",
+      "sourceHint": "src/data/strains.json: blue-lobster"
+    },
+    {
+      "kind": "capitalization",
+      "original": "White choco chiP",
+      "paths": [
+        "/white-choco-chip"
+      ],
+      "reason": "The cultivar name is inconsistently capitalized in visible prose and metadata; match the existing heading name.",
+      "replacement": "White Choco Chip",
+      "sourceHint": "src/data/strains.json: white-choco-chip"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "sweet cr",
+      "paths": [
+        "/white-choco-chip"
+      ],
+      "reason": "The visible meta description ends mid-word, leaving a truncated sentence.",
+      "replacement": "sweet cream.",
+      "sourceHint": "src/data/strains.json: white-choco-chip"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/white-choco-chip"
+      ],
+      "reason": "This visible character sequence is mojibake for an em dash and displays as corrupted text.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: white-choco-chip"
+    },
+    {
+      "kind": "grammar",
+      "original": "Hybrid (indica dominant)",
+      "paths": [
+        "/white-choco-chip"
+      ],
+      "reason": "The compound adjective modifying “Hybrid” requires a hyphen.",
+      "replacement": "Hybrid (indica-dominant)",
+      "sourceHint": "src/data/strains.json: white-choco-chip"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "blueberry og is a rich, nostalgic indica-leaning hybrid â smooth, fruity, and deeply relaxing. Its aroma blends ripe blueberry, sweet earth, and sub",
+      "paths": [
+        "/blueberry-og"
+      ],
+      "reason": "The metadata description is truncated at ‘sub’; the visible mojibake dash is also corrected, and the sentence is completed using the page’s existing profile copy.",
+      "replacement": "Blueberry OG is a rich, nostalgic indica-leaning hybrid — smooth, fruity, and deeply relaxing. Its aroma blends ripe blueberry, sweet earth, and subtle pine with a soft kushy finish.",
+      "sourceHint": "src/data/strains.json: blueberry-og (description), rendered metadata"
+    },
+    {
+      "kind": "capitalization",
+      "original": "blueberry og is a rich, nostalgic indica-leaning hybrid â smooth, fruity, and deeply relaxing.",
+      "paths": [
+        "/blueberry-og"
+      ],
+      "reason": "The strain name begins a sentence and should use the established proper capitalization ‘Blueberry OG’; the encoded dash is restored to an em dash.",
+      "replacement": "Blueberry OG is a rich, nostalgic indica-leaning hybrid — smooth, fruity, and deeply relaxing.",
+      "sourceHint": "src/data/strains.json: blueberry-og (profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/blueberry-og"
+      ],
+      "reason": "This visible text contains mojibake instead of the intended em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: blueberry-og (profile copy)"
+    },
+    {
+      "kind": "grammar",
+      "original": "Hybrid (indica dominant)",
+      "paths": [
+        "/blueberry-og"
+      ],
+      "reason": "‘Indica-dominant’ is a compound modifier and needs a hyphen in this parenthetical label.",
+      "replacement": "Hybrid (indica-dominant)",
+      "sourceHint": "src/data/strains.json: blueberry-og (strain type)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "Heavily-fueled lineage traced through exotic gas cuts and high-altitude purples",
+      "paths": [
+        "/blueberry-og"
+      ],
+      "reason": "An adverb ending in -ly should not be hyphenated with the following participle in this phrase.",
+      "replacement": "Heavily fueled lineage traced through exotic gas cuts and high-altitude purples",
+      "sourceHint": "src/data/strains.json: related strain card DX—01"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "with a faint ",
+      "paths": [
+        "/oreo-blizzy"
+      ],
+      "reason": "The page description ends mid-sentence and is visibly truncated; the completed wording matches the page’s profile copy.",
+      "replacement": "with a faint citrus lift.",
+      "sourceHint": "src/data/strains.json: oreo-blizzy (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/oreo-blizzy",
+        "/oreo-blizzy"
+      ],
+      "reason": "The em dash is displayed as mojibake from an encoding error in the profile sentence.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: oreo-blizzy (main profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Sour gusherz is a bright, candy-forward hybrid that leans playful yet composed — vivid, expressive, and softly tropical. Its aroma opens with sweet ",
+      "paths": [
+        "/sour-gusherz"
+      ],
+      "reason": "The metadata description visibly ends mid-sentence after ‘sweet’; complete it with the corresponding full sentence already present in the page profile, and normalize the cultivar name capitalization.",
+      "replacement": "Sour Gusherz is a bright, candy-forward hybrid that leans playful yet composed — vivid, expressive, and softly tropical. Its aroma opens with sweet citrus and tangy fruit chews, layered over a subtle creamy funk that adds depth.",
+      "sourceHint": "src/data/strains.json: sour-gusherz; src/pages/[slug].astro"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Sour gusherz",
+      "paths": [
+        "/sour-gusherz"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased in the metadata and profile prose; match the existing heading and title spelling.",
+      "replacement": "Sour Gusherz",
+      "sourceHint": "src/data/strains.json: sour-gusherz; src/pages/[slug].astro"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/sour-gusherz"
+      ],
+      "reason": "This is mojibake for an em dash and appears visibly in the profile prose, producing corrupted punctuation.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: sour-gusherz; src/pages/[slug].astro"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Neon Sharpie a vibrant sativa-leaning hybrid built for clarity, flavor, and lift — a sharp collision of bright sherbet sweetness and smooth, modern ",
+      "paths": [
+        "/neon-sharpie"
+      ],
+      "reason": "The metadata description is missing the verb ‘is’ and is visibly truncated after ‘modern’.",
+      "replacement": "Neon Sharpie is a vibrant sativa-leaning hybrid built for clarity, flavor, and lift — a sharp collision of bright sherbet sweetness and smooth, modern gas.",
+      "sourceHint": "src/data/strains.json: neon-sharpie"
+    },
+    {
+      "kind": "grammar",
+      "original": "Neon Sharpie a vibrant sativa-leaning hybrid built for clarity, flavor, and lift",
+      "paths": [
+        "/neon-sharpie"
+      ],
+      "reason": "The opening sentence is missing the linking verb ‘is’.",
+      "replacement": "Neon Sharpie is a vibrant sativa-leaning hybrid built for clarity, flavor, and lift",
+      "sourceHint": "src/data/strains.json: neon-sharpie"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/neon-sharpie"
+      ],
+      "reason": "The visible em dashes are rendered as mojibake characters rather than a readable em dash; replace each occurrence in the profile copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: neon-sharpie"
+    },
+    {
+      "kind": "typo",
+      "original": "Neon Marker is for those who want their flower loud but polished",
+      "paths": [
+        "/neon-sharpie"
+      ],
+      "reason": "The prose switches to ‘Neon Marker’, which does not match this page’s cultivar heading, ‘Neon Sharpie’.",
+      "replacement": "Neon Sharpie is for those who want their flower loud but polished",
+      "sourceHint": "src/data/strains.json: neon-sharpie"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "warheadz is a candy-inspired, sativa-dominant hybrid known for its intensely sour citrus flavor and energizing effects. Bred by Nerd Genetics, it deli",
+      "paths": [
+        "/warheadz"
+      ],
+      "reason": "The metadata description is visibly truncated mid-word and ends as an incomplete sentence; the replacement completes it using the full visible profile copy.",
+      "replacement": "warheadz is a candy-inspired, sativa-dominant hybrid known for its intensely sour citrus flavor and energizing effects. Bred by Nerd Genetics, it delivers a heady, euphoric cerebral burst that boosts mood without causing paranoia.",
+      "sourceHint": "src/data/strains.json: warheadz"
+    },
+    {
+      "kind": "grammar",
+      "original": "Hybrid (sativa dominant)",
+      "paths": [
+        "/warheadz"
+      ],
+      "reason": "The compound modifier should be hyphenated when it describes the hybrid type.",
+      "replacement": "Hybrid (sativa-dominant)",
+      "sourceHint": "src/data/strains.json: warheadz"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "a lingeri",
+      "paths": [
+        "/sour-headband"
+      ],
+      "reason": "The metadata description is visibly truncated mid-word and does not form a complete sentence.",
+      "replacement": "a lingering earthy funk",
+      "sourceHint": "src/data/strains.json: sour-headband (description)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "profile â sharp",
+      "paths": [
+        "/sour-headband"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "profile — sharp",
+      "sourceHint": "src/data/strains.json: sour-headband (profile copy)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "focused â providing",
+      "paths": [
+        "/sour-headband"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "focused — providing",
+      "sourceHint": "src/data/strains.json: sour-headband (profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Cheetah Piss is an expressive, citrus-forward standout: sharp, creamy, and unmistakably unique. Its aroma bursts with lemon zest and sweet cream layer",
+      "paths": [
+        "/cheetah-piss"
+      ],
+      "reason": "The metadata description ends mid-phrase at \"layer\", leaving the sentence incomplete.",
+      "replacement": "Cheetah Piss is an expressive, citrus-forward standout: sharp, creamy, and unmistakably unique. Its aroma bursts with lemon zest and sweet cream layered over a musky funk.",
+      "sourceHint": "src/data/strains.json: cheetah-piss"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "OG Chemjuice is a sharp, fuel-driven profile that remains clean and classic — bold, crisp, and unmistakably OG. Its aroma cuts through with citrus p",
+      "paths": [
+        "/og-chemjuice"
+      ],
+      "reason": "The metadata description ends mid-word at ‘citrus p’, leaving a visibly truncated sentence.",
+      "replacement": "OG Chemjuice is a sharp, fuel-driven profile that remains clean and classic — bold, crisp, and unmistakably OG. Its aroma cuts through with citrus peel and diesel notes.",
+      "sourceHint": "src/data/strains.json: og-chemjuice (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "classic â bold",
+      "paths": [
+        "/og-chemjuice"
+      ],
+      "reason": "The visible copy contains mojibake instead of the intended em dash.",
+      "replacement": "classic — bold",
+      "sourceHint": "src/data/strains.json: og-chemjuice (profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "motivating â energizing without overstimulation â providing",
+      "paths": [
+        "/og-chemjuice"
+      ],
+      "reason": "The visible copy contains mojibake in both dash positions instead of em dashes.",
+      "replacement": "motivating — energizing without overstimulation — providing",
+      "sourceHint": "src/data/strains.json: og-chemjuice (profile copy)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "frog poison is",
+      "paths": [
+        "/frog-poison"
+      ],
+      "reason": "The page description begins with the cultivar name in lowercase; capitalize it to match the existing cultivar heading and sentence start.",
+      "replacement": "Frog Poison is",
+      "sourceHint": "src/data/strains.json: frog-poison (description)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "with sub",
+      "paths": [
+        "/frog-poison"
+      ],
+      "reason": "The metadata description visibly ends mid-word and leaves the sentence truncated; complete it with the corresponding profile wording.",
+      "replacement": "with subtle cookie richness.",
+      "sourceHint": "src/data/strains.json: frog-poison (description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "frog poison is",
+      "paths": [
+        "/frog-poison"
+      ],
+      "reason": "The profile paragraph begins with the cultivar name in lowercase; use the existing heading name at the start of the sentence.",
+      "replacement": "Frog Poison is",
+      "sourceHint": "src/data/strains.json: frog-poison (profile body)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/frog-poison"
+      ],
+      "reason": "This is mojibake for an em dash and is visible in the profile copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: frog-poison (profile body)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "CANDY ZECLAIR i s a sweet-tooth knockout — a creamy, pastry-forward sativa-hybrid with layers of warm vanilla frosting, sugary dough, and a hint of ",
+      "paths": [
+        "/candy-zeclair"
+      ],
+      "reason": "The metadata description is truncated after ‘a hint of’ and also contains the visible ‘i s’ spacing error; complete it using the sentence’s existing wording and the visible main-copy continuation.",
+      "replacement": "CANDY ZECLAIR is a sweet-tooth knockout — a creamy, pastry-forward sativa-hybrid with layers of warm vanilla frosting, sugary dough, and a hint of cool gas.",
+      "sourceHint": "src/data/strains.json: candy-zeclair (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "i s",
+      "paths": [
+        "/candy-zeclair"
+      ],
+      "reason": "The phrase contains an erroneous space inside the verb.",
+      "replacement": "is",
+      "sourceHint": "src/data/strains.json: candy-zeclair (main profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/candy-zeclair"
+      ],
+      "reason": "The visible em dash is rendered as mojibake character data.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: candy-zeclair (main profile copy)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "red runtz",
+      "paths": [
+        "/candy-zeclair"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased in the related-strain navigation card.",
+      "replacement": "Red Runtz",
+      "sourceHint": "src/pages/[slug].astro; src/data/strains.json (related strain card)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "sherbangeR is a vibrant, flavor-forward sativa hybrid — sweet, gassy, and sharply expressive. Its aroma blends creamy sherbet sweetness with bright ",
+      "paths": [
+        "/sherbanger"
+      ],
+      "reason": "The description ends mid-sentence with a trailing space; this replacement completes it using the sentence already present in the page’s main copy and normalizes the cultivar capitalization.",
+      "replacement": "Sherbanger is a vibrant, flavor-forward sativa hybrid — sweet, gassy, and sharply expressive. Its aroma blends creamy sherbet sweetness with bright citrus.",
+      "sourceHint": "src/data/strains.json: sherbanger (description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sherbangeR",
+      "paths": [
+        "/sherbanger"
+      ],
+      "reason": "The cultivar name has an accidental capital R and does not match the existing Sherbanger heading/name.",
+      "replacement": "Sherbanger",
+      "sourceHint": "src/pages/[slug].astro or src/data/strains.json: sherbanger (profile copy)"
+    },
+    {
+      "kind": "grammar",
+      "original": "sativa dominant hybrid",
+      "paths": [
+        "/sherbanger"
+      ],
+      "reason": "The compound modifier before “hybrid” requires a hyphen.",
+      "replacement": "sativa-dominant hybrid",
+      "sourceHint": "src/data/strains.json: sherbanger (strain type)"
+    },
+    {
+      "kind": "typo",
+      "original": "hybrid â sweet",
+      "paths": [
+        "/sherbanger"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "hybrid — sweet",
+      "sourceHint": "src/data/strains.json: sherbanger or src/pages/[slug].astro (profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "focused â bringing",
+      "paths": [
+        "/sherbanger"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "focused — bringing",
+      "sourceHint": "src/data/strains.json: sherbanger or src/pages/[slug].astro (profile copy)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Blueberry haze",
+      "paths": [
+        "/blueberry-haze"
+      ],
+      "reason": "The cultivar name is lowercased in prose/metadata but the page's existing heading name is Blueberry Haze; normalize the prose reference to the established cultivar name.",
+      "replacement": "Blueberry Haze",
+      "sourceHint": "src/data/strains.json: blueberry-haze (description and profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "a hint ",
+      "paths": [
+        "/blueberry-haze"
+      ],
+      "reason": "The metadata description is visibly truncated and ends mid-phrase; the profile copy supplies the complete sentence ending.",
+      "replacement": "a hint of citrus zest.",
+      "sourceHint": "src/data/strains.json: blueberry-haze (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "classic â sweet",
+      "paths": [
+        "/blueberry-haze"
+      ],
+      "reason": "The visible em dash is corrupted by character-encoding mojibake.",
+      "replacement": "classic — sweet",
+      "sourceHint": "src/data/strains.json: blueberry-haze (profile copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "creative â promoting",
+      "paths": [
+        "/blueberry-haze"
+      ],
+      "reason": "The visible em dash is corrupted by character-encoding mojibake.",
+      "replacement": "creative — promoting",
+      "sourceHint": "src/data/strains.json: blueberry-haze (profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "The a",
+      "paths": [
+        "/london-berry-cake"
+      ],
+      "reason": "The metadata description ends with a truncated fragment, leaving an incomplete sentence after the completed ICC #4 statement.",
+      "replacement": "",
+      "sourceHint": "src/data/strains.json: london-berry-cake"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/london-berry-cake"
+      ],
+      "reason": "The visible prose contains mojibake instead of the intended em dash, indicating a character-encoding error.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: london-berry-cake"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "govt oasis is a bold, savory hybrid — funky, gassy, and layered with depth. Its aroma combines sharp cheese, garlic, and earthy diesel with a slight",
+      "paths": [
+        "/govt-oasis"
+      ],
+      "reason": "The metadata description is visibly truncated at ‘with a slight’; the replacement completes it using the corresponding visible profile copy and restores the cultivar’s established capitalization.",
+      "replacement": "Govt Oasis is a bold, savory hybrid — funky, gassy, and layered with depth. Its aroma combines sharp cheese, garlic, and earthy diesel with a slightly sweet, fermented edge.",
+      "sourceHint": "src/data/strains.json: govt-oasis"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/govt-oasis"
+      ],
+      "reason": "The paragraph contains a mojibake character sequence in place of an em dash; replace each visible occurrence with the intended punctuation mark.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: govt-oasis"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "The aroma explodes with blue ra",
+      "paths": [
+        "/blue-nerdz"
+      ],
+      "reason": "The metadata description visibly ends mid-word and leaves the sentence incomplete.",
+      "replacement": "The aroma explodes with blue raspberry candy, sour fruit, and sugary sweetness.",
+      "sourceHint": "src/data/strains.json: blue-nerdz (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "flavor â bright",
+      "paths": [
+        "/blue-nerdz"
+      ],
+      "reason": "The visible copy contains mojibake in place of an em dash.",
+      "replacement": "flavor — bright",
+      "sourceHint": "src/data/strains.json: blue-nerdz (profile/body copy)"
+    },
+    {
+      "kind": "typo",
+      "original": "comes on fast â upbeat",
+      "paths": [
+        "/blue-nerdz"
+      ],
+      "reason": "The visible copy contains mojibake in place of an em dash.",
+      "replacement": "comes on fast — upbeat",
+      "sourceHint": "src/data/strains.json: blue-nerdz (profile/body copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Garlic Cream is a rich, heavy-hitting hybrid that fuses savory funk with smooth dessert depth. The aroma is pungent garlic, roasted onion and earthy s",
+      "paths": [
+        "/garlic-cream"
+      ],
+      "reason": "The page description ends mid-word at \"earthy s\", leaving the metadata sentence visibly truncated.",
+      "replacement": "Garlic Cream is a rich, heavy-hitting hybrid that fuses savory funk with smooth dessert depth. The aroma is pungent garlic, roasted onion and earthy spice softened by sweet cream and vanilla cake.",
+      "sourceHint": "src/data/strains.json: garlic-cream (description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "red runtz",
+      "paths": [
+        "/garlic-cream"
+      ],
+      "reason": "This cultivar name is inconsistently lowercased in the related-strain card; capitalize both words as a proper cultivar name.",
+      "replacement": "Red Runtz",
+      "sourceHint": "src/pages/[slug].astro; src/data/strains.json: garlic-cream (related strain card)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "soft vanill",
+      "paths": [
+        "/punch-breath"
+      ],
+      "reason": "The metadata description is visibly truncated mid-word.",
+      "replacement": "soft vanilla",
+      "sourceHint": "src/data/strains.json: punch-breath (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/punch-breath"
+      ],
+      "reason": "The body copy contains a mojibake encoding artifact in place of an em dash; this occurs three times in the profile paragraph.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: punch-breath (profile copy)"
+    },
+    {
+      "kind": "grammar",
+      "original": "Indica dominant Hybrid",
+      "paths": [
+        "/punch-breath"
+      ],
+      "reason": "The strain-type label needs a compound-adjective hyphen and consistent sentence-case capitalization.",
+      "replacement": "Indica-dominant hybrid",
+      "sourceHint": "src/data/strains.json: punch-breath (strain type)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "papaya cake is a tropical dessert hybrid — lush, creamy, and fruit-forward with a smooth, indulgent finish. Its aroma opens with ripe papaya, sweet ",
+      "paths": [
+        "/papaya-cake"
+      ],
+      "reason": "The metadata description is visibly truncated after ‘sweet’ and also begins with an uncapitalized sentence.",
+      "replacement": "Papaya Cake is a tropical dessert hybrid — lush, creamy, and fruit-forward with a smooth, indulgent finish. Its aroma opens with ripe papaya, sweet melon, and soft citrus.",
+      "sourceHint": "src/data/strains.json: papaya-cake"
+    },
+    {
+      "kind": "grammar",
+      "original": "Indica dominant Hybrid",
+      "paths": [
+        "/papaya-cake"
+      ],
+      "reason": "The strain-type value needs a compound-adjective hyphen and consistent capitalization.",
+      "replacement": "Indica-dominant hybrid",
+      "sourceHint": "src/data/strains.json: papaya-cake"
+    },
+    {
+      "kind": "capitalization",
+      "original": "papaya cake is",
+      "paths": [
+        "/papaya-cake"
+      ],
+      "reason": "The profile sentence begins with the cultivar name in lowercase.",
+      "replacement": "Papaya Cake is",
+      "sourceHint": "src/data/strains.json: papaya-cake"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/papaya-cake"
+      ],
+      "reason": "The visible copy contains mojibake in place of an em dash, appearing in the profile prose.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: papaya-cake"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "georgia pie is a dessert-forward hybrid that blends rich sweetness with a subtle, grounding depth — smooth, flavorful, and effortlessly indulgent. I",
+      "paths": [
+        "/georgia-pie"
+      ],
+      "reason": "The metadata description ends with a stray incomplete sentence fragment, making the visible/page metadata copy truncated.",
+      "replacement": "georgia pie is a dessert-forward hybrid that blends rich sweetness with a subtle, grounding depth — smooth, flavorful, and effortlessly indulgent.",
+      "sourceHint": "src/data/strains.json: georgia-pie (description)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/georgia-pie"
+      ],
+      "reason": "The rendered body copy shows a mojibake encoding artifact instead of an em dash; replace each occurrence on this page.",
+      "replacement": "—",
+      "sourceHint": "src/data/strains.json: georgia-pie (profile copy)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "This is a Dada Exotics batch record for Scotty OG 3.5 g whole flower. The currently published COA identifies a tested batch; it does not establish cul",
+      "paths": [
+        "/scotty-og"
+      ],
+      "reason": "The metadata description is visibly truncated mid-word at \"cul\", leaving an incomplete sentence.",
+      "replacement": "This is a Dada Exotics batch record for Scotty OG 3.5 g whole flower. The currently published COA identifies a tested batch; it does not establish cultivar lineage, classification, sensory description, a permanent image, or current availability.",
+      "sourceHint": "src/pages/[slug].astro (description metadata)"
+    },
+    {
+      "kind": "typo",
+      "original": "oneâs",
+      "paths": [
+        "/releases/catalog-velvet-gas-93"
+      ],
+      "reason": "Visible character-encoding corruption renders the possessive apostrophe incorrectly in the collection description.",
+      "replacement": "one’s",
+      "sourceHint": "src/data/releases.json: catalog-velvet-gas-93"
+    },
+    {
+      "kind": "typo",
+      "original": "âLarry Birdâ",
+      "paths": [
+        "/releases/catalog-larry-bird"
+      ],
+      "reason": "Visible mojibake replaces the intended opening and closing quotation marks.",
+      "replacement": "“Larry Bird”",
+      "sourceHint": "src/data/releases.json: catalog-larry-bird"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-larry-bird"
+      ],
+      "reason": "Visible mojibake replaces the em dash in the collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-larry-bird"
+    },
+    {
+      "kind": "typo",
+      "original": "itâs",
+      "paths": [
+        "/releases/catalog-larry-bird"
+      ],
+      "reason": "Visible mojibake corrupts the apostrophe in the contraction.",
+      "replacement": "it’s",
+      "sourceHint": "src/data/releases.json: catalog-larry-bird"
+    },
+    {
+      "kind": "typo",
+      "original": "doesnât",
+      "paths": [
+        "/releases/catalog-larry-bird"
+      ],
+      "reason": "Visible mojibake corrupts the apostrophe in the contraction.",
+      "replacement": "doesn’t",
+      "sourceHint": "src/data/releases.json: catalog-larry-bird"
+    },
+    {
+      "kind": "capitalization",
+      "original": "moutai is",
+      "paths": [
+        "/releases/catalog-moutai"
+      ],
+      "reason": "The strain name begins a sentence and should match the established heading name MOUTAI/Moutai.",
+      "replacement": "Moutai is",
+      "sourceHint": "src/data/releases.json: catalog-moutai (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-moutai"
+      ],
+      "reason": "The em dash is displayed as mojibake encoding rather than the intended punctuation mark.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-moutai (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "confectionerâs",
+      "paths": [
+        "/releases/catalog-moutai"
+      ],
+      "reason": "The apostrophe is displayed as mojibake encoding rather than the intended typographic apostrophe.",
+      "replacement": "confectioner’s",
+      "sourceHint": "src/data/releases.json: catalog-moutai (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "Moutai embodies balance â",
+      "paths": [
+        "/releases/catalog-moutai"
+      ],
+      "reason": "The em dash is displayed as mojibake encoding rather than the intended punctuation mark.",
+      "replacement": "Moutai embodies balance —",
+      "sourceHint": "src/data/releases.json: catalog-moutai (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Drip n dots is a candy-forward hybrid",
+      "paths": [
+        "/releases/catalog-drip-n-dots"
+      ],
+      "reason": "The cultivar name in the prose does not match the existing heading capitalization, “Drip N Dots.”",
+      "replacement": "Drip N Dots is a candy-forward hybrid",
+      "sourceHint": "src/data/releases.json: catalog-drip-n-dots"
+    },
+    {
+      "kind": "typo",
+      "original": "exhale â like",
+      "paths": [
+        "/releases/catalog-drip-n-dots"
+      ],
+      "reason": "The visible copy contains a character-encoding artifact instead of an em dash.",
+      "replacement": "exhale — like",
+      "sourceHint": "src/data/releases.json: catalog-drip-n-dots"
+    },
+    {
+      "kind": "typo",
+      "original": "form â a",
+      "paths": [
+        "/releases/catalog-rolex-runtz"
+      ],
+      "reason": "The em dash is visibly corrupted into mojibake text.",
+      "replacement": "form — a",
+      "sourceHint": "src/data/releases.json: catalog-rolex-runtz"
+    },
+    {
+      "kind": "typo",
+      "original": "piece â polished",
+      "paths": [
+        "/releases/catalog-rolex-runtz"
+      ],
+      "reason": "The em dash is visibly corrupted into mojibake text.",
+      "replacement": "piece — polished",
+      "sourceHint": "src/data/releases.json: catalog-rolex-runtz"
+    },
+    {
+      "kind": "grammar",
+      "original": "Explore the The Z flower release record",
+      "paths": [
+        "/releases/catalog-the-z"
+      ],
+      "reason": "The article \"the\" is duplicated before the strain name in the page description metadata.",
+      "replacement": "Explore The Z flower release record",
+      "sourceHint": "src/data/releases.json: catalog-the-z (description)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-the-z"
+      ],
+      "reason": "The visible collection description contains mojibake instead of an em dash; this occurs in each of the four dash-separated phrases.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-the-z (original collection description)"
+    },
+    {
+      "kind": "typo",
+      "original": "This isnât just dessert, itâs the dessert cart at a private dinner.",
+      "paths": [
+        "/releases/catalog-sweet-cream-5"
+      ],
+      "reason": "The visible sentence contains mojibake in both apostrophes and stray nonbreaking-space artifacts; the comma splice is also corrected with a semicolon.",
+      "replacement": "This isn’t just dessert; it’s the dessert cart at a private dinner.",
+      "sourceHint": "src/data/releases.json: catalog-sweet-cream-5"
+    },
+    {
+      "kind": "punctuation",
+      "original": "calories â decadent",
+      "paths": [
+        "/releases/catalog-birthday-cake"
+      ],
+      "reason": "The em dash is visibly corrupted by character-encoding mojibake.",
+      "replacement": "calories — decadent",
+      "sourceHint": "src/data/releases.json: catalog-birthday-cake (rendered mainText/allBodyText)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "Cookies Ã Cherry Pie",
+      "paths": [
+        "/releases/catalog-birthday-cake"
+      ],
+      "reason": "The multiplication sign is visibly corrupted by character-encoding mojibake.",
+      "replacement": "Cookies × Cherry Pie",
+      "sourceHint": "src/data/releases.json: catalog-birthday-cake (rendered mainText/allBodyText)"
+    },
+    {
+      "kind": "typo",
+      "original": "youâll",
+      "paths": [
+        "/releases/catalog-birthday-cake"
+      ],
+      "reason": "The apostrophe is visibly corrupted by character-encoding mojibake.",
+      "replacement": "you’ll",
+      "sourceHint": "src/data/releases.json: catalog-birthday-cake (rendered mainText/allBodyText)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "indulgence â a treat",
+      "paths": [
+        "/releases/catalog-birthday-cake"
+      ],
+      "reason": "The em dash is visibly corrupted by character-encoding mojibake.",
+      "replacement": "indulgence — a treat",
+      "sourceHint": "src/data/releases.json: catalog-birthday-cake (rendered mainText/allBodyText)"
+    },
+    {
+      "kind": "typo",
+      "original": "indulgence â soft",
+      "paths": [
+        "/releases/catalog-rs-11"
+      ],
+      "reason": "The visible copy contains mojibake characters instead of the intended em dash.",
+      "replacement": "indulgence — soft",
+      "sourceHint": "src/data/releases.json: catalog-rs-11 (also rendered in mainText and allBodyText)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-gmo-cookies"
+      ],
+      "reason": "The em dash is rendered as mojibake text rather than the intended punctuation in the collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-gmo-cookies"
+    },
+    {
+      "kind": "capitalization",
+      "original": "gmo cookies is",
+      "paths": [
+        "/releases/catalog-gmo-cookies"
+      ],
+      "reason": "The cultivar name is incorrectly lowercased in the original collection description; match the existing strain heading capitalization.",
+      "replacement": "GMO COOKIES is",
+      "sourceHint": "src/data/releases.json: catalog-gmo-cookies"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "satsuma sour a zesty explosion of citrus and gas, Satsuma Sour",
+      "paths": [
+        "/releases/catalog-satsuma-sour"
+      ],
+      "reason": "The description opens with a lowercase cultivar name and lacks punctuation between the opening phrase and the following sentence, creating a run-on; the replacement uses the existing heading capitalization and separates the sentences.",
+      "replacement": "Satsuma Sour — a zesty explosion of citrus and gas. Satsuma Sour",
+      "sourceHint": "src/data/releases.json: catalog-satsuma-sour"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-satsuma-sour"
+      ],
+      "reason": "Visible mojibake replaces the intended em dash in the sentence describing the high.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-satsuma-sour"
+    },
+    {
+      "kind": "typo",
+      "original": "personâs",
+      "paths": [
+        "/releases/catalog-sage-reserve-91"
+      ],
+      "reason": "Visible character-encoding corruption renders the apostrophe incorrectly.",
+      "replacement": "person’s",
+      "sourceHint": "src/data/releases.json: catalog-sage-reserve-91"
+    },
+    {
+      "kind": "punctuation",
+      "original": "sativa hybrid mentally",
+      "paths": [
+        "/releases/catalog-sage-reserve-91"
+      ],
+      "reason": "A comma is needed to separate the completed noun phrase from the following coordinated descriptive phrases.",
+      "replacement": "sativa hybrid, mentally",
+      "sourceHint": "src/data/releases.json: catalog-sage-reserve-91"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Whether youâre sparking",
+      "paths": [
+        "/releases/catalog-sage-reserve-91"
+      ],
+      "reason": "The visible collection description ends mid-sentence after ‘sparking’; the source copy needs the remainder of the sentence restored.",
+      "replacement": "Whether you’re sparking [complete the sentence]",
+      "sourceHint": "src/data/releases.json: catalog-sage-reserve-91"
+    },
+    {
+      "kind": "typo",
+      "original": "youâre",
+      "paths": [
+        "/releases/catalog-sage-reserve-91"
+      ],
+      "reason": "Visible character-encoding corruption renders the apostrophe incorrectly.",
+      "replacement": "you’re",
+      "sourceHint": "src/data/releases.json: catalog-sage-reserve-91"
+    },
+    {
+      "kind": "capitalization",
+      "original": "zero boof is exactly what its name promises",
+      "paths": [
+        "/releases/catalog-zero-boof"
+      ],
+      "reason": "The cultivar name at the start of the original collection description should match the existing heading capitalization.",
+      "replacement": "Zero Boof is exactly what its name promises",
+      "sourceHint": "src/data/releases.json: catalog-zero-boof (also reflected in src/pages/releases/[id].astro)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-zero-boof"
+      ],
+      "reason": "The visible copy contains a mojibake encoding artifact instead of an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-zero-boof"
+    },
+    {
+      "kind": "punctuation",
+      "original": "Ã",
+      "paths": [
+        "/releases/catalog-zero-boof"
+      ],
+      "reason": "The visible genetics expression contains a mojibake encoding artifact instead of the multiplication sign.",
+      "replacement": "×",
+      "sourceHint": "src/data/releases.json: catalog-zero-boof"
+    },
+    {
+      "kind": "punctuation",
+      "original": "âs",
+      "paths": [
+        "/releases/catalog-zero-boof"
+      ],
+      "reason": "The visible possessive contains a mojibake encoding artifact instead of a curly apostrophe.",
+      "replacement": "’s",
+      "sourceHint": "src/data/releases.json: catalog-zero-boof"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Mclovin — Dada Exotics",
+      "paths": [
+        "/releases/catalog-mclovin"
+      ],
+      "reason": "The metadata title uses an inconsistent cultivar capitalization; the page heading is MCLOVIN.",
+      "replacement": "MCLOVIN — Dada Exotics",
+      "sourceHint": "src/pages/releases/[id].astro; src/data/releases.json: catalog-mclovin"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Mclovin flower release record",
+      "paths": [
+        "/releases/catalog-mclovin"
+      ],
+      "reason": "The metadata description uses an inconsistent cultivar capitalization; the page heading is MCLOVIN.",
+      "replacement": "MCLOVIN flower release record",
+      "sourceHint": "src/pages/releases/[id].astro; src/data/releases.json: catalog-mclovin"
+    },
+    {
+      "kind": "typo",
+      "original": "profile â juicy",
+      "paths": [
+        "/releases/catalog-mclovin"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "profile — juicy",
+      "sourceHint": "src/data/releases.json: catalog-mclovin"
+    },
+    {
+      "kind": "typo",
+      "original": "cheerful â gently",
+      "paths": [
+        "/releases/catalog-mclovin"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "cheerful — gently",
+      "sourceHint": "src/data/releases.json: catalog-mclovin"
+    },
+    {
+      "kind": "capitalization",
+      "original": "boofberry zilla is",
+      "paths": [
+        "/releases/catalog-boofberry-zilla"
+      ],
+      "reason": "The cultivar name begins the collection-description sentence and should match the existing heading name’s capitalization.",
+      "replacement": "Boofberry Zilla is",
+      "sourceHint": "src/data/releases.json: catalog-boofberry-zilla (rendered collection description; also surfaced in src/pages/releases/[id].astro)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-boofberry-zilla"
+      ],
+      "reason": "The em dash is visibly corrupted as mojibake in the rendered copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-boofberry-zilla (collection description; first occurrence)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-boofberry-zilla"
+      ],
+      "reason": "The em dash is visibly corrupted as mojibake in the rendered copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-boofberry-zilla (collection description; second occurrence)"
+    },
+    {
+      "kind": "visible_code",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-cheetah-piss-2"
+      ],
+      "reason": "The visible collection description contains mojibake instead of an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-cheetah-piss-2"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Cheetah piss #2",
+      "paths": [
+        "/releases/catalog-cheetah-piss-2"
+      ],
+      "reason": "The cultivar name’s capitalization is inconsistent with the page title and strain heading.",
+      "replacement": "Cheetah Piss #2",
+      "sourceHint": "src/data/releases.json: catalog-cheetah-piss-2"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-gorilla-glue-4"
+      ],
+      "reason": "The visible em dash is rendered as mojibake in both occurrences of the original collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-gorilla-glue-4"
+    },
+    {
+      "kind": "grammar",
+      "original": "jack herer a legendary name for a legendary strain, Jack Herer is",
+      "paths": [
+        "/releases/catalog-jack-herer"
+      ],
+      "reason": "The description begins with an incorrectly lowercase cultivar name and lacks punctuation around the descriptive appositive, producing a malformed sentence.",
+      "replacement": "Jack Herer — a legendary name for a legendary strain — is",
+      "sourceHint": "src/data/releases.json: catalog-jack-herer"
+    },
+    {
+      "kind": "typo",
+      "original": "citrus â a nose thatâs",
+      "paths": [
+        "/releases/catalog-jack-herer"
+      ],
+      "reason": "The visible text contains mojibake in place of an em dash and a curly apostrophe.",
+      "replacement": "citrus — a nose that’s",
+      "sourceHint": "src/data/releases.json: catalog-jack-herer"
+    },
+    {
+      "kind": "typo",
+      "original": "excellence â an icon",
+      "paths": [
+        "/releases/catalog-jack-herer"
+      ],
+      "reason": "The visible text contains mojibake in place of an em dash.",
+      "replacement": "excellence — an icon",
+      "sourceHint": "src/data/releases.json: catalog-jack-herer"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sour diesel is East Coast legacy",
+      "paths": [
+        "/releases/catalog-sour-diesel"
+      ],
+      "reason": "The original collection description begins with a sentence whose first word is incorrectly lowercase; the replacement also matches the existing cultivar heading capitalization.",
+      "replacement": "Sour Diesel is East Coast legacy",
+      "sourceHint": "src/data/releases.json: catalog-sour-diesel"
+    },
+    {
+      "kind": "punctuation",
+      "original": "purest form â sharp",
+      "paths": [
+        "/releases/catalog-sour-diesel"
+      ],
+      "reason": "The visible copy contains mojibake in place of an em dash.",
+      "replacement": "purest form — sharp",
+      "sourceHint": "src/data/releases.json: catalog-sour-diesel"
+    },
+    {
+      "kind": "punctuation",
+      "original": "and cerebral â an instant",
+      "paths": [
+        "/releases/catalog-sour-diesel"
+      ],
+      "reason": "The visible copy contains mojibake in place of an em dash.",
+      "replacement": "and cerebral — an instant",
+      "sourceHint": "src/data/releases.json: catalog-sour-diesel"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sour diesel is",
+      "paths": [
+        "/releases/catalog-sour-diesel-daily"
+      ],
+      "reason": "The cultivar name at the start of the original collection description should match the existing heading capitalization.",
+      "replacement": "Sour Diesel is",
+      "sourceHint": "src/data/releases.json: catalog-sour-diesel-daily"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-sour-diesel-daily"
+      ],
+      "reason": "The em dash is visibly mojibaked as an invalid character sequence in the collection description; this occurs in both rendered copies of the description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-sour-diesel-daily"
+    },
+    {
+      "kind": "capitalization",
+      "original": "r-dawg brings",
+      "paths": [
+        "/releases/catalog-r-dawg"
+      ],
+      "reason": "The cultivar name is incorrectly lowercased at the start of the sentence; the same prose consistently uses R-Dawg elsewhere.",
+      "replacement": "R-Dawg brings",
+      "sourceHint": "src/data/strains.json: r-dawg"
+    },
+    {
+      "kind": "typo",
+      "original": "Rainbow Belts â a cross",
+      "paths": [
+        "/releases/catalog-r-dawg"
+      ],
+      "reason": "The em dash is visibly corrupted into mojibake in the rendered description.",
+      "replacement": "Rainbow Belts — a cross",
+      "sourceHint": "src/data/strains.json: r-dawg"
+    },
+    {
+      "kind": "typo",
+      "original": "sweet â ripe",
+      "paths": [
+        "/releases/catalog-peach-ring-gummiez"
+      ],
+      "reason": "The visible em dash is corrupted as mojibake.",
+      "replacement": "sweet — ripe",
+      "sourceHint": "src/data/releases.json: catalog-peach-ring-gummiez (original collection description)"
+    },
+    {
+      "kind": "typo",
+      "original": "blissful â a",
+      "paths": [
+        "/releases/catalog-peach-ring-gummiez"
+      ],
+      "reason": "The visible em dash is corrupted as mojibake.",
+      "replacement": "blissful — a",
+      "sourceHint": "src/data/releases.json: catalog-peach-ring-gummiez (original collection description)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Peach ring gummiez is exactly what it promises",
+      "paths": [
+        "/releases/catalog-peach-ring-gummiez"
+      ],
+      "reason": "The cultivar name should match the established heading/title capitalization in the visible page.",
+      "replacement": "Peach Ring Gummiez is exactly what it promises",
+      "sourceHint": "src/data/releases.json: catalog-peach-ring-gummiez; src/data/strains.json: peach-ring-gummiez"
+    },
+    {
+      "kind": "grammar",
+      "original": "SFV OG is a true-to-form West Coast classic piney, gassy, and unapologetically potent.",
+      "paths": [
+        "/releases/catalog-sfv-og"
+      ],
+      "reason": "The adjective list is incorrectly attached directly to the noun phrase; an em dash makes the intended descriptive construction grammatical without changing the prose.",
+      "replacement": "SFV OG is a true-to-form West Coast classic—piney, gassy, and unapologetically potent.",
+      "sourceHint": "src/data/strains.json: sfv-og"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "For those who appreciate the roots of OG but want a modern, smooth-smoking",
+      "paths": [
+        "/releases/catalog-sfv-og"
+      ],
+      "reason": "The visible collection description ends mid-sentence with a dangling compound adjective, indicating truncated copy.",
+      "replacement": "For those who appreciate the roots of OG but want a modern, smooth-smoking experience.",
+      "sourceHint": "src/data/strains.json: sfv-og"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Strawnana punch is",
+      "paths": [
+        "/releases/catalog-strawnana-punch"
+      ],
+      "reason": "The cultivar name in the original collection description should match the established heading name capitalization.",
+      "replacement": "Strawnana Punch is",
+      "sourceHint": "src/data/releases.json: catalog-strawnana-punch (also rendered in src/pages/releases/[id].astro)"
+    },
+    {
+      "kind": "punctuation",
+      "original": "jar â creamy",
+      "paths": [
+        "/releases/catalog-strawnana-punch"
+      ],
+      "reason": "The visible text contains mojibake in place of the intended em dash.",
+      "replacement": "jar — creamy",
+      "sourceHint": "src/data/releases.json: catalog-strawnana-punch"
+    },
+    {
+      "kind": "punctuation",
+      "original": "happy â an",
+      "paths": [
+        "/releases/catalog-strawnana-punch"
+      ],
+      "reason": "The visible text contains mojibake in place of the intended em dash.",
+      "replacement": "happy — an",
+      "sourceHint": "src/data/releases.json: catalog-strawnana-punch"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-grape-gas-5"
+      ],
+      "reason": "Visible text contains mojibake instead of the intended em dash character.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-grape-gas-5"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-grape-gas-6"
+      ],
+      "reason": "Visible mojibake replaces the intended em dash in the collection description; this occurs in each of the four dash positions in the rendered copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-grape-gas-6"
+    },
+    {
+      "kind": "punctuation",
+      "original": "HASH BURGER is a savory-forward hybrid â rich, earthy, and deeply layered.",
+      "paths": [
+        "/releases/catalog-hash-burger"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "HASH BURGER is a savory-forward hybrid — rich, earthy, and deeply layered.",
+      "sourceHint": "src/data/releases.json: catalog-hash-burger (also rendered in src/pages/releases/[id].astro)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "hash burger is a savory-forward hybrid â rich, earthy, and deeply layered.",
+      "paths": [
+        "/releases/catalog-hashburger"
+      ],
+      "reason": "The sentence begins with the cultivar name, which should match the existing “HASH BURGER” heading; the visible â sequence is also a mojibake rendering of the em dash.",
+      "replacement": "Hash Burger is a savory-forward hybrid — rich, earthy, and deeply layered.",
+      "sourceHint": "src/data/releases.json: catalog-hashburger (rendered mainText; confirm source encoding)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "pyxy styx is a confectionary dream",
+      "paths": [
+        "/releases/catalog-pyxy-styx"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased in the original collection description; it should match the existing heading name.",
+      "replacement": "Pyxy Styx is a confectionary dream",
+      "sourceHint": "src/data/releases.json: catalog-pyxy-styx"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-pyxy-styx"
+      ],
+      "reason": "Visible mojibake replaces the intended em dash in the collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-pyxy-styx"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-yellow-zushi"
+      ],
+      "reason": "Visible character-encoding corruption replaces the intended em dash in the collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-yellow-zushi"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-zoap",
+        "/releases/catalog-zoap"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash, producing a corrupted character sequence in the original collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-zoap (also rendered in src/pages/releases/[id].astro)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-custard-cream"
+      ],
+      "reason": "The visible description contains mojibake instead of an em dash; this occurs in each of the three dash-separated phrases in the original collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-custard-cream"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Custard CREAM",
+      "paths": [
+        "/releases/catalog-custard-cream"
+      ],
+      "reason": "The cultivar name is inconsistently capitalized in the prose; normalize it to the established title/name casing used elsewhere on the page.",
+      "replacement": "Custard Cream",
+      "sourceHint": "src/data/releases.json: catalog-custard-cream"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-boofzilla"
+      ],
+      "reason": "Visible character-encoding corruption renders the intended em dash as mojibake.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-boofzilla (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-boofzilla"
+      ],
+      "reason": "Visible character-encoding corruption renders the intended curly apostrophe as mojibake.",
+      "replacement": "’",
+      "sourceHint": "src/data/releases.json: catalog-boofzilla (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "boofzilla is a terp monster",
+      "paths": [
+        "/releases/catalog-boofzilla"
+      ],
+      "reason": "The strain name is lowercased at the start of a sentence; normalize it to the existing page heading name.",
+      "replacement": "Boofzilla is a terp monster",
+      "sourceHint": "src/data/releases.json: catalog-boofzilla (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "grammar",
+      "original": "The smoke is thick, flavorful, and complex starting with",
+      "paths": [
+        "/releases/catalog-boofzilla"
+      ],
+      "reason": "A comma is required before the participial phrase modifying the preceding clause.",
+      "replacement": "The smoke is thick, flavorful, and complex, starting with",
+      "sourceHint": "src/data/releases.json: catalog-boofzilla (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "before settling into a warm,",
+      "paths": [
+        "/releases/catalog-boofzilla"
+      ],
+      "reason": "The visible collection description ends with a dangling comma and is clearly truncated; complete the sentence with a grammatical ending.",
+      "replacement": "before settling into a warm finish.",
+      "sourceHint": "src/data/releases.json: catalog-boofzilla (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "broken_sentence",
+      "original": "Its effects are as dynamic as its",
+      "paths": [
+        "/releases/catalog-grape-gas"
+      ],
+      "reason": "The visible collection description ends mid-sentence after the possessive ‘its’, leaving the sentence truncated and incomplete.",
+      "replacement": "Its effects are as dynamic as its flavor profile.",
+      "sourceHint": "src/data/releases.json: catalog-grape-gas"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-grape-gas-2"
+      ],
+      "reason": "The rendered copy contains mojibake in place of the intended em dash, producing visible corrupted characters in the collection description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-grape-gas-2"
+    },
+    {
+      "kind": "punctuation",
+      "original": "profile â cookie dough",
+      "paths": [
+        "/releases/catalog-valley-biscotti"
+      ],
+      "reason": "The em dash is visibly corrupted as mojibake in the rendered copy.",
+      "replacement": "profile — cookie dough",
+      "sourceHint": "src/data/strains.json: valley-biscotti"
+    },
+    {
+      "kind": "punctuation",
+      "original": "stages â uplifting",
+      "paths": [
+        "/releases/catalog-valley-biscotti"
+      ],
+      "reason": "The em dash is visibly corrupted as mojibake in the rendered copy.",
+      "replacement": "stages — uplifting",
+      "sourceHint": "src/data/strains.json: valley-biscotti"
+    },
+    {
+      "kind": "punctuation",
+      "original": "balance â where legacy gas",
+      "paths": [
+        "/releases/catalog-valley-biscotti"
+      ],
+      "reason": "The em dash is visibly corrupted as mojibake in the rendered copy.",
+      "replacement": "balance — where legacy gas",
+      "sourceHint": "src/data/strains.json: valley-biscotti"
+    },
+    {
+      "kind": "capitalization",
+      "original": "White choco chiP",
+      "paths": [
+        "/releases/catalog-white-choco-chip"
+      ],
+      "reason": "The cultivar name contains an accidental uppercase P in the visible collection description.",
+      "replacement": "White choco chip",
+      "sourceHint": "src/data/releases.json: catalog-white-choco-chip"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-white-choco-chip",
+        "/releases/catalog-white-choco-chip"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-white-choco-chip"
+    },
+    {
+      "kind": "capitalization",
+      "original": "blueberry og is",
+      "paths": [
+        "/releases/catalog-blueberry-og"
+      ],
+      "reason": "The cultivar name is incorrectly lowercased at the start of the visible original collection description; normalize it to the existing heading name.",
+      "replacement": "Blueberry OG is",
+      "sourceHint": "src/data/releases.json: catalog-blueberry-og (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "hybrid â smooth",
+      "paths": [
+        "/releases/catalog-blueberry-og"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "hybrid — smooth",
+      "sourceHint": "src/data/releases.json: catalog-blueberry-og (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "hybrid â smooth, indulgent, and softly sweet",
+      "paths": [
+        "/releases/catalog-oreo-blizzy"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "hybrid — smooth, indulgent, and softly sweet",
+      "sourceHint": "src/data/releases.json: catalog-oreo-blizzy"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Sour gusherz",
+      "paths": [
+        "/releases/catalog-sour-gusherz"
+      ],
+      "reason": "The cultivar name in the description should match the established heading name’s capitalization.",
+      "replacement": "Sour Gusherz",
+      "sourceHint": "src/data/releases.json: catalog-sour-gusherz"
+    },
+    {
+      "kind": "typo",
+      "original": "composed â vivid",
+      "paths": [
+        "/releases/catalog-sour-gusherz"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "composed — vivid",
+      "sourceHint": "src/data/releases.json: catalog-sour-gusherz"
+    },
+    {
+      "kind": "typo",
+      "original": "present â mood-softening and steady â offering",
+      "paths": [
+        "/releases/catalog-sour-gusherz"
+      ],
+      "reason": "The visible copy contains mojibake instead of em dashes.",
+      "replacement": "present — mood-softening and steady — offering",
+      "sourceHint": "src/data/releases.json: catalog-sour-gusherz"
+    },
+    {
+      "kind": "grammar",
+      "original": "Neon Sharpie a vibrant sativa-leaning hybrid",
+      "paths": [
+        "/releases/catalog-neon-sharpie"
+      ],
+      "reason": "The sentence is missing the linking verb \"is\" after the subject.",
+      "replacement": "Neon Sharpie is a vibrant sativa-leaning hybrid",
+      "sourceHint": "src/data/releases.json: catalog-neon-sharpie"
+    },
+    {
+      "kind": "typo",
+      "original": "lift â a sharp collision",
+      "paths": [
+        "/releases/catalog-neon-sharpie"
+      ],
+      "reason": "The visible copy contains a mojibake encoding artifact instead of an em dash.",
+      "replacement": "lift — a sharp collision",
+      "sourceHint": "src/data/releases.json: catalog-neon-sharpie"
+    },
+    {
+      "kind": "typo",
+      "original": "quick â uplifting",
+      "paths": [
+        "/releases/catalog-neon-sharpie"
+      ],
+      "reason": "The visible copy contains a mojibake encoding artifact instead of an em dash.",
+      "replacement": "quick — uplifting",
+      "sourceHint": "src/data/releases.json: catalog-neon-sharpie"
+    },
+    {
+      "kind": "typo",
+      "original": "mentally electric â sparking",
+      "paths": [
+        "/releases/catalog-neon-sharpie"
+      ],
+      "reason": "The visible copy contains a mojibake encoding artifact instead of an em dash.",
+      "replacement": "mentally electric — sparking",
+      "sourceHint": "src/data/releases.json: catalog-neon-sharpie"
+    },
+    {
+      "kind": "typo",
+      "original": "Neon Marker is for those who want their flower",
+      "paths": [
+        "/releases/catalog-neon-sharpie"
+      ],
+      "reason": "The prose names a different cultivar than the page heading and record, \"Neon Sharpie\".",
+      "replacement": "Neon Sharpie is for those who want their flower",
+      "sourceHint": "src/data/releases.json: catalog-neon-sharpie"
+    },
+    {
+      "kind": "typo",
+      "original": "loud but polished â energetic",
+      "paths": [
+        "/releases/catalog-neon-sharpie"
+      ],
+      "reason": "The visible copy contains a mojibake encoding artifact instead of an em dash.",
+      "replacement": "loud but polished — energetic",
+      "sourceHint": "src/data/releases.json: catalog-neon-sharpie"
+    },
+    {
+      "kind": "capitalization",
+      "original": "warheadz is a candy-inspired, sativa-dominant hybrid",
+      "paths": [
+        "/releases/catalog-warheadz"
+      ],
+      "reason": "The cultivar name begins a sentence and should be capitalized; this preserves the established Warheadz spelling.",
+      "replacement": "Warheadz is a candy-inspired, sativa-dominant hybrid",
+      "sourceHint": "src/data/releases.json: catalog-warheadz (mainText: ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Sour headband is a classic",
+      "paths": [
+        "/releases/catalog-sour-headband"
+      ],
+      "reason": "The cultivar name is lowercased in the collection description but appears as “Sour Headband” in the page heading and record title.",
+      "replacement": "Sour Headband is a classic",
+      "sourceHint": "src/data/releases.json: catalog-sour-headband"
+    },
+    {
+      "kind": "typo",
+      "original": "profile â sharp",
+      "paths": [
+        "/releases/catalog-sour-headband"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "profile — sharp",
+      "sourceHint": "src/data/releases.json: catalog-sour-headband"
+    },
+    {
+      "kind": "typo",
+      "original": "focused â providing",
+      "paths": [
+        "/releases/catalog-sour-headband"
+      ],
+      "reason": "The visible copy contains mojibake instead of an em dash.",
+      "replacement": "focused — providing",
+      "sourceHint": "src/data/releases.json: catalog-sour-headband"
+    },
+    {
+      "kind": "typo",
+      "original": "standout â sharp",
+      "paths": [
+        "/releases/catalog-cheetah-piss"
+      ],
+      "reason": "The visible copy contains mojibake where an em dash should appear.",
+      "replacement": "standout — sharp",
+      "sourceHint": "src/data/releases.json: catalog-cheetah-piss (rendered on src/pages/releases/[id].astro)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-og-chemjuice"
+      ],
+      "reason": "Visible character-encoding corruption renders the intended em dash as mojibake in the original collection description; replace each occurrence with the em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-og-chemjuice"
+    },
+    {
+      "kind": "typo",
+      "original": "frog poison is a complex, modern hybrid â sharp, minty, and layered with depth.",
+      "paths": [
+        "/releases/catalog-frog-poison"
+      ],
+      "reason": "The visible text contains a mojibake encoding artifact in place of the em dash, and the sentence begins with the cultivar name in lowercase despite the existing heading name being Frog Poison.",
+      "replacement": "Frog Poison is a complex, modern hybrid — sharp, minty, and layered with depth.",
+      "sourceHint": "src/data/releases.json: catalog-frog-poison"
+    },
+    {
+      "kind": "typo",
+      "original": "CANDY ZECLAIR i s a",
+      "paths": [
+        "/releases/catalog-candy-zeclair"
+      ],
+      "reason": "The word \"is\" is incorrectly split by an extra space.",
+      "replacement": "CANDY ZECLAIR is a",
+      "sourceHint": "src/data/releases.json: catalog-candy-zeclair"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-candy-zeclair"
+      ],
+      "reason": "The em dash is displayed as mojibake encoding artifacts in visible page copy.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-candy-zeclair"
+    },
+    {
+      "kind": "capitalization",
+      "original": "sherbangeR",
+      "paths": [
+        "/releases/catalog-sherbanger"
+      ],
+      "reason": "The strain name is inconsistently capitalized in the original collection description; it should match the established Sherbanger heading/name.",
+      "replacement": "Sherbanger",
+      "sourceHint": "src/data/releases.json: catalog-sherbanger"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-sherbanger"
+      ],
+      "reason": "The visible copy contains a mojibake character sequence instead of an em dash in two places in the description.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-sherbanger"
+    },
+    {
+      "kind": "capitalization",
+      "original": "Blueberry haze is a bright",
+      "paths": [
+        "/releases/catalog-blueberry-haze"
+      ],
+      "reason": "The cultivar name is inconsistently lowercased in the collection description; it should match the established Blueberry Haze heading/name.",
+      "replacement": "Blueberry Haze is a bright",
+      "sourceHint": "src/data/releases.json: catalog-blueberry-haze"
+    },
+    {
+      "kind": "typo",
+      "original": "classic â sweet",
+      "paths": [
+        "/releases/catalog-blueberry-haze"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "classic — sweet",
+      "sourceHint": "src/data/releases.json: catalog-blueberry-haze"
+    },
+    {
+      "kind": "typo",
+      "original": "creative â promoting",
+      "paths": [
+        "/releases/catalog-blueberry-haze"
+      ],
+      "reason": "The visible copy contains mojibake in place of the intended em dash.",
+      "replacement": "creative — promoting",
+      "sourceHint": "src/data/releases.json: catalog-blueberry-haze"
+    },
+    {
+      "kind": "typo",
+      "original": "unmistakable â ripe",
+      "paths": [
+        "/releases/catalog-london-berry-cake"
+      ],
+      "reason": "The em dash is visibly corrupted by character-encoding artifacts in the rendered copy.",
+      "replacement": "unmistakable — ripe",
+      "sourceHint": "src/data/strains.json: london-berry-cake"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-govt-oasis"
+      ],
+      "reason": "Visible mojibake replaces the intended em dash in the original collection description; it appears in multiple displayed sentences.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-govt-oasis (rendered mainText/allBodyText)"
+    },
+    {
+      "kind": "capitalization",
+      "original": "govt oasis is",
+      "paths": [
+        "/releases/catalog-govt-oasis"
+      ],
+      "reason": "The cultivar name is incorrectly lowercased at the beginning of the original collection description; normalize it to the existing heading name and sentence capitalization.",
+      "replacement": "Govt Oasis is",
+      "sourceHint": "src/data/releases.json: catalog-govt-oasis"
+    },
+    {
+      "kind": "punctuation",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-blue-nerdz"
+      ],
+      "reason": "The visible collection description contains mojibake in place of an em dash; replace it in all six rendered occurrences.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-blue-nerdz"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-garlic-cream"
+      ],
+      "reason": "The em dash is rendered as mojibake text (â), which is a visible character-encoding error; this occurs in the collection description wherever the dash appears.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-garlic-cream (also rendered in mainText/allBodyText)"
+    },
+    {
+      "kind": "typo",
+      "original": "hybrid â sweet",
+      "paths": [
+        "/releases/catalog-punch-breath"
+      ],
+      "reason": "The visible em dash is corrupted by mojibake encoding (â).",
+      "replacement": "hybrid — sweet",
+      "sourceHint": "src/data/releases.json: catalog-punch-breath"
+    },
+    {
+      "kind": "typo",
+      "original": "gradually â calming",
+      "paths": [
+        "/releases/catalog-punch-breath"
+      ],
+      "reason": "The visible em dash is corrupted by mojibake encoding (â).",
+      "replacement": "gradually — calming",
+      "sourceHint": "src/data/releases.json: catalog-punch-breath"
+    },
+    {
+      "kind": "typo",
+      "original": "weight â indulgent",
+      "paths": [
+        "/releases/catalog-punch-breath"
+      ],
+      "reason": "The visible em dash is corrupted by mojibake encoding (â).",
+      "replacement": "weight — indulgent",
+      "sourceHint": "src/data/releases.json: catalog-punch-breath"
+    },
+    {
+      "kind": "typo",
+      "original": "GMO Ã Ice Cream Cake",
+      "paths": [
+        "/releases/catalog-garlic-cream-2"
+      ],
+      "reason": "The multiplication sign is visibly mojibaked as “Ã”, producing corrupted text in the strain genetics reference.",
+      "replacement": "GMO × Ice Cream Cake",
+      "sourceHint": "src/data/releases.json: catalog-garlic-cream-2"
+    },
+    {
+      "kind": "punctuation",
+      "original": "dessert depth â loud",
+      "paths": [
+        "/releases/catalog-garlic-cream-2"
+      ],
+      "reason": "The em dash is visibly mojibaked as “â”, producing corrupted punctuation in the collection description.",
+      "replacement": "dessert depth — loud",
+      "sourceHint": "src/data/releases.json: catalog-garlic-cream-2"
+    },
+    {
+      "kind": "capitalization",
+      "original": "papaya cake is a tropical dessert hybrid",
+      "paths": [
+        "/releases/catalog-papaya-cake"
+      ],
+      "reason": "The cultivar name should match the established heading name Papaya Cake in the opening sentence of the visible description.",
+      "replacement": "Papaya Cake is a tropical dessert hybrid",
+      "sourceHint": "src/data/releases.json: catalog-papaya-cake — original collection description"
+    },
+    {
+      "kind": "typo",
+      "original": "hybrid â lush",
+      "paths": [
+        "/releases/catalog-papaya-cake"
+      ],
+      "reason": "The visible text contains mojibake instead of an em dash.",
+      "replacement": "hybrid — lush",
+      "sourceHint": "src/data/releases.json: catalog-papaya-cake — original collection description"
+    },
+    {
+      "kind": "typo",
+      "original": "relaxing â easing",
+      "paths": [
+        "/releases/catalog-papaya-cake"
+      ],
+      "reason": "The visible text contains mojibake instead of an em dash.",
+      "replacement": "relaxing — easing",
+      "sourceHint": "src/data/releases.json: catalog-papaya-cake — original collection description"
+    },
+    {
+      "kind": "typo",
+      "original": "weighed down â smooth",
+      "paths": [
+        "/releases/catalog-papaya-cake"
+      ],
+      "reason": "The visible text contains mojibake instead of an em dash.",
+      "replacement": "weighed down — smooth",
+      "sourceHint": "src/data/releases.json: catalog-papaya-cake — original collection description"
+    },
+    {
+      "kind": "capitalization",
+      "original": "georgia pie",
+      "paths": [
+        "/releases/catalog-georgia-pie"
+      ],
+      "reason": "The cultivar name is lowercased at the start of the original collection-description sentence; it should match the existing heading name and sentence capitalization.",
+      "replacement": "Georgia Pie",
+      "sourceHint": "src/data/releases.json: catalog-georgia-pie (ORIGINAL COLLECTION DESCRIPTION)"
+    },
+    {
+      "kind": "typo",
+      "original": "â",
+      "paths": [
+        "/releases/catalog-georgia-pie"
+      ],
+      "reason": "The em dash is visibly mojibaked in four places in the collection description, producing the literal sequence â instead of an em dash.",
+      "replacement": "—",
+      "sourceHint": "src/data/releases.json: catalog-georgia-pie (ORIGINAL COLLECTION DESCRIPTION)"
+    }
+  ],
+  "reviewedPaths": [
+    "/",
+    "/strains",
+    "/drops",
+    "/releases",
+    "/collections",
+    "/collections/exotics",
+    "/collections/daily",
+    "/stockists",
+    "/about",
+    "/faq",
+    "/wholesale",
+    "/velvet-gas-93",
+    "/larry-bird",
+    "/moutai",
+    "/drip-n-dots",
+    "/rolex-runtz",
+    "/the-z",
+    "/sweet-cream-5",
+    "/birthday-cake",
+    "/rs-11",
+    "/gmo-cookies",
+    "/satsuma-sour",
+    "/sage-reserve-91",
+    "/zero-boof",
+    "/mclovin",
+    "/boofberry-zilla",
+    "/gorilla-glue-4",
+    "/jack-herer",
+    "/sour-cherry-tart",
+    "/sour-diesel",
+    "/r-dawg",
+    "/peach-ring-gummiez",
+    "/sfv-og",
+    "/strawnana-punch",
+    "/hash-burger",
+    "/pyxy-styx",
+    "/yellow-zushi",
+    "/zoap",
+    "/custard-cream",
+    "/boofzilla",
+    "/grape-gas",
+    "/valley-biscotti",
+    "/blue-lobster",
+    "/white-choco-chip",
+    "/blueberry-og",
+    "/oreo-blizzy",
+    "/sour-gusherz",
+    "/neon-sharpie",
+    "/warheadz",
+    "/sour-headband",
+    "/cheetah-piss",
+    "/og-chemjuice",
+    "/frog-poison",
+    "/candy-zeclair",
+    "/sherbanger",
+    "/blueberry-haze",
+    "/london-berry-cake",
+    "/govt-oasis",
+    "/blue-nerdz",
+    "/garlic-cream",
+    "/punch-breath",
+    "/papaya-cake",
+    "/georgia-pie",
+    "/scotty-og",
+    "/releases/catalog-velvet-gas-93",
+    "/releases/catalog-larry-bird",
+    "/releases/catalog-moutai",
+    "/releases/catalog-drip-n-dots",
+    "/releases/catalog-rolex-runtz",
+    "/releases/catalog-the-z",
+    "/releases/catalog-sweet-cream-5",
+    "/releases/catalog-birthday-cake",
+    "/releases/catalog-rs-11",
+    "/releases/catalog-gmo-cookies",
+    "/releases/catalog-satsuma-sour",
+    "/releases/catalog-sage-reserve-91",
+    "/releases/catalog-zero-boof",
+    "/releases/catalog-mclovin",
+    "/releases/catalog-boofberry-zilla",
+    "/releases/catalog-cheetah-piss-2",
+    "/releases/catalog-gorilla-glue-4",
+    "/releases/catalog-jack-herer",
+    "/releases/catalog-sour-cherry-tart",
+    "/releases/catalog-sour-diesel",
+    "/releases/catalog-sour-diesel-daily",
+    "/releases/catalog-r-dawg",
+    "/releases/catalog-peach-ring-gummiez",
+    "/releases/catalog-sfv-og",
+    "/releases/catalog-strawnana-punch",
+    "/releases/catalog-grape-gas-5",
+    "/releases/catalog-grape-gas-6",
+    "/releases/catalog-hash-burger",
+    "/releases/catalog-hashburger",
+    "/releases/catalog-pyxy-styx",
+    "/releases/catalog-yellow-zushi",
+    "/releases/catalog-zoap",
+    "/releases/catalog-custard-cream",
+    "/releases/catalog-boofzilla",
+    "/releases/catalog-grape-gas",
+    "/releases/catalog-grape-gas-2",
+    "/releases/catalog-valley-biscotti",
+    "/releases/catalog-blue-lobster",
+    "/releases/catalog-white-choco-chip",
+    "/releases/catalog-blueberry-og",
+    "/releases/catalog-oreo-blizzy",
+    "/releases/catalog-sour-gusherz",
+    "/releases/catalog-neon-sharpie",
+    "/releases/catalog-warheadz",
+    "/releases/catalog-sour-headband",
+    "/releases/catalog-cheetah-piss",
+    "/releases/catalog-og-chemjuice",
+    "/releases/catalog-frog-poison",
+    "/releases/catalog-candy-zeclair",
+    "/releases/catalog-sherbanger",
+    "/releases/catalog-blueberry-haze",
+    "/releases/catalog-london-berry-cake",
+    "/releases/catalog-govt-oasis",
+    "/releases/catalog-blue-nerdz",
+    "/releases/catalog-garlic-cream",
+    "/releases/catalog-punch-breath",
+    "/releases/catalog-garlic-cream-2",
+    "/releases/catalog-papaya-cake",
+    "/releases/catalog-georgia-pie",
+    "/releases/listing-sour-gusherz-2026-10-27",
+    "/releases/listing-rs-11-2026-10-27",
+    "/releases/listing-blueberry-haze-2026-10-27",
+    "/404"
+  ],
+  "totalPages": 127
+}

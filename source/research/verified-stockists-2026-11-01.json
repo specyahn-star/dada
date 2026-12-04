@@ -1,0 +1,79 @@
+[
+  {
+    "id": "strain-stars-farmingdale",
+    "name": "Strain Stars",
+    "region": "Long Island",
+    "address": "1815 Broadhollow Road, Farmingdale, NY 11735",
+    "menuUrl": "https://strainstarsny.com/stores/strain-stars/brands/dada",
+    "source": "https://strainstarsny.com/stores/strain-stars/brands/dada",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer\u2019s Dada brand menu publicly listed Dada flower and pre-roll products with prices and add-to-cart controls.",
+    "license": "OCM-CAURD-23-000016"
+  },
+  {
+    "id": "strong-strains-east-setauket",
+    "name": "Strong Strains",
+    "region": "Long Island",
+    "address": "19 Technology Drive, East Setauket, NY 11733",
+    "menuUrl": "https://strongstrains.com/stores/strong-strains/brands/dada",
+    "source": "https://strongstrains.com/stores/strong-strains/brands/dada",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer\u2019s Dada brand menu publicly listed multiple Dada flower products with prices and add-to-cart controls.",
+    "license": "OCM-CAURD-25-000272"
+  },
+  {
+    "id": "zenzest-queens",
+    "name": "ZenZest Queens & Nassau Long Island",
+    "region": "New York City",
+    "address": "272-06 Union Turnpike, Queens, NY 11040",
+    "menuUrl": "https://zenzest.com/stores/zenzest-queens/brands/dada-exotics",
+    "source": "https://zenzest.com/brands/dada-exotics",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer\u2019s Dada brand page says the brand is on the shelf at its Queens location and links to the live Dada menu.",
+    "license": "OCM-RETL-24-000247"
+  },
+  {
+    "id": "canna-buddha-bayside",
+    "name": "Canna Buddha Bayside",
+    "region": "New York City",
+    "address": "215-46 39th Avenue, Bayside, NY 11361",
+    "menuUrl": "https://cannabuddha.us/store/new-york/product/dada-exotics-flower-3-5-war-headz",
+    "source": "https://cannabuddha.us/store/new-york/product/dada-exotics-flower-3-5-war-headz",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer product page publicly showed Dada Exotics War Headz with a price and add-to-cart control.",
+    "license": "OCM-RETL-24-000197"
+  },
+  {
+    "id": "the-vault-staten-island",
+    "name": "The Vault Cannabis",
+    "region": "New York City",
+    "address": "1151 Hylan Boulevard, Staten Island, NY 10305",
+    "menuUrl": "https://thevaultsi.com/stores/the-vault-staten-island/brands/dada",
+    "source": "https://thevaultsi.com/stores/the-vault-staten-island/brands/dada",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer\u2019s Dada brand menu publicly displayed multiple Dada Exotics SKUs with prices and add-to-cart controls.",
+    "license": "OCM-RETL-24-000103"
+  },
+  {
+    "id": "elevate-cannabis-mount-vernon",
+    "name": "Elevate Cannabis Dispensary",
+    "region": "Hudson Valley",
+    "address": "127 South Terrace Avenue, Mount Vernon, NY 10550",
+    "menuUrl": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "source": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer\u2019s Dada brand menu publicly displayed multiple Dada products with prices and add-to-cart controls.",
+    "license": "NY OCM licensed adult-use retailer"
+  },
+  {
+    "id": "nuna-harvest-mount-vernon",
+    "name": "Nuna Harvest",
+    "region": "Hudson Valley",
+    "address": "696 Locust Street, Mount Vernon, NY 10552",
+    "menuUrl": "https://nunaharvest.com/stores/nuna-harvest/brands/da-da-exotics",
+    "source": "https://nunaharvest.com/stores/nuna-harvest/brands/da-da-exotics",
+    "lastVerified": "2026-11-01",
+    "evidence": "Retailer\u2019s Dada brand menu publicly listed Dada pre-roll products with prices and add-to-cart controls.",
+    "license": "OCM-CAURD-24-000140"
+  }
+]

@@ -1,0 +1,14 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import StrainCard from "../../components/StrainCard.astro";
+import CatalogFilters from "../../components/CatalogFilters.astro";
+import { completeStrains, collectionNames } from "../../data/catalog";
+export function getStaticPaths() { return ["exotics", "daily"].map((collection) => ({ params: { collection }, props: { collection } })); }
+const { collection } = Astro.props;
+const entries = completeStrains.filter((strain) => strain.collections.includes(collection)).sort((a, b) => Number(b.legacyNumber || 0) - Number(a.legacyNumber || 0));
+const isDaily = collection === "daily";
+---
+<Layout title={`${collectionNames[collection]} — The Collection & Strain Library`} description={`Explore the ${collectionNames[collection]} collection: ${entries.length} craft cannabis strain identities with genetics, flavor profiles, terpene notes and release history.`} image={isDaily ? "/manus-storage/campaign-b_763807f1.jpg" : "/manus-storage/campaign-a_b98e72ea.jpg"}>
+  <section class:list={["collection-hero", { dark: !isDaily }]}><div><p class="eyebrow">COLLECTION / {isDaily ? "02" : "01"} · {entries.length} STRAINS</p><h1>DADA<br />{isDaily ? "DAILY." : "EXOTICS."}</h1><p>{isDaily ? "A different pace. The same attention to detail." : "Exceptional cuts. Small batches. Selected with intention."}</p><a href="/collections" class="text-link">ALL COLLECTIONS ↗</a></div><img src={isDaily ? "/manus-storage/campaign-b_763807f1.jpg" : "/manus-storage/campaign-a_b98e72ea.jpg"} alt={`Original ${collectionNames[collection]} jar packaging`} width="2048" height="1365" /></section>
+  <section class="section catalog-section" id={isDaily ? "section-product-daily" : "section-products"}><CatalogFilters count={entries.length} collections={false} /><div class="strain-grid four-col">{entries.map((strain, index) => <StrainCard strain={strain} index={index} />)}</div></section>
+</Layout>

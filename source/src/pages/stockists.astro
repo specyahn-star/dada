@@ -1,0 +1,52 @@
+---
+import Layout from "../layouts/Layout.astro";
+import StockistMap from "../components/StockistMap.astro";
+import { formatDate, stockists, stockistSource, stockistDirections, stockistPlace, stockistLocationText } from "../data/catalog";
+
+const regions = ["All locations", "New York City", "Long Island", "Hudson Valley", "Upstate NY"];
+const ordered = [...stockists].sort((a, b) => a.name.localeCompare(b.name));
+const schema = {
+  "@context": "https://schema.org", "@type": "CollectionPage",
+  name: "Dada New York stockist directory", url: "https://dadaexotics.com/stockists",
+  mainEntity: { "@type": "ItemList", numberOfItems: stockists.length, itemListElement: ordered.map((store, index) => ({
+    "@type": "ListItem", position: index + 1,
+    item: { "@type": "LocalBusiness", name: store.name, alternateName: store.sourceNames.filter((name) => name !== store.name),
+      ...(store.address ? { address: { "@type": "PostalAddress", streetAddress: store.address.split(",")[0], addressLocality: store.address.split(",")[1]?.trim(), addressRegion: "NY", addressCountry: "US" } } : {}),
+      geo: { "@type": "GeoCoordinates", latitude: store.latitude, longitude: store.longitude }, url: store.menuUrl || store.website || stockistPlace(store) },
+  })) },
+};
+---
+<Layout title="Find Dada — New York Stockist Map & Directory | Dada Exotics" description={`Explore all ${stockists.length} distinct stockist locations on Dada's original website map. Search New York retailers, see store locations and get directions. Confirm current Dada availability before visiting.`} canonical="/stockists" schema={schema}>
+  <section class="page-intro">
+    <div class="intro-top mono"><span>NEW YORK / THE DADA NETWORK</span><span>{stockists.length} STOCKIST LOCATIONS</span></div>
+    <h1>KNOW<br /><span class="muted">WHERE.</span></h1>
+    <div class="intro-bottom"><p>Across the city. Across the state.<br />Every location from Dada’s original map.</p><a class="text-link" href={stockistSource.mapUrl} target="_blank" rel="noopener noreferrer">ORIGINAL DADA MAP ↗</a></div>
+  </section>
+  <section class="section" id="verified-directory">
+    <div class="notice"><span class="status-dot"></span><div><strong>The full original Dada directory — source checked {formatDate(stockistSource.checked)}.</strong><p>All {stockistSource.sourceEntryCount} entries from the original website map are represented here as {stockists.length} distinct locations. Repeated pins at exactly the same location are combined; all original listing names are retained. A map listing is not a promise of current Dada stock. Check the retailer’s menu or call ahead before visiting.</p></div></div>
+    <div class="stockist-toolbar">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="stockist-search" type="search" aria-label="Search stockist name, original listing name, address or region" placeholder="Search a stockist, address or region…" /></label>
+      <div class="filter-buttons" role="group" aria-label="Filter stockists by region">{regions.map((region, index) => <button data-region={index === 0 ? "all" : region} aria-pressed={index === 0 ? "true" : "false"}>{region}</button>)}</div>
+      <span id="stockist-count" class="mono stockist-count" aria-live="polite">{stockists.length} LOCATIONS</span>
+    </div>
+    <StockistMap entries={ordered} />
+    <p class="stockist-empty" hidden>No stockists match. Try another name or choose All locations.</p>
+    <div class="stockist-grid">
+      {ordered.map((store, index) => <article class="stockist-card" id={`store-${store.id}`} tabindex="-1" data-stockist data-stockist-id={store.id} data-name={`${store.name} ${store.sourceNames.join(" ")} ${store.region} ${store.address || ""}`.toLowerCase()} data-stockist-region={store.region}>
+        <p class="mono"><span class="stockist-number">{String(index + 1).padStart(2, "0")}</span>{store.region} / DADA MAP LISTING</p>
+        <h2>{store.name}</h2><p>{stockistLocationText(store)}</p>
+        {!store.address && <p class="stockist-evidence">Street address not supplied by the original map. Directions use the listed map pin.</p>}
+        {store.lastVerified ? <><p class="stockist-evidence">{store.evidence}</p><p class="stockist-verified mono">MENU EVIDENCE CHECKED {formatDate(store.lastVerified)} · CONFIRM CURRENT STOCK</p></> : <p class="stockist-evidence">Listed on Dada’s original website map. Check directly with the store for current Dada availability.</p>}
+        {store.sourceNames.some((name) => name !== store.name) && <details class="stockist-source-names"><summary>Original listing names</summary><ul>{store.sourceNames.map((name) => <li>{name}</li>)}</ul></details>}
+        <div class="stockist-actions">
+          {store.menuUrl && <a class="text-link" href={store.menuUrl} target="_blank" rel="noopener noreferrer">VIEW DADA MENU ↗</a>}
+          {!store.menuUrl && store.website && <a class="text-link" href={store.website} target="_blank" rel="noopener noreferrer">STORE WEBSITE ↗</a>}
+          <a class="text-link" href={stockistDirections(store)} target="_blank" rel="noopener noreferrer">DIRECTIONS ↗</a>
+          <a class="text-link" href={stockistPlace(store)} target="_blank" rel="noopener noreferrer">VIEW PLACE ↗</a>
+          <button type="button" class="show-on-map" data-show-on-map={store.id} disabled>SHOW ON MAP ↗</button>
+        </div>
+      </article>)}
+    </div>
+    <div class="directory-source"><p>This directory mirrors the stockist locations on <a href={stockistSource.pageUrl} target="_blank" rel="noopener noreferrer">Dada’s original website</a>. It is not a live inventory feed or an online store. Looking for a specific cultivar? Contact the retailer or check its menu. Dada does not accept cannabis orders through this site.</p><p>Names, available addresses and source map coordinates remain real text even when the map cannot load. Regional labels are browsing groups; use the pin for the exact listed location.</p></div>
+  </section>
+</Layout>
