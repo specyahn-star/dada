@@ -4,7 +4,7 @@
   "exportUrl": "https://www.google.com/maps/d/kml?mid=1s8tqZtgr7iTiwLInvA_iog67sptizBY&forcekml=1",
   "checked": "2026-11-11",
   "sourceEntryCount": 153,
-  "locationCount": 136,
+  "locationCount": 135,
   "entries": [
     {
       "id": "original-001",
@@ -482,7 +482,7 @@
     },
     {
       "id": "original-080",
-      "name": "Gaea\u2019s Garden Cannabis Micro Dispensary",
+      "name": "Gaea’s Garden Cannabis Micro Dispensary",
       "latitude": 40.7624263,
       "longitude": -73.8337967
     },
@@ -908,7 +908,7 @@
     },
     {
       "id": "original-151",
-      "name": "DeMarino\u2019s",
+      "name": "DeMarino’s",
       "latitude": 41.3697573,
       "longitude": -74.6886544
     },
@@ -923,6 +923,16 @@
       "name": "Happy Munkey",
       "latitude": 40.8634396,
       "longitude": -73.9256718
+    }
+  ],
+  "removedLocations": [
+    {
+      "name": "Black Market Cannabis Dispensary",
+      "sourceEntryIds": [
+        "original-097"
+      ],
+      "reason": "Closed: NY OCM lists Black Market Canna Co LLC (89 Main St, Poughkeepsie) as non-operational",
+      "removed": "2026-12-08"
     }
   ]
 }

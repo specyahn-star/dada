@@ -1,6 +1,6 @@
 # Dada Exotics — website
 
-The Dada Exotics website (“Grown Rare”), moved from Manus to GitHub Pages. This is the same site as https://dadaexotics-gkygpdwa.manus.space: 52 strain profiles, release history, Exotics and Daily collections, the full stockist map and directory (136 locations), About, FAQ and wholesale.
+The Dada Exotics website (“Grown Rare”), moved from Manus to GitHub Pages. This is the same site as https://dadaexotics-gkygpdwa.manus.space: 52 strain profiles, release history, Exotics and Daily collections, the full stockist map and directory (135 locations), About, FAQ and wholesale.
 
 ## How it's hosted
 
@@ -17,7 +17,10 @@ On every push to `main`, GitHub Actions runs `node scripts/build-pages.mjs`, whi
 - turns the 9 legacy URLs (`/home`, `/locations`, `/hashburger`, `/grape-gas-2` …) into instant redirect pages (GitHub Pages can't send server 301s);
 - adds `.nojekyll` so the `_astro/` folder is served;
 - **while there's no custom domain**, serves the site from `/dada/` (the `specyahn-star.github.io/dada/` draft URL), and marks every page `noindex` with a `Disallow: /` robots.txt so the draft never competes with dadaexotics.com in search;
-- **once a `CNAME` file exists**, serves from `/` with the production robots.txt, sitemap and indexing turned back on.
+- **once a `CNAME` file exists**, serves from `/` with the production robots.txt, sitemap and indexing turned back on, and adds any analytics / Search Console tags from `site.config.json`;
+- writes `_redirects` (true 301s for Cloudflare Pages / Netlify, ignored by GitHub Pages).
+
+**Launch:** see [`docs/LAUNCH.md`](docs/LAUNCH.md) for the pre-launch checklist, DNS steps and the Search Console / analytics baseline plan.
 
 ### First-time setup
 
@@ -51,7 +54,16 @@ npx --yes --package=pnpm@11.25.0 pnpm build
 rm -rf ../site && cp -r dist ../site
 ```
 
-Then commit and push. See `docs/manus-handoff.md` for the content rules (stable IDs, no invented dates or potency, etc.).
+Then commit and push. If you can't run the Astro build, these scripts update `site/` directly from the source data:
+
+- `python3 scripts/tools/render_stockists.py` re-renders the stockist map, directory, counts and `llms.txt` from `source/src/data/stockists.json`.
+- `python3 scripts/tools/og_cards.py` then `python3 scripts/tools/seo_meta.py` regenerate the 1200×630 social cards and per-page meta descriptions.
+
+### Monthly drop refresh
+
+"Latest drop" on the homepage and `/drops` is a dated snapshot of retailer menus. Refresh it monthly: check the stockists' Dada menus, update `status` ("listed" for what is on menus now) and `firstObserved` in `source/src/data/releases.json`, and update the date in the homepage note ("RETAILER MENUS CHECKED …") and the `/drops` notice. If a month is skipped, the date tells visitors how old the snapshot is.
+
+See `docs/manus-handoff.md` for the content rules (stable IDs, no invented dates or potency, etc.).
 
 ## Preview locally
 

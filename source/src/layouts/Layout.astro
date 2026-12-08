@@ -9,15 +9,23 @@ interface Props {
   image?: string;
   schema?: Record<string, any>;
   noindex?: boolean;
+  imageAlt?: string;
 }
-const { title, description: rawDescription, canonical = Astro.url.pathname, image = '/manus-storage/campaign-a_b98e72ea.jpg', schema, noindex = false } = Astro.props;
+const { title, description: rawDescription, canonical = Astro.url.pathname, image = '/og/default.jpg', imageAlt = 'Dada Exotics — Grown Rare. New York craft cannabis', schema, noindex = false } = Astro.props;
 const description = metaDescription(rawDescription);
 const origin = 'https://dadaexotics.com';
 const url = new URL(canonical, origin).href;
 const imageUrl = new URL(image, origin).href;
 const path = Astro.url.pathname;
-const nav = [['Strains', '/strains'], ['Current drops', '/drops'], ['Collections', '/collections'], ['Stockists', '/stockists'], ['About', '/about'], ['FAQ', '/faq']];
-const organization = { '@context': 'https://schema.org', '@type': 'Organization', name: 'Dada Exotics', url: origin, logo: origin + '/manus-storage/dada-logo_57573521.png', sameAs: ['https://www.instagram.com/dadaexoticsny'] };
+const nav = [['Strains', '/strains'], ['Latest drops', '/drops'], ['Collections', '/collections'], ['Stockists', '/stockists'], ['About', '/about'], ['FAQ', '/faq']];
+const organization = {
+  '@context': 'https://schema.org', '@type': 'Organization', name: 'Dada Exotics', alternateName: 'Dada', url: origin,
+  logo: origin + '/manus-storage/dada-logo_57573521.png', image: origin + '/og/default.jpg',
+  description: 'Dada Exotics is a New York craft cannabis brand: small-batch flower for adults 21+, sold through licensed New York dispensaries.',
+  slogan: 'Grown Rare.', email: 'info@dadaexotics.com', areaServed: { '@type': 'State', name: 'New York' },
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'wholesale enquiries', email: 'info@dadaexotics.com', areaServed: 'US-NY' }],
+  sameAs: ['https://www.instagram.com/dadaexoticsny'],
+};
 ---
 <!doctype html>
 <html lang="en">
@@ -36,16 +44,22 @@ const organization = { '@context': 'https://schema.org', '@type': 'Organization'
     <meta property="og:url" content={url} />
     <meta property="og:site_name" content="Dada Exotics" />
     <meta property="og:image" content={imageUrl} />
+    {imageUrl.includes("/og/") && <><meta property="og:image:type" content="image/jpeg" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /></>}
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
+    <meta name="twitter:image:alt" content={imageAlt} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(organization).replaceAll('<', '\\u003c')} />
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replaceAll('<', '\\u003c')} />}
+    <script is:inline>(function(){var d=document.documentElement;try{if(localStorage.getItem("dada-age-confirmed")!=="yes")d.classList.add("age-gate")}catch(e){d.classList.add("age-gate")}})()</script>
+    <link rel="stylesheet" href="/assets/age-gate.css" />
+    <script is:inline src="/assets/age-gate.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -75,7 +89,7 @@ const organization = { '@context': 'https://schema.org', '@type': 'Organization'
         if (nav) nav.hidden = open;
       });
       const dialog = document.querySelector<HTMLDialogElement>('#age-dialog');
-      // Content is always in the initial HTML. A visitor can choose the age preference prompt.
+      // Content is always in the initial HTML; /assets/age-gate.js opens this dialog until the visitor confirms 21+.
       document.querySelector('.age-reset')?.addEventListener('click', () => dialog?.showModal());
       document.querySelector('#age-yes')?.addEventListener('click', () => {
         try { localStorage.setItem('dada-age-confirmed', 'yes'); } catch {}
@@ -85,7 +99,7 @@ const organization = { '@context': 'https://schema.org', '@type': 'Organization'
         const message = document.querySelector<HTMLElement>('#age-declined');
         if (message) message.hidden = false;
       });
-      // A non-blocking entry confirmation preserves the accessible, crawlable archive.
+      // The gate covers the page for visitors but the archive stays in the HTML for crawlers.
       document.querySelectorAll<HTMLElement>('[data-age-confirm]').forEach(button => button.addEventListener('click', () => dialog?.showModal()));
     </script>
   </body>

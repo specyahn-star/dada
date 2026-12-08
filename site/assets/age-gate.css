@@ -1,0 +1,12 @@
+/* 21+ age gate: cover the page until the visitor confirms their age. */
+html.age-gate body { overflow: hidden; }
+html.age-gate body > :not(#age-dialog) { filter: blur(18px); pointer-events: none; user-select: none; }
+html.age-gate::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  background: #0d110c;
+}
+html.age-gate:has(#age-dialog[open])::after { content: none; }
+.age-dialog::backdrop { background: rgba(13, 17, 12, 0.94); backdrop-filter: blur(16px); }

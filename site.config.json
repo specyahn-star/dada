@@ -1,0 +1,7 @@
+{
+  "_comment": "Launch instrumentation. Fill these in, commit, and the next production build (once CNAME exists) adds them to every page. Draft builds never include them.",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
+  "ga4MeasurementId": "",
+  "plausibleDomain": ""
+}

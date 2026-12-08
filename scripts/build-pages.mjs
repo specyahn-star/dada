@@ -61,6 +61,34 @@ for (const [from, to] of Object.entries(redirects)) {
   );
 }
 
+// 1b. A `_redirects` file with real 301s for hosts that honour it (Cloudflare Pages,
+// Netlify). GitHub Pages ignores it and serves the HTML redirects above instead.
+fs.writeFileSync(
+  path.join(outDir, "_redirects"),
+  "# Legacy Framer URLs -> new canonical pages (301). Generated from site/redirects.json.\n" +
+    Object.entries(redirects)
+      .flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
+      .join("\n") +
+    "\n",
+);
+
+// 1c. Launch instrumentation from site.config.json (production builds only).
+const configPath = path.join(repoRoot, "site.config.json");
+const config = fs.existsSync(configPath) ? JSON.parse(fs.readFileSync(configPath, "utf8")) : {};
+const headTags = [];
+if (!isDraft) {
+  if (config.googleSiteVerification) headTags.push(`<meta name="google-site-verification" content="${esc(config.googleSiteVerification)}">`);
+  if (config.bingSiteVerification) headTags.push(`<meta name="msvalidate.01" content="${esc(config.bingSiteVerification)}">`);
+  if (config.ga4MeasurementId) {
+    const id = esc(config.ga4MeasurementId);
+    headTags.push(
+      `<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script>` +
+        `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${id}");</script>`,
+    );
+  }
+  if (config.plausibleDomain) headTags.push(`<script defer data-domain="${esc(config.plausibleDomain)}" src="https://plausible.io/js/script.outbound-links.js"></script>`);
+}
+
 // 2. Rewrite root-relative URLs for a sub-path deployment, and mark drafts noindex.
 const attr = /(\s(?:href|src|action|poster|data-src)=")\/(?!\/)/g;
 let pages = 0;
@@ -75,6 +103,7 @@ function walk(dir) {
         html = html.replace(/<meta name="robots" content="[^"]*">/g, "");
         html = html.replace(/<head>/, '<head><meta name="robots" content="noindex,nofollow">');
       }
+      if (headTags.length) html = html.replace("</head>", headTags.join("") + "</head>");
       fs.writeFileSync(full, html);
       pages++;
     }
@@ -94,5 +123,6 @@ if (hasCname) fs.copyFileSync(cnamePath, path.join(outDir, "CNAME"));
 console.log(
   `Built ${pages} HTML pages into ${path.relative(repoRoot, outDir)}/ ` +
     `(base: "${base || "/"}", ${isDraft ? "draft — noindex" : "production"}, ` +
-    `${Object.keys(redirects).length} redirects${hasCname ? ", CNAME included" : ""})`,
+    `${Object.keys(redirects).length} redirects${hasCname ? ", CNAME included" : ""}` +
+    `${headTags.length ? `, ${headTags.length} analytics/verification tags` : ""})`,
 );

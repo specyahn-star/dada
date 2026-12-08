@@ -3,7 +3,7 @@
     "id": "dada-map-eff680576ee9",
     "name": "My Bud 420",
     "region": "New York City",
-    "address": null,
+    "address": "1798 E Tremont Ave, Bronx, NY 10460",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -17,13 +17,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-001",
     "sourceNames": ["My Bud 420"],
-    "sourceEntryIds": ["original-001", "original-126"]
+    "sourceEntryIds": ["original-001", "original-126"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-f8540a2ca82d",
     "name": "ConBud",
     "region": "New York City",
-    "address": null,
+    "address": "85 Delancey St, New York, NY 10002",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -37,13 +38,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-002",
     "sourceNames": ["ConBud"],
-    "sourceEntryIds": ["original-002"]
+    "sourceEntryIds": ["original-002"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-3cb288b2eca9",
     "name": "Planet Nugg Weed Dispensary & Delivery",
     "region": "Long Island",
-    "address": null,
+    "address": "2043 Wellwood Ave, Farmingdale, NY 11735",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -57,13 +59,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-003",
     "sourceNames": ["Planet Nugg Weed Dispensary & Delivery"],
-    "sourceEntryIds": ["original-003"]
+    "sourceEntryIds": ["original-003"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-4bd629f23100",
     "name": "Kaya Bliss Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "8412 3rd Ave, Brooklyn, NY 11209",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -77,13 +80,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-004",
     "sourceNames": ["Kaya Bliss Dispensary"],
-    "sourceEntryIds": ["original-004"]
+    "sourceEntryIds": ["original-004"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7f7ee5e8bf72",
     "name": "Stashmaster Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "1119 Broadway, Brooklyn, NY 11221",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -97,13 +101,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-005",
     "sourceNames": ["Stashmaster Dispensary"],
-    "sourceEntryIds": ["original-005"]
+    "sourceEntryIds": ["original-005"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-b47afa47a88d",
     "name": "Jungle Kingdom Flower Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "515 Nostrand Ave, Brooklyn, NY 11216",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -117,13 +122,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-006",
     "sourceNames": ["Jungle Kingdom Flower Dispensary"],
-    "sourceEntryIds": ["original-006"]
+    "sourceEntryIds": ["original-006"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-e715e10f5443",
     "name": "Cannalicious",
     "region": "New York City",
-    "address": null,
+    "address": "435 5th Ave, Brooklyn, NY 11215",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -137,13 +143,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-007",
     "sourceNames": ["Cannalicious"],
-    "sourceEntryIds": ["original-007"]
+    "sourceEntryIds": ["original-007"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-e21bdd25b047",
     "name": "Silver Cannabis Company Weed Dispensary Albany",
     "region": "Upstate NY",
-    "address": null,
+    "address": "10 Executive Park Dr, Albany, NY 12203",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -157,13 +164,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-008",
     "sourceNames": ["Silver Cannabis Company Weed Dispensary Albany"],
-    "sourceEntryIds": ["original-008"]
+    "sourceEntryIds": ["original-008"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-65c7f1f71f9d",
     "name": "FlynnStoned Cannabis Company - Chelsea Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "206 8th Ave, New York, NY 10011",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -177,7 +185,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-009",
     "sourceNames": ["FlynnStoned Cannabis Company - Chelsea Dispensary"],
-    "sourceEntryIds": ["original-009"]
+    "sourceEntryIds": ["original-009"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "nuna-harvest-mount-vernon",
@@ -189,7 +198,7 @@
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
     "lastVerified": "2026-11-01",
-    "evidence": "Retailer\u2019s Dada brand menu publicly listed Dada pre-roll products with prices and add-to-cart controls.",
+    "evidence": "Retailer’s Dada brand menu publicly listed Dada pre-roll products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://nunaharvest.com/stores/nuna-harvest/brands/da-da-exotics",
     "license": "OCM-CAURD-24-000140",
     "latitude": 40.9262831,
@@ -203,7 +212,7 @@
     "id": "dada-map-2a2ab763da96",
     "name": "Strains For Life Powered by Indoor",
     "region": "New York City",
-    "address": null,
+    "address": "3543 Broadway, New York, NY 10031",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -217,13 +226,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-011",
     "sourceNames": ["Strains For Life Powered by Indoor"],
-    "sourceEntryIds": ["original-011"]
+    "sourceEntryIds": ["original-011"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-0d44fb7214f5",
     "name": "The Flowery Dispensary Chinatown",
     "region": "New York City",
-    "address": null,
+    "address": "70 Canal St, New York, NY 10002",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -237,13 +247,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-012",
     "sourceNames": ["The Flowery Dispensary Chinatown"],
-    "sourceEntryIds": ["original-012"]
+    "sourceEntryIds": ["original-012"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-dbf726b81e14",
     "name": "The Flowery Dispensary Queens",
     "region": "New York City",
-    "address": null,
+    "address": "63-54 108th St, Forest Hills, NY 11375",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -257,13 +268,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-013",
     "sourceNames": ["The Flowery Dispensary Queens"],
-    "sourceEntryIds": ["original-013"]
+    "sourceEntryIds": ["original-013"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-30796e39ced3",
     "name": "Kings House of Fire - Westchester's Largest Cannabis Dispensary",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "3006 E Main St, Cortlandt Manor, NY 10567",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -276,16 +288,15 @@
     "longitude": -73.8781613,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-014",
-    "sourceNames": [
-      "Kings House of Fire - Westchester's Largest Cannabis Dispensary"
-    ],
-    "sourceEntryIds": ["original-014"]
+    "sourceNames": ["Kings House of Fire - Westchester's Largest Cannabis Dispensary"],
+    "sourceEntryIds": ["original-014"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-cdc6af3810fe",
     "name": "Indoor Treez: Licensed NYC Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "584 8th Ave, New York, NY 10018",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -299,13 +310,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-015",
     "sourceNames": ["Indoor Treez: Licensed NYC Dispensary"],
-    "sourceEntryIds": ["original-015"]
+    "sourceEntryIds": ["original-015"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7bc5f14c75d5",
     "name": "Cannadreams Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "862 9th Ave, New York, NY 10019",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -319,13 +331,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-016",
     "sourceNames": ["Cannadreams Dispensary"],
-    "sourceEntryIds": ["original-016"]
+    "sourceEntryIds": ["original-016"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-013a4385064a",
     "name": "NY Elite Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "42-15 Bell Blvd, Bayside, NY 11361",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -339,13 +352,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-017",
     "sourceNames": ["NY Elite Dispensary"],
-    "sourceEntryIds": ["original-017"]
+    "sourceEntryIds": ["original-017"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-43eae7d3466c",
     "name": "The Flowery",
     "region": "New York City",
-    "address": null,
+    "address": "3022 Veterans Rd W, Staten Island, NY 10309",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -359,13 +373,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-018",
     "sourceNames": ["The Flowery"],
-    "sourceEntryIds": ["original-018"]
+    "sourceEntryIds": ["original-018"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-6e2f98a38970",
     "name": "Puro Vita | Legal Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "288 Flushing Ave, Brooklyn, NY 11205",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -379,13 +394,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-019",
     "sourceNames": ["Puro Vita | Legal Cannabis Dispensary"],
-    "sourceEntryIds": ["original-019"]
+    "sourceEntryIds": ["original-019"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-4b905fe48958",
     "name": "Cannabis Realm of New York",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "475 Central Ave, White Plains, NY 10606",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -399,7 +415,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-020",
     "sourceNames": ["Cannabis Realm of New York"],
-    "sourceEntryIds": ["original-020"]
+    "sourceEntryIds": ["original-020"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-d4c7432b699c",
@@ -431,7 +448,7 @@
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
     "lastVerified": "2026-11-01",
-    "evidence": "Retailer\u2019s Dada brand menu publicly listed Dada flower and pre-roll products with prices and add-to-cart controls.",
+    "evidence": "Retailer’s Dada brand menu publicly listed Dada flower and pre-roll products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://strainstarsny.com/stores/strain-stars/brands/dada",
     "license": "OCM-CAURD-23-000016",
     "latitude": 40.7449663,
@@ -445,7 +462,7 @@
     "id": "dada-map-67ddd30caab8",
     "name": "Treehouse Cannabis Dispensary & Weed Delivery - Rockland County",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "28 Route 59, Nyack, NY 10960",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -458,16 +475,15 @@
     "longitude": -73.9333048,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-023",
-    "sourceNames": [
-      "Treehouse Cannabis Dispensary & Weed Delivery - Rockland County"
-    ],
-    "sourceEntryIds": ["original-023"]
+    "sourceNames": ["Treehouse Cannabis Dispensary & Weed Delivery - Rockland County"],
+    "sourceEntryIds": ["original-023"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-a6f8edbb8d9b",
     "name": "FISHKILL CANNABIS",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "814 Route 52, Fishkill, NY 12524",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -481,13 +497,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-024",
     "sourceNames": ["FISHKILL CANNABIS"],
-    "sourceEntryIds": ["original-024"]
+    "sourceEntryIds": ["original-024"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-a36f76b6ab61",
     "name": "Catskill Mountain High Dispensary",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "308 Plaza Rd, Kingston, NY 12401",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -501,13 +518,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-025",
     "sourceNames": ["Catskill Mountain High Dispensary"],
-    "sourceEntryIds": ["original-025"]
+    "sourceEntryIds": ["original-025"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-8557a16cc61c",
     "name": "The Travel Agency: A Cannabis Store - Fifth Avenue",
     "region": "New York City",
-    "address": null,
+    "address": "587 5th Ave, New York, NY 10017",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -521,13 +539,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-026",
     "sourceNames": ["The Travel Agency: A Cannabis Store - Fifth Avenue"],
-    "sourceEntryIds": ["original-026"]
+    "sourceEntryIds": ["original-026"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-8296ec345b48",
     "name": "The Travel Agency: A Cannabis Store - Union Square",
     "region": "New York City",
-    "address": null,
+    "address": "835 Broadway, New York, NY 10003",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -541,13 +560,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-027",
     "sourceNames": ["The Travel Agency: A Cannabis Store - Union Square"],
-    "sourceEntryIds": ["original-027"]
+    "sourceEntryIds": ["original-027"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-5f70a46e677a",
     "name": "The Travel Agency: A Cannabis Store - SoHo",
     "region": "New York City",
-    "address": null,
+    "address": "598 Broadway, New York, NY 10012",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -561,13 +581,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-028",
     "sourceNames": ["The Travel Agency: A Cannabis Store - SoHo"],
-    "sourceEntryIds": ["original-028"]
+    "sourceEntryIds": ["original-028"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-54b75c02cf1d",
     "name": "The Travel Agency: A Cannabis Store - Downtown Brooklyn",
     "region": "New York City",
-    "address": null,
+    "address": "118 Flatbush Ave, Brooklyn, NY 11217",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -581,13 +602,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-029",
     "sourceNames": ["The Travel Agency: A Cannabis Store - Downtown Brooklyn"],
-    "sourceEntryIds": ["original-029"]
+    "sourceEntryIds": ["original-029"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-75e1a298cccb",
     "name": "Lighthouse Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "381 Broadway, New York, NY 10013",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -601,13 +623,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-030",
     "sourceNames": ["Lighthouse Cannabis Dispensary"],
-    "sourceEntryIds": ["original-030"]
+    "sourceEntryIds": ["original-030"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-b56ddee55203",
     "name": "Clouditude Dispensary & Weed Delivery - Staten Island",
     "region": "New York City",
-    "address": null,
+    "address": "4034 Hylan Blvd, Staten Island, NY 10308",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -621,13 +644,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-031",
     "sourceNames": ["Clouditude Dispensary & Weed Delivery - Staten Island"],
-    "sourceEntryIds": ["original-031"]
+    "sourceEntryIds": ["original-031"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-dfbcb6930d6c",
     "name": "FlynnStoned Cannabis - Staten Island",
     "region": "New York City",
-    "address": null,
+    "address": "755 Forest Ave, Staten Island, NY 10310",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -640,17 +664,15 @@
     "longitude": -74.1143673,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-032",
-    "sourceNames": [
-      "FlynnStoned Cannabis - Staten Island",
-      "FlynnStoned Cannabis Dispensary - Staten Island"
-    ],
-    "sourceEntryIds": ["original-032", "original-051", "original-067"]
+    "sourceNames": ["FlynnStoned Cannabis - Staten Island", "FlynnStoned Cannabis Dispensary - Staten Island"],
+    "sourceEntryIds": ["original-032", "original-051", "original-067"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-164e0c40c0dc",
     "name": "Terp Bros Dispensary - Astoria, Queens NY",
     "region": "New York City",
-    "address": null,
+    "address": "36-10 Ditmars Blvd, Astoria, NY 11105",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -664,13 +686,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-033",
     "sourceNames": ["Terp Bros Dispensary - Astoria, Queens NY"],
-    "sourceEntryIds": ["original-033"]
+    "sourceEntryIds": ["original-033"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-e0ee8cc0c3af",
     "name": "Leafology Cannabis Company",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "244 Main St, White Plains, NY 10601",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -684,13 +707,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-034",
     "sourceNames": ["Leafology Cannabis Company"],
-    "sourceEntryIds": ["original-034"]
+    "sourceEntryIds": ["original-034"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-ddeeb6ac3910",
     "name": "Vereleaf Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "383 8th Ave, New York, NY 10001",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -704,7 +728,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-035",
     "sourceNames": ["Vereleaf Cannabis Dispensary"],
-    "sourceEntryIds": ["original-035"]
+    "sourceEntryIds": ["original-035"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-74db7f62449b",
@@ -730,7 +755,7 @@
     "id": "dada-map-ac2a744b494e",
     "name": "Root 9 Dispensary",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "1546 Route 9, Wappingers Falls, NY 12590",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -744,13 +769,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-037",
     "sourceNames": ["Root 9 Dispensary"],
-    "sourceEntryIds": ["original-037"]
+    "sourceEntryIds": ["original-037"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-50e4b33213a0",
     "name": "Flynnstoned Cannabis Company",
     "region": "Upstate NY",
-    "address": null,
+    "address": "143 George St, Oswego, NY 13126",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -764,13 +790,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-038",
     "sourceNames": ["Flynnstoned Cannabis Company"],
-    "sourceEntryIds": ["original-038", "original-077", "original-086"]
+    "sourceEntryIds": ["original-038", "original-077", "original-086"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-34fb8eaf385a",
     "name": "Riverbend Dispensary",
     "region": "Upstate NY",
-    "address": null,
+    "address": "531 Warren St, Hudson, NY 12534",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -784,13 +811,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-039",
     "sourceNames": ["Riverbend Dispensary"],
-    "sourceEntryIds": ["original-039"]
+    "sourceEntryIds": ["original-039"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-b85a5cc205d5",
     "name": "Bronx Joint Dispensary | Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "925 Hunts Point Ave, Bronx, NY 10459",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -803,17 +831,15 @@
     "longitude": -73.8914534,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-040",
-    "sourceNames": [
-      "Bronx Joint Dispensary | Cannabis Dispensary",
-      "Bronx Joint Dispensary Cannabis"
-    ],
-    "sourceEntryIds": ["original-040", "original-066"]
+    "sourceNames": ["Bronx Joint Dispensary | Cannabis Dispensary", "Bronx Joint Dispensary Cannabis"],
+    "sourceEntryIds": ["original-040", "original-066"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-2abafa5bda33",
     "name": "All Good Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "3405 Avenue H, Brooklyn, NY 11210",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -827,13 +853,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-041",
     "sourceNames": ["All Good Dispensary"],
-    "sourceEntryIds": ["original-041"]
+    "sourceEntryIds": ["original-041"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-c8be69cd3b92",
     "name": "House of Strains Cannabis Dispensary Weed Delivery NYC",
     "region": "New York City",
-    "address": null,
+    "address": "161-05 29th Ave, Flushing, NY 11358",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -847,13 +874,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-042",
     "sourceNames": ["House of Strains Cannabis Dispensary Weed Delivery NYC"],
-    "sourceEntryIds": ["original-042"]
+    "sourceEntryIds": ["original-042"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-445c1b3a262b",
     "name": "Farmers Choice Dispensary",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "18 Westage Dr Ste 7, Fishkill, NY 12524",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -867,13 +895,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-043",
     "sourceNames": ["Farmers Choice Dispensary"],
-    "sourceEntryIds": ["original-043"]
+    "sourceEntryIds": ["original-043"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-23680e60dcfd",
     "name": "Lenox Hill Cannabis Co. Dispensary & Weed Delivery NYC",
     "region": "New York City",
-    "address": null,
+    "address": "334 E 73rd St, New York, NY 10021",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -886,17 +915,15 @@
     "longitude": -73.9562664,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-044",
-    "sourceNames": [
-      "Lenox Hill Cannabis Co. Dispensary & Weed Delivery NYC",
-      "Lenox Hill Cannabis Dispensary & Weed Delivery Upper East Side"
-    ],
-    "sourceEntryIds": ["original-044", "original-117"]
+    "sourceNames": ["Lenox Hill Cannabis Co. Dispensary & Weed Delivery NYC", "Lenox Hill Cannabis Dispensary & Weed Delivery Upper East Side"],
+    "sourceEntryIds": ["original-044", "original-117"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-39798b1ecf4e",
     "name": "Bedford Club: Recreational Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "1102 Bedford Ave, Brooklyn, NY 11216",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -910,13 +937,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-046",
     "sourceNames": ["Bedford Club: Recreational Cannabis Dispensary"],
-    "sourceEntryIds": ["original-046"]
+    "sourceEntryIds": ["original-046"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-ff271e00273c",
     "name": "Brooklyn Organic Buds",
     "region": "New York City",
-    "address": null,
+    "address": "623 Bergen St, Brooklyn, NY 11238",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -930,13 +958,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-047",
     "sourceNames": ["Brooklyn Organic Buds"],
-    "sourceEntryIds": ["original-047"]
+    "sourceEntryIds": ["original-047"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7c23503cd2ed",
     "name": "Mister Greens",
     "region": "Upstate NY",
-    "address": null,
+    "address": "81 Wolf Rd, Colonie, NY 12205",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -950,13 +979,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-048",
     "sourceNames": ["Mister Greens"],
-    "sourceEntryIds": ["original-048"]
+    "sourceEntryIds": ["original-048"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-cbaa34106806",
     "name": "Culture House: NYC Licensed Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "958 Avenue of the Americas, New York, NY 10001",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -970,13 +1000,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-049",
     "sourceNames": ["Culture House: NYC Licensed Cannabis Dispensary"],
-    "sourceEntryIds": ["original-049"]
+    "sourceEntryIds": ["original-049"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-14fad05ea860",
     "name": "FlynnStoned Cannabis Company - Bay Ridge",
     "region": "New York City",
-    "address": null,
+    "address": "8112 5th Ave, Brooklyn, NY 11209",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -989,17 +1020,15 @@
     "longitude": -74.0247679,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-050",
-    "sourceNames": [
-      "FlynnStoned Cannabis Company - Bay Ridge",
-      "FlynnStoned Cannabis Company - Bay Ridge Dispensary"
-    ],
-    "sourceEntryIds": ["original-050", "original-122"]
+    "sourceNames": ["FlynnStoned Cannabis Company - Bay Ridge", "FlynnStoned Cannabis Company - Bay Ridge Dispensary"],
+    "sourceEntryIds": ["original-050", "original-122"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-2032d63c8d59",
     "name": "Greene Street Weed Dispensary And Delivery Brooklyn",
     "region": "New York City",
-    "address": null,
+    "address": "3448 Nostrand Ave, Brooklyn, NY 11229",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1013,13 +1042,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-052",
     "sourceNames": ["Greene Street Weed Dispensary And Delivery Brooklyn"],
-    "sourceEntryIds": ["original-052"]
+    "sourceEntryIds": ["original-052"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-645466dbd750",
     "name": "Say Less",
     "region": "New York City",
-    "address": null,
+    "address": "3764 E Tremont Ave, Bronx, NY 10465",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1033,13 +1063,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-053",
     "sourceNames": ["Say Less"],
-    "sourceEntryIds": ["original-053"]
+    "sourceEntryIds": ["original-053"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7997145639f1",
     "name": "IGNYTE - Legal Cannabis Dispensary - NYC Legal Weed Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "145-18 14th Ave, Whitestone, NY 11357",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1052,16 +1083,15 @@
     "longitude": -73.8217055,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-054",
-    "sourceNames": [
-      "IGNYTE - Legal Cannabis Dispensary - NYC Legal Weed Dispensary"
-    ],
-    "sourceEntryIds": ["original-054"]
+    "sourceNames": ["IGNYTE - Legal Cannabis Dispensary - NYC Legal Weed Dispensary"],
+    "sourceEntryIds": ["original-054"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-36aef3c366a2",
     "name": "IGNYTE - Legal Cannabis Dispensary - Brooklyn Legal Weed Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "387 Van Brunt St, Brooklyn, NY 11231",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1074,16 +1104,15 @@
     "longitude": -74.0142012,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-055",
-    "sourceNames": [
-      "IGNYTE - Legal Cannabis Dispensary - Brooklyn Legal Weed Dispensary"
-    ],
-    "sourceEntryIds": ["original-055"]
+    "sourceNames": ["IGNYTE - Legal Cannabis Dispensary - Brooklyn Legal Weed Dispensary"],
+    "sourceEntryIds": ["original-055"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-dc07f618525b",
     "name": "Dankley Licensed Cannabis Dispensary",
     "region": "Long Island",
-    "address": null,
+    "address": "219-17 Hillside Ave, Queens Village, NY 11427",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1097,13 +1126,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-056",
     "sourceNames": ["Dankley Licensed Cannabis Dispensary"],
-    "sourceEntryIds": ["original-056"]
+    "sourceEntryIds": ["original-056"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-52866fc97d4b",
     "name": "Silk Road NYC | Legal Recreational Weed Dispensary & Fast Delivery in Jamaica Queens",
     "region": "New York City",
-    "address": null,
+    "address": "166-30 Jamaica Ave, Jamaica, NY 11432",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1116,16 +1146,15 @@
     "longitude": -73.7927919,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-057",
-    "sourceNames": [
-      "Silk Road NYC | Legal Recreational Weed Dispensary & Fast Delivery in Jamaica Queens"
-    ],
-    "sourceEntryIds": ["original-057"]
+    "sourceNames": ["Silk Road NYC | Legal Recreational Weed Dispensary & Fast Delivery in Jamaica Queens"],
+    "sourceEntryIds": ["original-057"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-1b39b0dbe0ba",
     "name": "Le Flora - Manhattan Cannabis Store",
     "region": "New York City",
-    "address": null,
+    "address": "111 Fulton St, New York, NY 10038",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1139,13 +1168,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-058",
     "sourceNames": ["Le Flora - Manhattan Cannabis Store"],
-    "sourceEntryIds": ["original-058", "original-068"]
+    "sourceEntryIds": ["original-058", "original-068"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-2d574972f8a9",
     "name": "The Emerald Manhattan",
     "region": "New York City",
-    "address": null,
+    "address": "1190 Lexington Ave, New York, NY 10028",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1159,13 +1189,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-059",
     "sourceNames": ["The Emerald Manhattan"],
-    "sourceEntryIds": ["original-059"]
+    "sourceEntryIds": ["original-059"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7a296feac073",
     "name": "The Emerald",
     "region": "New York City",
-    "address": null,
+    "address": "85 Suydam St, Brooklyn, NY 11221",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1179,13 +1210,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-060",
     "sourceNames": ["The Emerald"],
-    "sourceEntryIds": ["original-060"]
+    "sourceEntryIds": ["original-060"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-f621c645a7dc",
     "name": "Indoor Treez: Licensed NYC Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "157-48 Cross Bay Blvd, Howard Beach, NY 11414",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1199,13 +1231,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-061",
     "sourceNames": ["Indoor Treez: Licensed NYC Dispensary"],
-    "sourceEntryIds": ["original-061"]
+    "sourceEntryIds": ["original-061"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-e2c8c2d68863",
     "name": "Altocanna Licensed Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "110 Chambers St, New York, NY 10007",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1219,7 +1252,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-062",
     "sourceNames": ["Altocanna Licensed Cannabis Dispensary"],
-    "sourceEntryIds": ["original-062"]
+    "sourceEntryIds": ["original-062"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "elevate-cannabis-mount-vernon",
@@ -1231,7 +1265,7 @@
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
     "lastVerified": "2026-11-01",
-    "evidence": "Retailer\u2019s Dada brand menu publicly displayed multiple Dada products with prices and add-to-cart controls.",
+    "evidence": "Retailer’s Dada brand menu publicly displayed multiple Dada products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
     "license": "NY OCM licensed adult-use retailer",
     "latitude": 40.9093075,
@@ -1245,7 +1279,7 @@
     "id": "dada-map-e948e5c020ec",
     "name": "High Rollers Cannabis",
     "region": "Upstate NY",
-    "address": null,
+    "address": "909 State Route 9 Suite 3, Queensbury, NY 12804",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1259,13 +1293,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-064",
     "sourceNames": ["High Rollers Cannabis"],
-    "sourceEntryIds": ["original-064"]
+    "sourceEntryIds": ["original-064"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-21139891dac3",
     "name": "Twisted Vibration Dispensary Weed Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "301 Broadway, Brooklyn, NY 11211",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1279,7 +1314,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-065",
     "sourceNames": ["Twisted Vibration Dispensary Weed Delivery"],
-    "sourceEntryIds": ["original-065"]
+    "sourceEntryIds": ["original-065"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-bbe53e24af0f",
@@ -1305,7 +1341,7 @@
     "id": "dada-map-12e09370dee2",
     "name": "Toke Cannabis Dispensary & Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "471 McLean Ave, Yonkers, NY 10705",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1319,13 +1355,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-070",
     "sourceNames": ["Toke Cannabis Dispensary & Delivery"],
-    "sourceEntryIds": ["original-070"]
+    "sourceEntryIds": ["original-070"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-a38287c18237",
     "name": "Browncroft Budz Dispensary",
     "region": "Upstate NY",
-    "address": null,
+    "address": "722 N Winton Rd, Rochester, NY 14609",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1339,13 +1376,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-071",
     "sourceNames": ["Browncroft Budz Dispensary"],
-    "sourceEntryIds": ["original-071"]
+    "sourceEntryIds": ["original-071"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-52f61f6181e2",
     "name": "High Tidez Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "1019 Surf Ave, Brooklyn, NY 11224",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1359,13 +1397,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-072",
     "sourceNames": ["High Tidez Cannabis Dispensary"],
-    "sourceEntryIds": ["original-072"]
+    "sourceEntryIds": ["original-072"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-2436248c7504",
     "name": "Central Budz Dispensary Yonkers",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "2247 Central Park Ave, Yonkers, NY 10710",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1379,13 +1418,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-073",
     "sourceNames": ["Central Budz Dispensary Yonkers"],
-    "sourceEntryIds": ["original-073"]
+    "sourceEntryIds": ["original-073"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-1bf243bd6e2e",
     "name": "FlynnStoned Cannabis Company",
     "region": "Upstate NY",
-    "address": null,
+    "address": "125 State St, Rochester, NY 14614",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1398,17 +1438,15 @@
     "longitude": -77.6147914,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-074",
-    "sourceNames": [
-      "FlynnStoned Cannabis Company",
-      "Flynnstoned Cannabis Rochester State St"
-    ],
-    "sourceEntryIds": ["original-074", "original-087", "original-133"]
+    "sourceNames": ["FlynnStoned Cannabis Company", "Flynnstoned Cannabis Rochester State St"],
+    "sourceEntryIds": ["original-074", "original-087", "original-133"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-0704d1287f7c",
     "name": "Flynnstoned Cannabis Company",
     "region": "Upstate NY",
-    "address": null,
+    "address": "714 W Ridge Rd, Rochester, NY 14615",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1422,13 +1460,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-075",
     "sourceNames": ["Flynnstoned Cannabis Company"],
-    "sourceEntryIds": ["original-075", "original-088", "original-134"]
+    "sourceEntryIds": ["original-075", "original-088", "original-134"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-09b24b3bfdbf",
     "name": "Caffiend The Bushwick Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "892 Wyckoff Ave, Brooklyn, NY 11237",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1442,13 +1481,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-076",
     "sourceNames": ["Caffiend The Bushwick Dispensary"],
-    "sourceEntryIds": ["original-076"]
+    "sourceEntryIds": ["original-076"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-841294682fb5",
     "name": "The Flowery Dispensary Brooklyn",
     "region": "New York City",
-    "address": null,
+    "address": "692 Grand St, Brooklyn, NY 11211",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1462,7 +1502,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-078",
     "sourceNames": ["The Flowery Dispensary Brooklyn"],
-    "sourceEntryIds": ["original-078"]
+    "sourceEntryIds": ["original-078"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "zenzest-queens",
@@ -1474,23 +1515,21 @@
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
     "lastVerified": "2026-11-01",
-    "evidence": "Retailer\u2019s Dada brand page says the brand is on the shelf at its Queens location and links to the live Dada menu.",
+    "evidence": "Retailer’s Dada brand page says the brand is on the shelf at its Queens location and links to the live Dada menu.",
     "menuEvidenceSource": "https://zenzest.com/brands/dada-exotics",
     "license": "OCM-RETL-24-000247",
     "latitude": 40.7520904,
     "longitude": -73.7018525,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-079",
-    "sourceNames": [
-      "ZenZest Weed Dispensary Nassau Long Island and Queens & Cannabis Delivery"
-    ],
+    "sourceNames": ["ZenZest Weed Dispensary Nassau Long Island and Queens & Cannabis Delivery"],
     "sourceEntryIds": ["original-079"]
   },
   {
     "id": "dada-map-a0766ad300db",
-    "name": "Gaea\u2019s Garden Cannabis Micro Dispensary",
+    "name": "Gaea’s Garden Cannabis Micro Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "134-24 Northern Blvd, Flushing, NY 11354",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1503,14 +1542,15 @@
     "longitude": -73.8337967,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-080",
-    "sourceNames": ["Gaea\u2019s Garden Cannabis Micro Dispensary"],
-    "sourceEntryIds": ["original-080"]
+    "sourceNames": ["Gaea’s Garden Cannabis Micro Dispensary"],
+    "sourceEntryIds": ["original-080"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-bde402c6a756",
     "name": "KushKlub Dispensary & Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "186 Orchard St, New York, NY 10002",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1523,17 +1563,15 @@
     "longitude": -73.9881508,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-081",
-    "sourceNames": [
-      "KushKlub Dispensary & Delivery",
-      "KushKlub NYC Dispensary & Delivery"
-    ],
-    "sourceEntryIds": ["original-081", "original-116"]
+    "sourceNames": ["KushKlub Dispensary & Delivery", "KushKlub NYC Dispensary & Delivery"],
+    "sourceEntryIds": ["original-081", "original-116"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-8258f90e5325",
     "name": "BK Exotic Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "1056 Flatbush Ave, Brooklyn, NY 11226",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1547,13 +1585,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-082",
     "sourceNames": ["BK Exotic Cannabis Dispensary"],
-    "sourceEntryIds": ["original-082"]
+    "sourceEntryIds": ["original-082"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-10de2150cac4",
     "name": "Cannavita Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "30-30 Steinway St, Astoria, NY 11103",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1567,13 +1606,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-083",
     "sourceNames": ["Cannavita Dispensary"],
-    "sourceEntryIds": ["original-083"]
+    "sourceEntryIds": ["original-083"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-55d5d706068e",
     "name": "The Flowery Dispensary Newburgh",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "142 Route 17K, Newburgh, NY 12550",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1587,13 +1627,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-084",
     "sourceNames": ["The Flowery Dispensary Newburgh"],
-    "sourceEntryIds": ["original-084"]
+    "sourceEntryIds": ["original-084"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-0c93f715c29f",
     "name": "Valley Greens",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "939 Central Ave, Peekskill, NY 10566",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1607,13 +1648,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-085",
     "sourceNames": ["Valley Greens"],
-    "sourceEntryIds": ["original-085"]
+    "sourceEntryIds": ["original-085"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-5e4aab7c759a",
     "name": "Two Buds Cannabis Dispensary New York Weed Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "696 E 241st St, Bronx, NY 10470",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1627,7 +1669,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-089",
     "sourceNames": ["Two Buds Cannabis Dispensary New York Weed Delivery"],
-    "sourceEntryIds": ["original-089"]
+    "sourceEntryIds": ["original-089"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-bc644d3ac950",
@@ -1653,7 +1696,7 @@
     "id": "dada-map-399a9a38becc",
     "name": "Grams Cannabis Dispensary & Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "360 Graham Ave, Brooklyn, NY 11211",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1667,13 +1710,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-091",
     "sourceNames": ["Grams Cannabis Dispensary & Delivery"],
-    "sourceEntryIds": ["original-091"]
+    "sourceEntryIds": ["original-091"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-290ffbcae413",
     "name": "Mighty Lucky NYC Cannabis Dispensary & Weed Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "259 Bowery, New York, NY 10002",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1687,13 +1731,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-092",
     "sourceNames": ["Mighty Lucky NYC Cannabis Dispensary & Weed Delivery"],
-    "sourceEntryIds": ["original-092"]
+    "sourceEntryIds": ["original-092"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-498cbf275aef",
     "name": "Weedly NYC",
     "region": "New York City",
-    "address": null,
+    "address": "9 Newkirk Plaza, Brooklyn, NY 11226",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1707,13 +1752,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-093",
     "sourceNames": ["Weedly NYC"],
-    "sourceEntryIds": ["original-093"]
+    "sourceEntryIds": ["original-093"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-8c007f5190e6",
     "name": "Sparkboro",
     "region": "New York City",
-    "address": null,
+    "address": "704 W 177th St, New York, NY 10033",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1727,13 +1773,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-094",
     "sourceNames": ["Sparkboro"],
-    "sourceEntryIds": ["original-094"]
+    "sourceEntryIds": ["original-094"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-4f8eeda615d9",
     "name": "Midnight Moon - A Cannabis Store",
     "region": "New York City",
-    "address": null,
+    "address": "1536 Amsterdam Ave, New York, NY 10031",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1747,13 +1794,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-095",
     "sourceNames": ["Midnight Moon - A Cannabis Store"],
-    "sourceEntryIds": ["original-095"]
+    "sourceEntryIds": ["original-095"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-94ce3d8d641b",
     "name": "Sage Seeds Cannabis Dispensary",
     "region": "Long Island",
-    "address": null,
+    "address": "248-15 Union Tpke, Bellerose, NY 11426",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1767,33 +1815,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-096",
     "sourceNames": ["Sage Seeds Cannabis Dispensary"],
-    "sourceEntryIds": ["original-096"]
-  },
-  {
-    "id": "dada-map-ccfdfe82108f",
-    "name": "Black Market Cannabis Dispensary",
-    "region": "Hudson Valley",
-    "address": null,
-    "menuUrl": null,
-    "website": null,
-    "source": "https://dadaexotics.com/locations",
-    "sourceChecked": "2026-11-11",
-    "lastVerified": null,
-    "evidence": "Listed on the map embedded on Dada's original locations page. Current Dada stock has not been independently checked.",
-    "menuEvidenceSource": null,
-    "license": null,
-    "latitude": 41.7058598,
-    "longitude": -73.9359362,
-    "coordinateSource": "Dada original website map, checked 2026-11-11",
-    "legacyMapId": "ny-097",
-    "sourceNames": ["Black Market Cannabis Dispensary"],
-    "sourceEntryIds": ["original-097"]
+    "sourceEntryIds": ["original-096"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-08dbf13d8001",
     "name": "Starlife Dispensary White Plains",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "1 Hall Ave, White Plains, NY 10603",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1807,7 +1836,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-098",
     "sourceNames": ["Starlife Dispensary White Plains"],
-    "sourceEntryIds": ["original-098"]
+    "sourceEntryIds": ["original-098"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "canna-buddha-bayside",
@@ -1833,7 +1863,7 @@
     "id": "dada-map-a5b16cc781df",
     "name": "OC Dispensary Brooklyn",
     "region": "New York City",
-    "address": null,
+    "address": "769 Franklin Ave, Brooklyn, NY 11238",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1847,13 +1877,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-100",
     "sourceNames": ["OC Dispensary Brooklyn"],
-    "sourceEntryIds": ["original-100"]
+    "sourceEntryIds": ["original-100"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-299e85a87821",
     "name": "Cannabis Huts Dispensary",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "165 S Plank Rd, Newburgh, NY 12550",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1867,13 +1898,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-101",
     "sourceNames": ["Cannabis Huts Dispensary"],
-    "sourceEntryIds": ["original-101"]
+    "sourceEntryIds": ["original-101"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-967347d2a843",
     "name": "Cannabis Huts Dispensary Poughkeepsie",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "4 Taft Ave, Poughkeepsie, NY 12603",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1887,7 +1919,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-102",
     "sourceNames": ["Cannabis Huts Dispensary Poughkeepsie"],
-    "sourceEntryIds": ["original-102"]
+    "sourceEntryIds": ["original-102"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "the-vault-staten-island",
@@ -1899,7 +1932,7 @@
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
     "lastVerified": "2026-11-01",
-    "evidence": "Retailer\u2019s Dada brand menu publicly displayed multiple Dada Exotics SKUs with prices and add-to-cart controls.",
+    "evidence": "Retailer’s Dada brand menu publicly displayed multiple Dada Exotics SKUs with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://thevaultsi.com/stores/the-vault-staten-island/brands/dada",
     "license": "OCM-RETL-24-000103",
     "latitude": 40.598907,
@@ -1919,7 +1952,7 @@
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
     "lastVerified": "2026-11-01",
-    "evidence": "Retailer\u2019s Dada brand menu publicly listed multiple Dada flower products with prices and add-to-cart controls.",
+    "evidence": "Retailer’s Dada brand menu publicly listed multiple Dada flower products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://strongstrains.com/stores/strong-strains/brands/dada",
     "license": "OCM-CAURD-25-000272",
     "latitude": 40.898152,
@@ -1933,7 +1966,7 @@
     "id": "dada-map-dc34f8386543",
     "name": "Long Island Cannabis Club",
     "region": "Long Island",
-    "address": null,
+    "address": "94 E Industry Ct, Deer Park, NY 11729",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1947,13 +1980,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-105",
     "sourceNames": ["Long Island Cannabis Club"],
-    "sourceEntryIds": ["original-105"]
+    "sourceEntryIds": ["original-105"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-ed0d9c5e67d5",
     "name": "Gotham Buds",
     "region": "New York City",
-    "address": null,
+    "address": "248 W 125th St, New York, NY 10027",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1967,13 +2001,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-106",
     "sourceNames": ["Gotham Buds"],
-    "sourceEntryIds": ["original-106"]
+    "sourceEntryIds": ["original-106"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-367a3f4ea9cf",
     "name": "Quality Roots Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "330 Tompkins Ave, Brooklyn, NY 11216",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1987,13 +2022,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-107",
     "sourceNames": ["Quality Roots Dispensary"],
-    "sourceEntryIds": ["original-107"]
+    "sourceEntryIds": ["original-107"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-57eff508d533",
     "name": "Green Flower Wellness Ozone Park",
     "region": "New York City",
-    "address": null,
+    "address": "85-08 Pitkin Ave, Ozone Park, NY 11417",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2007,13 +2043,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-108",
     "sourceNames": ["Green Flower Wellness Ozone Park"],
-    "sourceEntryIds": ["original-108"]
+    "sourceEntryIds": ["original-108"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-a7a4ff530d2a",
     "name": "Green Flower Wellness Licensed Cannabis Dispensary",
     "region": "Long Island",
-    "address": null,
+    "address": "270-01 Hillside Ave, Glen Oaks, NY 11004",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2026,17 +2063,15 @@
     "longitude": -73.7004877,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-109",
-    "sourceNames": [
-      "Green Flower Wellness Licensed Cannabis Dispensary",
-      "Green Flower Wellness Licensed Cannabis & Weed Dispensary"
-    ],
-    "sourceEntryIds": ["original-109", "original-150"]
+    "sourceNames": ["Green Flower Wellness Licensed Cannabis Dispensary", "Green Flower Wellness Licensed Cannabis & Weed Dispensary"],
+    "sourceEntryIds": ["original-109", "original-150"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-05b6f4ff655f",
     "name": "Canna Blooms Cannabis Dispensary & Delivery",
     "region": "Long Island",
-    "address": null,
+    "address": "2400 N Ocean Ave, Farmingville, NY 11738",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2050,13 +2085,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-110",
     "sourceNames": ["Canna Blooms Cannabis Dispensary & Delivery"],
-    "sourceEntryIds": ["original-110"]
+    "sourceEntryIds": ["original-110"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-5f6ba14a616b",
     "name": "Hampton Premium Green",
     "region": "Long Island",
-    "address": null,
+    "address": "978 Montauk Hwy, Water Mill, NY 11976",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2070,13 +2106,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-111",
     "sourceNames": ["Hampton Premium Green"],
-    "sourceEntryIds": ["original-111"]
+    "sourceEntryIds": ["original-111"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-95108f9df84d",
     "name": "Toke Cannabis Dispensary & Delivery",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "2 S Central Ave, Spring Valley, NY 10977",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2090,13 +2127,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-112",
     "sourceNames": ["Toke Cannabis Dispensary & Delivery"],
-    "sourceEntryIds": ["original-112"]
+    "sourceEntryIds": ["original-112"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-15da7a40d951",
     "name": "Chelsea Cannabis Co.",
     "region": "New York City",
-    "address": null,
+    "address": "104 7th Ave, New York, NY 10011",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2110,13 +2148,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-113",
     "sourceNames": ["Chelsea Cannabis Co."],
-    "sourceEntryIds": ["original-113"]
+    "sourceEntryIds": ["original-113"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-de6d7da35e70",
     "name": "New Metro Cannabis Dispensary & Weed Delivery NYC",
     "region": "New York City",
-    "address": null,
+    "address": "221-50 Horace Harding Expy, Bayside, NY 11364",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2130,13 +2169,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-114",
     "sourceNames": ["New Metro Cannabis Dispensary & Weed Delivery NYC"],
-    "sourceEntryIds": ["original-114"]
+    "sourceEntryIds": ["original-114"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7273c3bb1ff3",
     "name": "The Joint Venture Cannabis Dispensary & Express Delivery",
     "region": "Long Island",
-    "address": null,
+    "address": "2 Munsell Rd, Medford, NY 11763",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2150,13 +2190,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-115",
     "sourceNames": ["The Joint Venture Cannabis Dispensary & Express Delivery"],
-    "sourceEntryIds": ["original-115"]
+    "sourceEntryIds": ["original-115"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7f29e83ec326",
     "name": "Carnegie Hill Cannabis Co.",
     "region": "New York City",
-    "address": null,
+    "address": "1720 2nd Ave, New York, NY 10128",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2170,13 +2211,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-118",
     "sourceNames": ["Carnegie Hill Cannabis Co."],
-    "sourceEntryIds": ["original-118"]
+    "sourceEntryIds": ["original-118"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-b717ac277662",
     "name": "Good Life Collective Cannabis Dispensary & Weed Delivery Rochester",
     "region": "Upstate NY",
-    "address": null,
+    "address": "155 Monroe Ave, Rochester, NY 14607",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2189,10 +2231,9 @@
     "longitude": -77.6014975,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-119",
-    "sourceNames": [
-      "Good Life Collective Cannabis Dispensary & Weed Delivery Rochester"
-    ],
-    "sourceEntryIds": ["original-119"]
+    "sourceNames": ["Good Life Collective Cannabis Dispensary & Weed Delivery Rochester"],
+    "sourceEntryIds": ["original-119"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-1b09524fa236",
@@ -2231,16 +2272,14 @@
     "longitude": -78.8775519,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-121",
-    "sourceNames": [
-      "Good Life Collective Cannabis Dispensary & Weed Delivery Buffalo"
-    ],
+    "sourceNames": ["Good Life Collective Cannabis Dispensary & Weed Delivery Buffalo"],
     "sourceEntryIds": ["original-121"]
   },
   {
     "id": "dada-map-bc2a3111b70a",
     "name": "Fire Escape",
     "region": "New York City",
-    "address": null,
+    "address": "103 Avenue A, New York, NY 10009",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2254,13 +2293,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-123",
     "sourceNames": ["Fire Escape"],
-    "sourceEntryIds": ["original-123"]
+    "sourceEntryIds": ["original-123"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-7203400a48a8",
     "name": "FUMI Dispensary",
     "region": "Long Island",
-    "address": null,
+    "address": "217-12 Hempstead Ave, Queens Village, NY 11429",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2274,13 +2314,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-124",
     "sourceNames": ["FUMI Dispensary"],
-    "sourceEntryIds": ["original-124"]
+    "sourceEntryIds": ["original-124"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-38278930a006",
     "name": "Misha's Flower Shop - Cannabis Dispensary and Weed Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "299 Knickerbocker Ave, Brooklyn, NY 11237",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2293,16 +2334,15 @@
     "longitude": -73.9234802,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-125",
-    "sourceNames": [
-      "Misha's Flower Shop - Cannabis Dispensary and Weed Delivery"
-    ],
-    "sourceEntryIds": ["original-125"]
+    "sourceNames": ["Misha's Flower Shop - Cannabis Dispensary and Weed Delivery"],
+    "sourceEntryIds": ["original-125"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-788167517b73",
     "name": "Beleaf Cannabis Dispensary & Delivery - Brooklyn",
     "region": "New York City",
-    "address": null,
+    "address": "1077 Atlantic Ave, Brooklyn, NY 11238",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2316,13 +2356,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-127",
     "sourceNames": ["Beleaf Cannabis Dispensary & Delivery - Brooklyn"],
-    "sourceEntryIds": ["original-127"]
+    "sourceEntryIds": ["original-127"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-494135c2fb21",
     "name": "Beleaf Cannabis Dispensary & Delivery - Calverton",
     "region": "Long Island",
-    "address": null,
+    "address": "4462 Middle Country Rd, Calverton, NY 11933",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2336,13 +2377,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-128",
     "sourceNames": ["Beleaf Cannabis Dispensary & Delivery - Calverton"],
-    "sourceEntryIds": ["original-128"]
+    "sourceEntryIds": ["original-128"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-c7da05e11024",
     "name": "Garden Club Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "227 Smith St, Brooklyn, NY 11231",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2356,13 +2398,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-129",
     "sourceNames": ["Garden Club Dispensary"],
-    "sourceEntryIds": ["original-129"]
+    "sourceEntryIds": ["original-129"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-90e8f80af3ad",
     "name": "Brown Budda New York",
     "region": "Long Island",
-    "address": null,
+    "address": "1533 County Road 39, Southampton, NY 11968",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2376,13 +2419,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-130",
     "sourceNames": ["Brown Budda New York"],
-    "sourceEntryIds": ["original-130"]
+    "sourceEntryIds": ["original-130"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-4405d70f9c03",
     "name": "Terminal 420 Dispensary",
     "region": "Long Island",
-    "address": null,
+    "address": "247-14 S Conduit Ave, Rosedale, NY 11422",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2396,13 +2440,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-131",
     "sourceNames": ["Terminal 420 Dispensary"],
-    "sourceEntryIds": ["original-131"]
+    "sourceEntryIds": ["original-131"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-dad431332e57",
     "name": "Air City Cannabis",
     "region": "Upstate NY",
-    "address": null,
+    "address": "1707 Oriskany St W, Utica, NY 13502",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2416,13 +2461,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-132",
     "sourceNames": ["Air City Cannabis"],
-    "sourceEntryIds": ["original-132"]
+    "sourceEntryIds": ["original-132"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-9ff39b942b7c",
     "name": "Flynnstoned Cannabis Company",
     "region": "Upstate NY",
-    "address": null,
+    "address": "348 N Goodman St, Rochester, NY 14607",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2436,13 +2482,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-135",
     "sourceNames": ["Flynnstoned Cannabis Company"],
-    "sourceEntryIds": ["original-135"]
+    "sourceEntryIds": ["original-135"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-a6965a65d70d",
     "name": "HighStone",
     "region": "New York City",
-    "address": null,
+    "address": "1938 Clove Rd, Staten Island, NY 10304",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2456,13 +2503,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-136",
     "sourceNames": ["HighStone"],
-    "sourceEntryIds": ["original-136"]
+    "sourceEntryIds": ["original-136"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-4258089eddca",
     "name": "Twenty8Gramz Cannabis Dispensary and Delivery",
     "region": "New York City",
-    "address": null,
+    "address": "2201 Avenue U, Brooklyn, NY 11229",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2476,13 +2524,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-137",
     "sourceNames": ["Twenty8Gramz Cannabis Dispensary and Delivery"],
-    "sourceEntryIds": ["original-137"]
+    "sourceEntryIds": ["original-137"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-62e4334a51ea",
     "name": "The Flowery Dispensary Upper West Side",
     "region": "New York City",
-    "address": null,
+    "address": "2465 Broadway, New York, NY 10025",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2496,13 +2545,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-138",
     "sourceNames": ["The Flowery Dispensary Upper West Side"],
-    "sourceEntryIds": ["original-138"]
+    "sourceEntryIds": ["original-138"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-0d15aee02219",
     "name": "MJ Dispensary",
     "region": "Upstate NY",
-    "address": null,
+    "address": "900 Jefferson Rd Ste 902, Rochester, NY 14623",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2516,7 +2566,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-139",
     "sourceNames": ["MJ Dispensary"],
-    "sourceEntryIds": ["original-139"]
+    "sourceEntryIds": ["original-139"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-f8fa3fd250de",
@@ -2542,7 +2593,7 @@
     "id": "dada-map-6f910661b29a",
     "name": "Jupiter Cafe",
     "region": "Upstate NY",
-    "address": null,
+    "address": "172 N Union St, Olean, NY 14760",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2556,13 +2607,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-141",
     "sourceNames": ["Jupiter Cafe"],
-    "sourceEntryIds": ["original-141"]
+    "sourceEntryIds": ["original-141"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-bfa69f8c8150",
     "name": "Natural Leaf Cannabis Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "98-48 Queens Blvd, Rego Park, NY 11374",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2576,13 +2628,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-142",
     "sourceNames": ["Natural Leaf Cannabis Dispensary"],
-    "sourceEntryIds": ["original-142"]
+    "sourceEntryIds": ["original-142"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-18f9174729be",
     "name": "Bud & Honey NYC Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "241 5th Ave, New York, NY 10016",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2596,13 +2649,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-144",
     "sourceNames": ["Bud & Honey NYC Dispensary"],
-    "sourceEntryIds": ["original-144"]
+    "sourceEntryIds": ["original-144"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-689f1631e278",
     "name": "RNR Dispensary",
     "region": "New York City",
-    "address": null,
+    "address": "21 Gardner Ave, Brooklyn, NY 11237",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2616,13 +2670,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-145",
     "sourceNames": ["RNR Dispensary"],
-    "sourceEntryIds": ["original-145"]
+    "sourceEntryIds": ["original-145"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-d243962d71e7",
     "name": "GAZ Station",
     "region": "New York City",
-    "address": null,
+    "address": "752 Targee St, Staten Island, NY 10304",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2636,13 +2691,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-146",
     "sourceNames": ["GAZ Station"],
-    "sourceEntryIds": ["original-146"]
+    "sourceEntryIds": ["original-146"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-0d8e10a5a3da",
     "name": "Orange County Cannabis Co.",
     "region": "Hudson Valley",
-    "address": null,
+    "address": "1308 Dolsontown Rd Suites 3 & 4, Wawayanda, NY 10940",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2656,13 +2712,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-147",
     "sourceNames": ["Orange County Cannabis Co."],
-    "sourceEntryIds": ["original-147"]
+    "sourceEntryIds": ["original-147"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-ef9af178ca4a",
     "name": "Buffalo Dreams Dispensary",
     "region": "Upstate NY",
-    "address": null,
+    "address": "900 Niagara Falls Blvd, Tonawanda, NY 14223",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2676,13 +2733,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-148",
     "sourceNames": ["Buffalo Dreams Dispensary"],
-    "sourceEntryIds": ["original-148"]
+    "sourceEntryIds": ["original-148"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-111b74cbf83b",
     "name": "The High Life Dispensary",
     "region": "Long Island",
-    "address": null,
+    "address": "1300 Wellwood Ave, West Babylon, NY 11704",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2696,13 +2754,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-149",
     "sourceNames": ["The High Life Dispensary"],
-    "sourceEntryIds": ["original-149"]
+    "sourceEntryIds": ["original-149"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-8261daa0ad0b",
-    "name": "DeMarino\u2019s",
+    "name": "DeMarino’s",
     "region": "Upstate NY",
-    "address": null,
+    "address": "110 Jersey Ave, Port Jervis, NY 12771",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2715,14 +2774,15 @@
     "longitude": -74.6886544,
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-151",
-    "sourceNames": ["DeMarino\u2019s"],
-    "sourceEntryIds": ["original-151"]
+    "sourceNames": ["DeMarino’s"],
+    "sourceEntryIds": ["original-151"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-538bdbed4bde",
     "name": "Happy Munkey Brooklyn",
     "region": "New York City",
-    "address": null,
+    "address": "453 Fulton St, Brooklyn, NY 11201",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2736,13 +2796,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-152",
     "sourceNames": ["Happy Munkey Brooklyn"],
-    "sourceEntryIds": ["original-152"]
+    "sourceEntryIds": ["original-152"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   },
   {
     "id": "dada-map-f490e06c6a77",
     "name": "Happy Munkey",
     "region": "New York City",
-    "address": null,
+    "address": "151 Dyckman St, New York, NY 10040",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2756,6 +2817,7 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-153",
     "sourceNames": ["Happy Munkey"],
-    "sourceEntryIds": ["original-153"]
+    "sourceEntryIds": ["original-153"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08"
   }
 ]

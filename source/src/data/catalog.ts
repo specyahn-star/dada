@@ -134,7 +134,7 @@ export const formatDate = (date: string | null) =>
 export const staticRoutes = [
   { path: "/", title: "Home" },
   { path: "/strains", title: "Strain archive" },
-  { path: "/drops", title: "Current drops" },
+  { path: "/drops", title: "Latest drops" },
   { path: "/releases", title: "Release history" },
   { path: "/collections", title: "Collections" },
   { path: "/collections/exotics", title: "Dada Exotics" },
