@@ -1308,12 +1308,14 @@
     "firstObserved": "2026-10-27",
     "format": "Flower \u00b7 1/8 oz",
     "packaging": null,
-    "status": "listed",
-    "stockistIds": ["strain-stars-farmingdale"],
+    "status": "archival",
+    "stockistIds": [
+      "strain-stars-farmingdale"
+    ],
     "source": "https://strainstarsny.com/stores/strain-stars/product/sour-gusherz-flower",
     "sourceLabel": "Strain Stars Farmingdale menu",
     "labReports": [],
-    "notes": "Listed on the retailer\u2019s Dada menu when checked October 27, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+    "notes": "Listed on the retailer\u2019s Dada menu when checked October 27, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store. Not on the retailer\u2019s Dada menu when rechecked December 15, 2026."
   },
   {
     "id": "listing-rs-11-2026-10-27",
@@ -1326,12 +1328,14 @@
     "firstObserved": "2026-10-27",
     "format": "Flower \u00b7 1/8 oz",
     "packaging": null,
-    "status": "listed",
-    "stockistIds": ["strain-stars-farmingdale"],
+    "status": "archival",
+    "stockistIds": [
+      "strain-stars-farmingdale"
+    ],
     "source": "https://strainstarsny.com/stores/strain-stars/product/rs-11-flower",
     "sourceLabel": "Strain Stars Farmingdale menu",
     "labReports": [],
-    "notes": "Listed on the retailer\u2019s Dada menu when checked October 27, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+    "notes": "Listed on the retailer\u2019s Dada menu when checked October 27, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store. Not on the retailer\u2019s Dada menu when rechecked December 15, 2026."
   },
   {
     "id": "listing-blueberry-haze-2026-10-27",
@@ -1344,11 +1348,133 @@
     "firstObserved": "2026-10-27",
     "format": "Pre-roll \u00b7 1 g",
     "packaging": null,
-    "status": "listed",
-    "stockistIds": ["strain-stars-farmingdale"],
+    "status": "archival",
+    "stockistIds": [
+      "strain-stars-farmingdale"
+    ],
     "source": "https://strainstarsny.com/stores/strain-stars/product/blueberry-haze-pre-roll",
     "sourceLabel": "Strain Stars Farmingdale menu",
     "labReports": [],
-    "notes": "Listed on the retailer\u2019s Dada menu when checked October 27, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+    "notes": "Listed on the retailer\u2019s Dada menu when checked October 27, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store. Not on the retailer\u2019s Dada menu when rechecked December 15, 2026."
+  },
+  {
+    "id": "listing-warheadz-2026-12-15",
+    "strainId": "warheadz",
+    "title": "Warheadz \u2014 Flower \u00b7 1/8 oz",
+    "collection": "exotics",
+    "catalogNumber": null,
+    "batchNumber": null,
+    "releaseDate": null,
+    "firstObserved": "2026-12-15",
+    "format": "Flower \u00b7 1/8 oz",
+    "packaging": null,
+    "status": "listed",
+    "stockistIds": [
+      "elevate-cannabis-mount-vernon"
+    ],
+    "source": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "sourceLabel": "Elevate Cannabis Mount Vernon menu",
+    "labReports": [],
+    "notes": "Listed on the retailer\u2019s Dada menu as \u201cDada Exotics - WarHeadz - 3.5g\u201d when checked December 15, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+  },
+  {
+    "id": "listing-moutai-2026-12-15",
+    "strainId": "moutai",
+    "title": "Moutai \u2014 Flower \u00b7 1/8 oz",
+    "collection": "exotics",
+    "catalogNumber": null,
+    "batchNumber": null,
+    "releaseDate": null,
+    "firstObserved": "2026-12-15",
+    "format": "Flower \u00b7 1/8 oz",
+    "packaging": null,
+    "status": "listed",
+    "stockistIds": [
+      "elevate-cannabis-mount-vernon"
+    ],
+    "source": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "sourceLabel": "Elevate Cannabis Mount Vernon menu",
+    "labReports": [],
+    "notes": "Listed on the retailer\u2019s Dada menu as \u201cDada Exotics - Moutai #2 - 3.5g\u201d when checked December 15, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+  },
+  {
+    "id": "listing-hash-burger-2026-12-15",
+    "strainId": "hash-burger",
+    "title": "Hash Burger \u2014 Flower \u00b7 1/8 oz",
+    "collection": "exotics",
+    "catalogNumber": null,
+    "batchNumber": null,
+    "releaseDate": null,
+    "firstObserved": "2026-12-15",
+    "format": "Flower \u00b7 1/8 oz",
+    "packaging": null,
+    "status": "listed",
+    "stockistIds": [
+      "elevate-cannabis-mount-vernon"
+    ],
+    "source": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "sourceLabel": "Elevate Cannabis Mount Vernon menu",
+    "labReports": [],
+    "notes": "Listed on the retailer\u2019s Dada menu as \u201cDada Exotics - Hash Burger #3 - 3.5g\u201d when checked December 15, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+  },
+  {
+    "id": "listing-drip-n-dots-2026-12-15",
+    "strainId": "drip-n-dots",
+    "title": "Drip N Dots \u2014 Flower \u00b7 1/8 oz",
+    "collection": "exotics",
+    "catalogNumber": null,
+    "batchNumber": null,
+    "releaseDate": null,
+    "firstObserved": "2026-12-15",
+    "format": "Flower \u00b7 1/8 oz",
+    "packaging": null,
+    "status": "listed",
+    "stockistIds": [
+      "elevate-cannabis-mount-vernon"
+    ],
+    "source": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "sourceLabel": "Elevate Cannabis Mount Vernon menu",
+    "labReports": [],
+    "notes": "Listed on the retailer\u2019s Dada menu as \u201cDada Exotics - Drip N Dots - 3.5g\u201d when checked December 15, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+  },
+  {
+    "id": "listing-gorilla-glue-4-2026-12-15",
+    "strainId": "gorilla-glue-4",
+    "title": "Gorilla Glue #4 \u2014 Pre-roll \u00b7 1 g",
+    "collection": "exotics",
+    "catalogNumber": null,
+    "batchNumber": null,
+    "releaseDate": null,
+    "firstObserved": "2026-12-15",
+    "format": "Pre-roll \u00b7 1 g",
+    "packaging": null,
+    "status": "listed",
+    "stockistIds": [
+      "elevate-cannabis-mount-vernon"
+    ],
+    "source": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
+    "sourceLabel": "Elevate Cannabis Mount Vernon menu",
+    "labReports": [],
+    "notes": "Listed on the retailer\u2019s Dada menu as \u201cDada Exotics - Gorilla Glue #4 Pre-roll - 1g\u201d when checked December 15, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
+  },
+  {
+    "id": "listing-blueberry-haze-2026-12-15",
+    "strainId": "blueberry-haze",
+    "title": "Blueberry Haze \u2014 Pre-roll \u00b7 1 g",
+    "collection": "daily",
+    "catalogNumber": null,
+    "batchNumber": null,
+    "releaseDate": null,
+    "firstObserved": "2026-12-15",
+    "format": "Pre-roll \u00b7 1 g",
+    "packaging": null,
+    "status": "listed",
+    "stockistIds": [
+      "strain-stars-farmingdale"
+    ],
+    "source": "https://strainstarsny.com/stores/strain-stars/product/blueberry-haze-pre-roll",
+    "sourceLabel": "Strain Stars Farmingdale menu",
+    "labReports": [],
+    "notes": "Listed on the retailer\u2019s Dada menu as \u201cBlueberry Haze | Pre-Roll\u201d when checked December 15, 2026. This is a dated retailer listing, not live stock or a confirmed new batch. Confirm current availability with the store."
   }
 ]

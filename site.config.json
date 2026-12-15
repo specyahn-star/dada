@@ -1,5 +1,6 @@
 {
-  "_comment": "Launch instrumentation. Fill these in, commit, and the next production build (once CNAME exists) adds them to every page. Draft builds never include them.",
+  "_comment": "Launch settings. siteUrl publishes the github.io link as the real, indexable site (remove it, or add a CNAME, when dadaexotics.com moves over). Analytics/verification tags are added on public builds only; draft builds never include them.",
+  "siteUrl": "https://specyahn-star.github.io/dada",
   "googleSiteVerification": "",
   "bingSiteVerification": "",
   "ga4MeasurementId": "",

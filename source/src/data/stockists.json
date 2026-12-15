@@ -197,7 +197,7 @@
     "website": null,
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-15",
     "evidence": "Retailer’s Dada brand menu publicly listed Dada pre-roll products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://nunaharvest.com/stores/nuna-harvest/brands/da-da-exotics",
     "license": "OCM-CAURD-24-000140",
@@ -447,7 +447,7 @@
     "website": "https://strainstarsny.com/stores/strain-stars/brands/dada",
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-15",
     "evidence": "Retailer’s Dada brand menu publicly listed Dada flower and pre-roll products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://strainstarsny.com/stores/strain-stars/brands/dada",
     "license": "OCM-CAURD-23-000016",
@@ -1264,7 +1264,7 @@
     "website": null,
     "source": "https://dadaexotics.com/locations",
     "sourceChecked": "2026-11-11",
-    "lastVerified": "2026-11-01",
+    "lastVerified": "2026-12-15",
     "evidence": "Retailer’s Dada brand menu publicly displayed multiple Dada products with prices and add-to-cart controls.",
     "menuEvidenceSource": "https://www.elevatecannabisny.com/stores/elivate-ny/brands/dada",
     "license": "NY OCM licensed adult-use retailer",
@@ -1321,7 +1321,7 @@
     "id": "dada-map-bbe53e24af0f",
     "name": "The Unit by Indoor Treez",
     "region": "Long Island",
-    "address": null,
+    "address": "246-01 Jericho Tpke, Bellerose, NY 11426",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1335,7 +1335,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-069",
     "sourceNames": ["The Unit by Indoor Treez"],
-    "sourceEntryIds": ["original-069"]
+    "sourceEntryIds": ["original-069"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-15"
   },
   {
     "id": "dada-map-12e09370dee2",
@@ -1676,7 +1677,7 @@
     "id": "dada-map-bc644d3ac950",
     "name": "Indoor Treez - Fashion Ave",
     "region": "New York City",
-    "address": null,
+    "address": "474 7th Ave, New York, NY 10018",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -1690,7 +1691,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-090",
     "sourceNames": ["Indoor Treez - Fashion Ave"],
-    "sourceEntryIds": ["original-090"]
+    "sourceEntryIds": ["original-090"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-15"
   },
   {
     "id": "dada-map-399a9a38becc",
@@ -2239,7 +2241,7 @@
     "id": "dada-map-1b09524fa236",
     "name": "Good Life Collective Cannabis Dispensary",
     "region": "Upstate NY",
-    "address": null,
+    "address": "230 W Main St, Batavia, NY 14020",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2253,13 +2255,14 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-120",
     "sourceNames": ["Good Life Collective Cannabis Dispensary"],
-    "sourceEntryIds": ["original-120"]
+    "sourceEntryIds": ["original-120"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-15"
   },
   {
     "id": "dada-map-7065d0f5c6e6",
     "name": "Good Life Collective Cannabis Dispensary & Weed Delivery Buffalo",
     "region": "Upstate NY",
-    "address": null,
+    "address": "577 Forest Ave, Buffalo, NY 14222",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2273,7 +2276,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "ny-121",
     "sourceNames": ["Good Life Collective Cannabis Dispensary & Weed Delivery Buffalo"],
-    "sourceEntryIds": ["original-121"]
+    "sourceEntryIds": ["original-121"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-15"
   },
   {
     "id": "dada-map-bc2a3111b70a",
@@ -2573,7 +2577,7 @@
     "id": "dada-map-f8fa3fd250de",
     "name": "SOFACLUB CANNABIS",
     "region": "New York City",
-    "address": null,
+    "address": "229 Avenue B, New York, NY 10009",
     "menuUrl": null,
     "website": null,
     "source": "https://dadaexotics.com/locations",
@@ -2587,7 +2591,8 @@
     "coordinateSource": "Dada original website map, checked 2026-11-11",
     "legacyMapId": "original-140",
     "sourceNames": ["SOFACLUB CANNABIS"],
-    "sourceEntryIds": ["original-140"]
+    "sourceEntryIds": ["original-140"],
+    "addressSource": "NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-15"
   },
   {
     "id": "dada-map-6f910661b29a",

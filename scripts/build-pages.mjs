@@ -9,6 +9,12 @@
 //   * BASE_PATH env var or --base flag overrides both.
 // While served from a sub-path (the draft), every page gets <meta name="robots" content="noindex">
 // so the github.io preview is never indexed in place of dadaexotics.com.
+//
+// Publishing on the github.io link: set "siteUrl" in site.config.json (e.g.
+// "https://specyahn-star.github.io/dada"). The sub-path build then becomes the public
+// site: indexable, with canonicals, sitemap, social tags and structured data pointing
+// at siteUrl, and analytics/verification tags included. Remove siteUrl (or add a
+// CNAME) when the custom domain goes live.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -35,7 +41,21 @@ function detectBase() {
   return `/${repo}`;
 }
 const base = detectBase().replace(/\/+$/, "").replace(/^(?!\/|$)/, "/");
-const isDraft = base !== "";
+const configPath = path.join(repoRoot, "site.config.json");
+const config = fs.existsSync(configPath) ? JSON.parse(fs.readFileSync(configPath, "utf8")) : {};
+const siteUrl = !hasCname && config.siteUrl ? config.siteUrl.replace(/\/+$/, "") : "";
+const isDraft = base !== "" && !siteUrl;
+const ORIGIN = "https://dadaexotics.com";
+// Point absolute dadaexotics.com URLs at the published link. Page URLs get a trailing
+// slash, which is the address GitHub Pages actually serves (avoids canonical → redirect).
+const toSiteUrl = (text) =>
+  !siteUrl
+    ? text
+    : text.replace(/https:\/\/dadaexotics\.com(\/[^\s"'<>)\]]*)?/g, (_, p = "") => {
+        if (p === "" || p === "/") return `${siteUrl}/`;
+        if (/\.[a-z0-9]{2,5}$/i.test(p) || p.endsWith("/") || p.includes("?") || p.includes("#")) return siteUrl + p;
+        return `${siteUrl}${p}/`;
+      });
 
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.cpSync(srcDir, outDir, { recursive: true });
@@ -49,7 +69,7 @@ for (const [from, to] of Object.entries(redirects)) {
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   const target = (base + to) || "/";
-  const canonical = `https://dadaexotics.com${to === "/" ? "/" : to}`;
+  const canonical = toSiteUrl(`https://dadaexotics.com${to === "/" ? "/" : to}`);
   redirectFiles.add(path.join(dir, "index.html"));
   fs.writeFileSync(
     path.join(dir, "index.html"),
@@ -73,8 +93,6 @@ fs.writeFileSync(
 );
 
 // 1c. Launch instrumentation from site.config.json (production builds only).
-const configPath = path.join(repoRoot, "site.config.json");
-const config = fs.existsSync(configPath) ? JSON.parse(fs.readFileSync(configPath, "utf8")) : {};
 const headTags = [];
 if (!isDraft) {
   if (config.googleSiteVerification) headTags.push(`<meta name="google-site-verification" content="${esc(config.googleSiteVerification)}">`);
@@ -98,11 +116,12 @@ function walk(dir) {
     if (entry.isDirectory()) walk(full);
     else if (entry.name.endsWith(".html") && !redirectFiles.has(full)) {
       let html = fs.readFileSync(full, "utf8");
+      if (base) html = html.replace(attr, `$1${base}/`);
       if (isDraft) {
-        html = html.replace(attr, `$1${base}/`);
         html = html.replace(/<meta name="robots" content="[^"]*">/g, "");
         html = html.replace(/<head>/, '<head><meta name="robots" content="noindex,nofollow">');
       }
+      html = toSiteUrl(html);
       if (headTags.length) html = html.replace("</head>", headTags.join("") + "</head>");
       fs.writeFileSync(full, html);
       pages++;
@@ -114,6 +133,12 @@ walk(outDir);
 if (isDraft) {
   // Keep the draft out of search engines entirely.
   fs.writeFileSync(path.join(outDir, "robots.txt"), "User-agent: *\nDisallow: /\n");
+} else if (siteUrl) {
+  // Sitemap, robots and llms.txt list the published link instead of the custom domain.
+  for (const file of ["sitemap.xml", "robots.txt", "llms.txt"]) {
+    const f = path.join(outDir, file);
+    if (fs.existsSync(f)) fs.writeFileSync(f, toSiteUrl(fs.readFileSync(f, "utf8")));
+  }
 }
 
 // 3. GitHub Pages specifics.
@@ -122,7 +147,7 @@ if (hasCname) fs.copyFileSync(cnamePath, path.join(outDir, "CNAME"));
 
 console.log(
   `Built ${pages} HTML pages into ${path.relative(repoRoot, outDir)}/ ` +
-    `(base: "${base || "/"}", ${isDraft ? "draft — noindex" : "production"}, ` +
+    `(base: "${base || "/"}", ${isDraft ? "draft — noindex" : siteUrl ? `public on ${siteUrl}` : "production"}, ` +
     `${Object.keys(redirects).length} redirects${hasCname ? ", CNAME included" : ""}` +
     `${headTags.length ? `, ${headTags.length} analytics/verification tags` : ""})`,
 );

@@ -2,6 +2,12 @@
 
 This is how each item from the team's pre-launch notes is handled. Items marked **(team)** need an account login or a decision from the team.
 
+## Current status (Dec 15, 2026)
+
+The site is public on **https://specyahn-star.github.io/dada/** (`siteUrl` in `site.config.json`): indexable, with canonicals, sitemap, social cards and structured data pointing at that link. When dadaexotics.com moves over, remove `siteUrl` and add the `CNAME` file. Everything then switches to the domain.
+
+Search Console: URL-prefix property for the github.io link, owned by spencer@dadaexotics.com, verified with `site/googled25a591f4664616d.html` (keep that file).
+
 ## Before DNS moves
 
 | # | Note | Status |
@@ -9,11 +15,11 @@ This is how each item from the team's pre-launch notes is handled. Items marked 
 | 1 | Turn on indexing | Automatic. Draft builds (the `/dada/` preview) write `Disallow: /` and add `noindex` to every page. When a `CNAME` file is added, the build switches to production: `robots.txt` allows crawling and points to `https://dadaexotics.com/sitemap.xml` (125 URLs), and the noindex tags are dropped. |
 | 2 | Server-render the strain list | Already done. `/strains` ships all 53 strain cards and links in the HTML on first load. The gallery view is an optional layer that JavaScript adds on top. |
 | 3 | Remove Black Market Cannabis | Done. The state licence register lists it as non-operational. It has been removed from the map, the directory, the JSON-LD and `llms.txt` (now 135 locations). |
-| 4 | Stockist street addresses | 130 of 135 are filled in from NY OCM licence records and retailer listings, each matched to its map pin (checked Dec 8, 2026). Five still show "address not supplied": The Unit by Indoor Treez, Indoor Treez Fashion Ave, Good Life Collective Batavia, Good Life Collective Buffalo and SOFACLUB East Village. **(team)** Please confirm these with the accounts. |
+| 4 | Stockist street addresses | All 135 filled in from NY OCM licence records and retailer listings, each matched to its map pin (last five added Dec 15, 2026). |
 | 4a | Possibly closed stores | **(team)** The OCM register also marks these as non-operational, but they are still listed: Kaya Bliss (8412 3rd Ave, Brooklyn), Culture House (958 Avenue of the Americas) and GAZ Station (752 Targee St, Staten Island). Confirm, then delete them from `source/src/data/stockists.json` and run `python3 scripts/tools/render_stockists.py`. |
 | 5 | 301 redirects from Framer | The Framer sitemap's 61 URLs all resolve on the new site. 52 keep the same path; 9 renamed paths redirect (`site/redirects.json`). The build also writes `_redirects` with true 301s for Cloudflare Pages or Netlify. GitHub Pages can't send 301s, so it uses instant HTML redirects with a canonical tag, which Google treats as a permanent move. **(team)** Send us any URL printed on a QR code that isn't one of the 61 so we can add it. If you want true 301s, put Cloudflare (free plan) in front of GitHub Pages, or host on Cloudflare Pages, which reads `_redirects` directly. |
 | 6 | 21+ age gate | Done. Every page opens the gate until the visitor confirms. It can't be closed with Escape or a click outside. Confirmation is remembered for 30 days. Content stays in the HTML for search engines. |
-| 7 | "In the Rotation" freshness | Relabelled "Latest drop", with the dated note "Latest drop archive · retailer menus checked Oct 27, 2026 · refreshed monthly". The nav and `/drops` now say "Latest drops". **(team)** Refresh `releases.json` monthly (see the README). |
+| 7 | "In the Rotation" freshness | Refreshed Dec 15, 2026 from the Elevate (Mount Vernon) and Strain Stars (Farmingdale) menus; refresh monthly with `scripts/tools/render_drops.py`. Relabelled "Latest drop", with the dated note "Latest drop archive · retailer menus checked Oct 27, 2026 · refreshed monthly". The nav and `/drops` now say "Latest drops". **(team)** Refresh `releases.json` monthly (see the README). |
 | 8 | Structured data and social cards | Every page now has a 1200×630 Open Graph and Twitter card: one per strain (52), plus a brand default and a stockist card (`site/og/`). Strain and release pages have their own meta descriptions. The Organization schema now includes email, contact point, area served, description and slogan. |
 | 9 | Analytics and Search Console | Built in. **(team)** Fill in `site.config.json` (GA4 measurement ID and/or Plausible domain, plus the Google Search Console and Bing verification codes). Production builds add them to every page; draft builds never do. |
 | 10 | COA links logged out | All 59 lab-report links (58 Google Drive + 1 PDF) open without signing in (checked Dec 8, 2026). |
