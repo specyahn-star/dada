@@ -21,7 +21,7 @@ Search Console: URL-prefix property for the github.io link, owned by spencer@dad
 | 6 | 21+ age gate | Done. Every page opens the gate until the visitor confirms. It can't be closed with Escape or a click outside. Confirmation is remembered for 30 days. Content stays in the HTML for search engines. |
 | 7 | "In the Rotation" freshness | Refreshed Dec 15, 2026 from the Elevate (Mount Vernon) and Strain Stars (Farmingdale) menus; refresh monthly with `scripts/tools/render_drops.py`. Relabelled "Latest drop", with the dated note "Latest drop archive · retailer menus checked Oct 27, 2026 · refreshed monthly". The nav and `/drops` now say "Latest drops". **(team)** Refresh `releases.json` monthly (see the README). |
 | 8 | Structured data and social cards | Every page now has a 1200×630 Open Graph and Twitter card: one per strain (52), plus a brand default and a stockist card (`site/og/`). Strain and release pages have their own meta descriptions. The Organization schema now includes email, contact point, area served, description and slogan. |
-| 9 | Analytics and Search Console | Built in. **(team)** Fill in `site.config.json` (GA4 measurement ID and/or Plausible domain, plus the Google Search Console and Bing verification codes). Production builds add them to every page; draft builds never do. |
+| 9 | Analytics and Search Console | Live. GA4 property "dadaexotics website" (G-42E6VYYJLP) in the "Dada Exotics" Analytics account, and a Search Console URL-prefix property, both owned by spencer@dadaexotics.com. Sitemap submitted Dec 15, 2026. |
 | 10 | COA links logged out | All 59 lab-report links (58 Google Drive + 1 PDF) open without signing in (checked Dec 8, 2026). |
 
 ## Launch day
