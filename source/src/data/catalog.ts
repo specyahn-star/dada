@@ -30,6 +30,8 @@ export interface Strain {
   legacyAnchors?: string[];
   legacyVariants?: Strain[];
   archiveNote?: string;
+  /** ISO date the profile entered the archive; newer profiles sort first. */
+  addedOn?: string;
   profileStatus: ProfileStatus;
   commercial: CommercialDetails;
   sourceFacts?: Record<string, string>;
@@ -104,13 +106,17 @@ export const strainById = (id: string) =>
 export const currentReleases = releases.filter(
   (release) => release.status === "listed",
 );
-export const latestStrains = [
-  "peach-ring-gummiez",
-  "drip-n-dots",
-  "warheadz",
-].map(strainById);
+/** Archive order: newest additions first, then highest legacy catalog number. */
+export const archiveOrder = (a: Strain, b: Strain) =>
+  (b.addedOn || "").localeCompare(a.addedOn || "") ||
+  Number(b.legacyNumber || 0) - Number(a.legacyNumber || 0);
+export const latestStrains = [...completeStrains].sort(archiveOrder).slice(0, 3);
 export const collectionNumber = (strain: Strain) =>
-  String(strain.legacyNumber || "—").padStart(2, "0");
+  strain.legacyNumber
+    ? String(strain.legacyNumber).padStart(2, "0")
+    : strain.addedOn
+      ? "NEW"
+      : "—";
 export const strainReleases = (id: string) =>
   releases.filter((release) => release.strainId === id);
 export const releaseStatusLabel = (status: string) =>

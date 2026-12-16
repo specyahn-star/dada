@@ -2,10 +2,10 @@
 import Layout from "../../layouts/Layout.astro";
 import StrainCard from "../../components/StrainCard.astro";
 import CatalogFilters from "../../components/CatalogFilters.astro";
-import { completeStrains, collectionNames } from "../../data/catalog";
+import { archiveOrder, completeStrains, collectionNames } from "../../data/catalog";
 export function getStaticPaths() { return ["exotics", "daily"].map((collection) => ({ params: { collection }, props: { collection } })); }
 const { collection } = Astro.props;
-const entries = completeStrains.filter((strain) => strain.collections.includes(collection)).sort((a, b) => Number(b.legacyNumber || 0) - Number(a.legacyNumber || 0));
+const entries = completeStrains.filter((strain) => strain.collections.includes(collection)).sort(archiveOrder);
 const isDaily = collection === "daily";
 ---
 <Layout title={`${collectionNames[collection]} — The Collection & Strain Library`} description={`Explore the ${collectionNames[collection]} collection: ${entries.length} craft cannabis strain identities with genetics, flavor profiles, terpene notes and release history.`} image={isDaily ? "/manus-storage/campaign-b_763807f1.jpg" : "/manus-storage/campaign-a_b98e72ea.jpg"}>

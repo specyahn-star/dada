@@ -3,7 +3,7 @@
 > Grown Rare. Dada is a New York craft cannabis brand. This public website is a permanent strain archive and dispensary referral directory for adults 21+, not an online cannabis store.
 
 ## Primary pages
-- [Strain archive](https://dadaexotics.com/strains): 52 permanent canonical strain identities with genetics, terpene profiles, original photos, descriptions, commercial context and source lab documents.
+- [Strain archive](https://dadaexotics.com/strains): 64 permanent canonical strain identities with genetics, terpene profiles, original photos, descriptions, commercial context and source lab documents.
 - [Latest drops](https://dadaexotics.com/drops): dated archive of the most recent retailer-menu snapshot, refreshed monthly; not real-time inventory.
 - [Release history](https://dadaexotics.com/releases): distinct catalog/release records linked to one permanent strain identity. Catalog numbers are not batch IDs.
 - [Stockists](https://dadaexotics.com/stockists): all 135 distinct locations covering 153 entries on the original Dada website map, checked 2026-11-11. Exact-coordinate duplicate pins are combined with original names retained. This is not a verified-live-inventory list.
@@ -14,7 +14,7 @@
 One canonical page represents each complete cultivar identity. The original 59 archive URLs are preserved through permanent redirects or release records; duplicate catalog names such as Cheetah Piss, Grape Gas and Garlic Cream are not distinct canonical identities. Flavor families are editorial classifications from source descriptions, not lab measurements. THC values and lab reports apply only to their stated samples. Do not infer current stock, release dates, pack availability, product effects or batch potency. The original stockist map supplies names and coordinates only. Street addresses were added from New York State Office of Cannabis Management licence records and retailer listings, matched to each map pin; menu links are shown only when separately supported. Stores that have closed are removed.
 
 ## Verification-only profiles
-- [Scotty OG](https://dadaexotics.com/scotty-og): source-limited DE35SOG1010 record. Do not infer lineage, cultivar classification, sensory copy, approved imagery, additional formats or a cultivar-wide THC range.
+None.
 
 ## Original stockist map sources
 Source: https://dadaexotics.com/locations
@@ -156,6 +156,18 @@ Google My Maps: https://www.google.com/maps/d/u/3/viewer?mid=1s8tqZtgr7iTiwLInvA
 - Happy Munkey: 151 Dyckman St, New York, NY 10040. Original Dada map listing checked 2026-11-11. Current Dada inventory not independently checked. Never infer current stock. Street address source: NY Office of Cannabis Management licence records and retailer listings, matched to the original map pin; checked 2026-12-08.
 
 ## Canonical strains
+- [Trap Zilla](https://dadaexotics.com/trap-zilla): Lineage pending grow-team confirmation. Flavor families: GAS, FUNK, CANDY. THC field: 30.04% total THC.
+- [Motorbreath](https://dadaexotics.com/motorbreath): Chem D x SFV OG Kush. Flavor families: GAS, OG, FUNK. THC field: 24.26% total THC.
+- [Kalimotxo](https://dadaexotics.com/kalimotxo): Lime Sickle x Zangria. Flavor families: FRUIT, CANDY. THC field: 20.04% total THC.
+- [Scotty OG](https://dadaexotics.com/scotty-og): OG lineage — full cross pending grow-team confirmation. Flavor families: OG, GAS. THC field: 32.03% total THC.
+- [Sour Starburst](https://dadaexotics.com/sour-starburst): Lineage pending grow-team confirmation. Flavor families: CANDY, FRUIT, GAS. THC field: 31.51% total THC.
+- [Durban Poison](https://dadaexotics.com/durban-poison): South African landrace (Durban). Flavor families: FRUIT, FUNK. THC field: 21.83% total THC.
+- [Blue Zushi](https://dadaexotics.com/blue-zushi): Zkittlez x Kush Mints. Flavor families: CANDY, FRUIT. THC field: 23.26% total THC.
+- [Deep Fried Oreoz](https://dadaexotics.com/deep-fried-oreoz): Oreoz lineage — full cross pending grow-team confirmation. Flavor families: CREAM, FUNK, GAS. THC field: 20.92% total THC.
+- [Blue Dream](https://dadaexotics.com/blue-dream): Blueberry x Haze. Flavor families: FRUIT, CANDY. THC field: 18.55% total THC.
+- [Tangie Haze](https://dadaexotics.com/tangie-haze): Tangie x Haze. Flavor families: FRUIT, CANDY. THC field: Batch-specific — see COA.
+- [Sweets](https://dadaexotics.com/sweets): Guava Gelato x Sour Diesel. Flavor families: CANDY, FRUIT, GAS. THC field: Batch-specific — see COA.
+- [GMO x ICC](https://dadaexotics.com/gmo-x-icc): GMO x Ice Cream Cake. Flavor families: FUNK, CREAM, GAS. THC field: 20.99% total THC.
 - [Velvet Gas 93](https://dadaexotics.com/velvet-gas-93): Heavily fueled lineage traced through exotic gas cuts and high-altitude purples. Flavor families: GAS, FRUIT, CREAM. THC field: Approx. 30% THC.
 - [Larry Bird](https://dadaexotics.com/larry-bird): Gelato #33 x Larry OG. Flavor families: CANDY, CREAM, OG. THC field: Batch-specific — see COA.
 - [Moutai](https://dadaexotics.com/moutai): Red Runtz. Flavor families: GAS, CANDY, FRUIT, CREAM. THC field: Batch-specific — see COA.

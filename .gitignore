@@ -5,3 +5,4 @@ source/dist/
 source/.astro/
 .env
 .DS_Store
+__pycache__/

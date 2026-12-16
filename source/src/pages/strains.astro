@@ -2,8 +2,8 @@
 import Layout from "../layouts/Layout.astro";
 import CatalogFilters from "../components/CatalogFilters.astro";
 import StrainCard from "../components/StrainCard.astro";
-import { completeStrains, verificationStrains } from "../data/catalog";
-const ordered = [...completeStrains].sort((a, b) => Number(b.legacyNumber || 0) - Number(a.legacyNumber || 0));
+import { archiveOrder, completeStrains, verificationStrains } from "../data/catalog";
+const ordered = [...completeStrains].sort(archiveOrder);
 const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Dada permanent strain archive", url: "https://dadaexotics.com/strains", mainEntity: { "@type": "ItemList", numberOfItems: ordered.length, itemListElement: ordered.map((strain, index) => ({ "@type": "ListItem", position: index + 1, name: strain.name, url: "https://dadaexotics.com" + strain.path })) } };
 ---
 <Layout title="The Strain Archive — Genetics & Flavors | Dada Exotics" description={`Explore ${ordered.length} permanent Dada strain identities. Search genetics, discover flavor profiles and read original terpene notes, photography and lab reports.`} schema={schema}>

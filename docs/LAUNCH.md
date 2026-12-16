@@ -8,6 +8,17 @@ The site is public on **https://specyahn-star.github.io/dada/** (`siteUrl` in `s
 
 Search Console: URL-prefix property for the github.io link, owned by spencer@dadaexotics.com, verified with `site/googled25a591f4664616d.html` (keep that file).
 
+## Adding new strains
+
+Dec 15, 2026: 12 profiles added from the 12/15 menu (Trap Zilla, Motorbreath, Kalimotxo, Scotty OG, Sour Starburst, Durban Poison, Blue Zushi, Deep Fried Oreoz, Blue Dream, Tangie Haze, Sweets, GMO x ICC). Records carry `addedOn`; the archive sorts newest first (`archiveOrder` in `source/src/data/catalog.ts`), so new strains always lead /strains, the collections and the homepage "Latest archive entries".
+
+To add the next batch:
+1. Put bud-on-white photos in a folder and describe each strain in a copy of `scripts/tools/new_strains_2026_12.py` (copy, terpenes and THC from the batch COA, formats from the menu).
+2. `python3 scripts/tools/add_strains.py --check` (renderer must match the built pages), then without `--check`.
+3. Cutouts: `python3 -I scripts/tools/cutout.py <imgs.json> site site/assets/cutouts <slugs>`; then `og_cards.py`, `git checkout site/og` (keeps existing cards), and `seo_meta.py`.
+
+Still open: photos for Bleu Suede Cookies, G13 Hashplant x Garlic Cookies, GDP x G41, Sour Runtz and Pink Certz (their originals in Drive are over 10 MB); COAs for Tangie Haze and Sweets; grow-team lineage for Trap Zilla, Sour Starburst, Deep Fried Oreoz and Scotty OG.
+
 ## Before DNS moves
 
 | # | Note | Status |
