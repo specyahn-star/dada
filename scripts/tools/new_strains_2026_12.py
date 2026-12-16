@@ -68,7 +68,6 @@ NEW = [
         "terpenes": ["Limonene", "B-Caryophyllene", "Myrcene"], "flavors": ["GAS", "FUNK", "CANDY"],
         "photo": "trap-zilla.jpg", "labReports": [drive("1tPL4XiJm8AyKHnJ41qqM-uS6SymqDjIl")],
         "commercial": {**coa_thc("30.04%", "DE35TZ1010", "October 12, 2026"), "packSizes": ["3.5 g flower"]},
-        "archiveNote": PENDING_NOTE,
     },
     {
         "id": "scotty-og", "name": "Scotty OG", "collections": ["exotics"],
@@ -78,7 +77,6 @@ NEW = [
         "photo": "scotty-og.jpg",
         "labReports": ["https://checkweedny.com/pdfs/1a4-metrc/1A4120300001A94000000976.pdf"],
         "commercial": {**coa_thc("32.03%", "DE35SOG1010", "October 12, 2026", sampled="October 6"), "packSizes": ["3.5 g flower"]},
-        "archiveNote": PENDING_NOTE,
     },
     {
         "id": "durban-poison", "name": "Durban Poison", "collections": ["exotics"],
@@ -96,7 +94,6 @@ NEW = [
         "terpenes": ["Limonene", "Linalool", "Myrcene"], "flavors": ["CANDY", "FRUIT", "GAS"],
         "photo": "sour-starburst.jpg", "labReports": [drive("1tusSXJ-x67dR9VJOwRpFYfTpsKjAANFz")],
         "commercial": {**coa_thc("31.51%", "DE35SS0808", "August 17, 2026"), "packSizes": ["3.5 g flower"]},
-        "archiveNote": PENDING_NOTE,
     },
     {
         "id": "deep-fried-oreoz", "name": "Deep Fried Oreoz", "collections": ["exotics"],
@@ -105,7 +102,6 @@ NEW = [
         "terpenes": ["B-Caryophyllene", "Linalool", "Limonene"], "flavors": ["CREAM", "FUNK", "GAS"],
         "photo": "deep-fried-oreoz.jpg", "labReports": [drive("1nD9TPdEaBEm3zDQPQKU-ljvLE7q-2fPc")],
         "commercial": {**coa_thc("20.92%", "DE35DF0808", "August 17, 2026"), "packSizes": ["3.5 g flower"]},
-        "archiveNote": PENDING_NOTE,
     },
     {
         "id": "blue-zushi", "name": "Blue Zushi", "collections": ["exotics"],
@@ -123,7 +119,6 @@ NEW = [
         "terpenes": ["Limonene", "B-Caryophyllene", "Myrcene"], "flavors": ["CANDY", "CREAM", "GAS"],
         "photo": "bleu-suede-cookies.jpg", "labReports": [drive("1SF2FbY0pwkb24vtFwNfJocJMdO4u2PAm")],
         "commercial": {**coa_thc("31.59%", "DE35BSC0808", "August 17, 2026"), "packSizes": ["3.5 g flower"]},
-        "archiveNote": PENDING_NOTE,
     },
     {
         "id": "blue-dream", "name": "Blue Dream", "collections": ["exotics"],
