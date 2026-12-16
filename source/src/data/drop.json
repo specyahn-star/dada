@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "source": "Dada & Friends wholesale menu, December 15, 2026",
+  "note": "Strains marked new on Dada's December 15, 2026 wholesale menu. S-tier first; within each menu section the newest additions lead.",
+  "items": [
+    {
+      "strainId": "kalimotxo",
+      "tier": "S-Tier",
+      "formats": ["3.5 g flower"]
+    },
+    {
+      "strainId": "motorbreath",
+      "tier": "S-Tier",
+      "formats": ["3.5 g flower"]
+    },
+    {
+      "strainId": "trap-zilla",
+      "tier": "S-Tier",
+      "formats": ["3.5 g flower"]
+    },
+    {
+      "strainId": "scotty-og",
+      "tier": "S-Tier",
+      "formats": ["3.5 g flower"]
+    },
+    {
+      "strainId": "drip-n-dots",
+      "menuName": "Drip N Dots #2",
+      "collection": "exotics",
+      "formats": ["3.5 g flower"]
+    },
+    {
+      "strainId": "durban-poison",
+      "formats": ["3.5 g flower", "14 g pouch"]
+    },
+    {
+      "strainId": "sour-starburst",
+      "formats": ["3.5 g flower"]
+    },
+    {
+      "strainId": "gmo-cookies",
+      "menuName": "GMO",
+      "formats": ["3.5 g flower", "7 g pouch", "14 g pouch"]
+    },
+    {
+      "strainId": "hash-burger",
+      "menuName": "Hash Burger #4",
+      "collection": "exotics",
+      "formats": ["3.5 g flower (Exotics)", "7 g pouch (Daily)"]
+    },
+    {
+      "strainId": "blue-dream",
+      "formats": ["7 g pouch", "14 g pouch"]
+    },
+    {
+      "strainId": "tangie-haze",
+      "formats": ["7 g pouch"]
+    },
+    {
+      "strainId": "sweets",
+      "formats": ["7 g pouch"]
+    },
+    {
+      "strainId": "pink-certz",
+      "formats": ["7 g pouch"]
+    },
+    {
+      "strainId": "sour-runtz",
+      "formats": ["14 g pouch"]
+    },
+    {
+      "strainId": "gmo-x-icc",
+      "formats": ["14 g pouch"]
+    }
+  ]
+}

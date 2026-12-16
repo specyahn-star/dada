@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Re-render everything driven by source/src/data/releases.json in site/:
-the homepage "Latest drop" grid, /drops, /releases, each release page,
+the homepage "Latest drop" grid and /drops (from drop.json), /releases, each release page,
 the release-history table on strain pages, and the sitemap.
 
 Mirrors source/src/pages/{index,drops,[slug]}.astro and releases/*.astro so the
@@ -60,6 +60,34 @@ def drop_card(r, s, stores):
             f'<div class="card-body"><p class="eyebrow">{COLLECTIONS[r["collection"]]}</p><h2>{t(s["name"])}</h2><p>{t(r["format"])}</p><div class="flavor-tags">{tags}</div>'
             f'<dl class="drop-specs"><div><dt>LISTED AT</dt><dd>{t(listed_at)}</dd></div><div><dt>MENU CHECKED</dt><dd>{long_date(r["firstObserved"])}</dd></div></dl>'
             f'<a class="button button-dark" href="{r["source"]}" target="_blank" rel="noopener noreferrer">CHECK RETAILER <span>↗</span></a><a class="text-link" href="{s["path"]}">STRAIN PROFILE ↗</a></div></article>')
+
+
+HOME_DROP_COUNT = 6
+HOME_ASIDE = "New on the Dada menu. S-tier first.<br>The strain stays. The drop moves on."
+DROP_NOTICE = ("<strong>Latest drop — new on the Dada menu, {when}. S-tier first.</strong>"
+               "<p>Strains newly added to Dada's wholesale menu. Not live inventory: each retailer stocks what it orders, "
+               "so confirm availability with your stockist before visiting. Dated retailer listings live in the release history.</p>")
+
+
+def drop_badge(i):
+    return '<span class="card-code mono s-tier">S-TIER · NEW</span>' if i.get("tier") else '<span class="card-code mono">NEW ON THE MENU</span>'
+
+
+def menu_drop_card(i, s, when):
+    col = i.get("collection") or s["collections"][0]
+    eyebrow = COLLECTIONS[col] + (f" · {i['tier']}" if i.get("tier") else "")
+    tags = "".join(f"<span>{f}</span>" for f in s["flavors"][:3])
+    return (f'<article class="drop-card"><a class="card-photo" href="{s["path"]}"><img src="{s["image"]}" alt="{t(s["name"])} flower; Dada\'s original strain photography" width="819" height="1024">{drop_badge(i)}<span class="card-arrow">↗</span></a>'
+            f'<div class="card-body"><p class="eyebrow">{t(eyebrow)}</p><h2>{t(i.get("menuName") or s["name"])}</h2><p>{t(" · ".join(i["formats"]))}</p><div class="flavor-tags">{tags}</div>'
+            f'<dl class="drop-specs"><div><dt>ON THE MENU</dt><dd>{when}</dd></div><div><dt>GENETICS</dt><dd>{t(s["genetics"])}</dd></div></dl>'
+            f'<a class="button button-dark" href="/stockists#verified-directory">FIND IT NEAR YOU <span>↗</span></a><a class="text-link" href="{s["path"]}">STRAIN PROFILE ↗</a></div></article>')
+
+
+def home_card(card, i):
+    card = card.replace('loading="lazy"', 'loading="eager"')
+    if i.get("tier"):
+        card = re.sub(r'<span class="card-code mono">[^<]*</span>', '<span class="card-code mono s-tier">S-TIER</span>', card, count=1)
+    return card
 
 
 def strain_cards():
@@ -153,23 +181,29 @@ def main():
         end = page.index("</div></section>", start)
         p.write_text(page[:start] + "".join(strain_row(r) for r in rows) + page[end:])
 
-    # Drops page
+    # Latest drop (homepage + /drops) comes from data/drop.json: the strains marked
+    # new on Dada's wholesale menu, S-tier first.
+    drop = json.loads((DATA / "drop.json").read_text())
+    when = long_date(drop["date"])
+    items = [(i, strains[i["strainId"]]) for i in drop["items"]]
+
     p = SITE / "drops/index.html"
     page = p.read_text()
     page = re.sub(r'<div class="drop-grid">.*?</div> <div class="archive-invitation">',
-                  lambda m: '<div class="drop-grid">' + "".join(drop_card(r, strains[r["strainId"]], stores_for(r)) for r in listed) + '</div> <div class="archive-invitation">', page, count=1, flags=re.S)
-    page = re.sub(r"retailer menus checked [A-Z][a-z]+ \d+, \d{4}\.", f"retailer menus checked {long_date(latest)}.", page)
+                  lambda m: '<div class="drop-grid">' + "".join(menu_drop_card(i, s, when) for i, s in items) + '</div> <div class="archive-invitation">', page, count=1, flags=re.S)
+    page = re.sub(r'(<div class="notice"><span class="status-dot"></span><div>)<strong>.*?</p>(</div>)',
+                  lambda m: m.group(1) + DROP_NOTICE.format(when=when) + m.group(2), page, count=1, flags=re.S)
     p.write_text(page)
 
-    # Homepage (and /home alias)
     cards = strain_cards()
-    stamp = date.fromisoformat(latest).strftime("%b %-d, %Y").upper()
+    stamp = date.fromisoformat(drop["date"]).strftime("%b %-d, %Y").upper()
     for p in (SITE / "index.html", SITE / "home/index.html"):
         page = p.read_text()
-        grid = "".join(cards[strains[r["strainId"]]["name"]].replace('loading="lazy"', 'loading="eager"') for r in listed)
+        grid = "".join(home_card(cards[s["name"]], i) for i, s in items[:HOME_DROP_COUNT])
         page = re.sub(r'(VIEW THE DROP ARCHIVE <span>↗</span></a></div></div><div class="strain-grid three-col">).*?(</div><div class="section-note mono">)',
                       lambda m: m.group(1) + grid + m.group(2), page, count=1, flags=re.S)
-        page = re.sub(r"RETAILER MENUS CHECKED [A-Z]{3} \d+, \d{4}", f"RETAILER MENUS CHECKED {stamp}", page)
+        page = re.sub(r'(01 / LATEST DROP</p>.*?<div class="heading-aside"><p>).*?(</p>)', lambda m: m.group(1) + HOME_ASIDE + m.group(2), page, count=1, flags=re.S)
+        page = re.sub(r"LATEST DROP ARCHIVE · RETAILER MENUS CHECKED [A-Z]{3} \d+, \d{4}|LATEST DROP · NEW ON THE DADA MENU [A-Z]{3} \d+, \d{4}", f"LATEST DROP · NEW ON THE DADA MENU {stamp}", page)
         p.write_text(page)
 
     # Sitemap

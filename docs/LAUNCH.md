@@ -17,7 +17,11 @@ To add the next batch:
 2. `python3 scripts/tools/add_strains.py --check` (renderer must match the built pages), then without `--check`.
 3. Cutouts: `python3 -I scripts/tools/cutout.py <imgs.json> site site/assets/cutouts <slugs>`; then `og_cards.py`, `git checkout site/og` (keeps existing cards), and `seo_meta.py`.
 
-Genetics show the cross published online, or the strain name alone where none is published. Tangie Haze and Sweets have no batch COA yet: terpene row blank, THC from the menu.
+Genetics: Dada's own name where it is the cross (G13 Hashplant x Garlic Cookies, GDP x G41, GMO x ICC); otherwise the cross published online with the grow-team note, or the strain name alone with the pending note. Tangie Haze and Sweets have no batch COA yet: terpene row blank, THC from the menu. On the menu sheet the newest rows are at the bottom of each section, so new strains are ordered S-tier first, then each section bottom-up.
+
+## Latest drop
+
+The homepage "Latest drop" grid (first 6) and /drops come from `source/src/data/drop.json`: the strains marked (new) on the wholesale menu, S-tier first, then each menu section bottom-up. Edit that file, then run `python3 scripts/tools/render_drops.py`. Dated retailer listings stay in `releases.json` and the /releases history.
 
 ## Before DNS moves
 

@@ -10,3 +10,5 @@ html.age-gate::after {
 }
 html.age-gate:has(#age-dialog[open])::after { content: none; }
 .age-dialog::backdrop { background: rgba(13, 17, 12, 0.94); backdrop-filter: blur(16px); }
+/* Latest drop: S-tier badge */
+.card-code.s-tier{background:var(--acid);border-color:var(--ink);color:var(--ink)}
