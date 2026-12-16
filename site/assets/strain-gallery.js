@@ -8,9 +8,10 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const STORE_KEY = "dada-strain-view";
   const params = new URLSearchParams(location.search);
-  let view = params.get("view") === "gallery" ? "gallery" : "list";
+  // Gallery (Arc) is the default landing view; ?view=list or a List click this visit overrides it.
+  let view = params.get("view") === "list" ? "list" : "gallery";
   try {
-    if (!params.has("view") && localStorage.getItem(STORE_KEY) === "gallery") view = "gallery";
+    if (!params.has("view") && sessionStorage.getItem(STORE_KEY) === "list") view = "list";
   } catch {}
 
   // ---------- Toggle ----------
@@ -44,9 +45,9 @@
     <button type="button" class="sg-nav sg-prev" aria-label="Previous strain">←</button>
     <button type="button" class="sg-nav sg-next" aria-label="Next strain">→</button>
     <div class="sg-modes" role="group" aria-label="Gallery layout">
-      <button type="button" data-layout="skewed" aria-pressed="true">Skewed</button>
+      <button type="button" data-layout="skewed" aria-pressed="false">Skewed</button>
       <button type="button" data-layout="shelf" aria-pressed="false">Shelf</button>
-      <button type="button" data-layout="arc" aria-pressed="false">Arc</button>
+      <button type="button" data-layout="arc" aria-pressed="true">Arc</button>
     </div>
     <button type="button" class="sg-back">← Back</button>
     <div class="sg-info" aria-live="polite">
@@ -150,7 +151,7 @@
     },
   };
   const offsets = { skewed: [-150, 70], shelf: [0, 0], arc: [0, 0] };
-  let layout = "skewed";
+  let layout = "arc";
 
   // ---------- State & render ----------
   let t = 0, target = 0, velocity = 0, dirty = true, raf = 0;
@@ -451,7 +452,7 @@
     stage.hidden = !gallery;
     if (remember) {
       try {
-        localStorage.setItem(STORE_KEY, v);
+        sessionStorage.setItem(STORE_KEY, v);
       } catch {}
     }
     if (gallery) {

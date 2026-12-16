@@ -4,7 +4,7 @@ import { strainById, collectionNames, formatDate } from '../data/catalog';
 import drop from '../data/drop.json';
 const items = drop.items.map((i) => ({ ...i, strain: strainById(i.strainId) }));
 ---
-<Layout title="Latest Drops — Find Dada at NY Stockists | Dada Exotics" description="The newest strains on Dada's wholesale menu, S-tier first. Formats, genetics and permanent strain profiles, with links to New York stockists.">
+<Layout title="Latest Drops — Find Dada at NY Stockists | Dada Exotics" description="The newest strains on Dada's wholesale menu. Formats, genetics and permanent strain profiles, with links to New York stockists.">
   <section class="page-intro"><div class="intro-top mono"><span>SMALL BATCH. IN CIRCULATION.</span><span>THE RELEASE INDEX</span></div><h1>LATEST<br /><span class="muted">DROPS.</span></h1><div class="intro-bottom"><p>Find the flower. Know the genetics.<br />Each release connects back to a permanent strain.</p><a class="text-link" href="/releases">EXPLORE RELEASE HISTORY ↗</a></div></section>
   <section class="section drops-section"><div class="notice"><span class="status-dot"></span><div><strong>Latest drop — new on the Dada menu.</strong><p>Strains newly added to Dada's wholesale menu. Not live inventory: each retailer stocks what it orders, so confirm availability with your stockist before visiting. Dated retailer listings live in the release history.</p></div><a class="text-link" href="/stockists">FIND A STOCKIST ↗</a></div>
     {!items.length && <div class="archive-invitation"><h2>THE NEXT DROP<br />IS AHEAD.</h2><p>No new strains are on the menu right now. Explore the archive or check with your stockist.</p></div>}

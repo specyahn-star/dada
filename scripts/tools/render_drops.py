@@ -63,7 +63,7 @@ def drop_card(r, s, stores):
 
 
 HOME_DROP_COUNT = 6
-HOME_ASIDE = "New on the Dada menu. S-tier first.<br>The strain stays. The drop moves on."
+HOME_ASIDE = "New on the Dada menu.<br>The strain stays. The drop moves on."
 DROP_NOTICE = ("<strong>Latest drop — new on the Dada menu.</strong>"
                "<p>Strains newly added to Dada's wholesale menu. Not live inventory: each retailer stocks what it orders, "
                "so confirm availability with your stockist before visiting. Dated retailer listings live in the release history.</p>")
@@ -203,7 +203,7 @@ def main():
         page = re.sub(r'(VIEW THE DROP ARCHIVE <span>↗</span></a></div></div><div class="strain-grid three-col">).*?(</div><div class="section-note mono">)',
                       lambda m: m.group(1) + grid + m.group(2), page, count=1, flags=re.S)
         page = re.sub(r'(01 / LATEST DROP</p>.*?<div class="heading-aside"><p>).*?(</p>)', lambda m: m.group(1) + HOME_ASIDE + m.group(2), page, count=1, flags=re.S)
-        page = re.sub(r"LATEST DROP ARCHIVE · RETAILER MENUS CHECKED [A-Z]{3} \d+, \d{4}|LATEST DROP · NEW ON THE DADA MENU [A-Z]{3} \d+, \d{4}", f"LATEST DROP · NEW ON THE DADA MENU {stamp}", page)
+        page = re.sub(r"LATEST DROP ARCHIVE · RETAILER MENUS CHECKED [A-Z]{3} \d+, \d{4}|LATEST DROP · NEW ON THE DADA MENU( [A-Z]{3} \d+, \d{4})?", "LATEST DROP · NEW ON THE DADA MENU", page)
         p.write_text(page)
 
     # Sitemap
