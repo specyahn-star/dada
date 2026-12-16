@@ -4,7 +4,7 @@
     "name": "Trap Zilla",
     "path": "/trap-zilla",
     "collections": ["exotics"],
-    "genetics": "Lineage pending grow-team confirmation",
+    "genetics": "Trap Zilla",
     "type": "Indica-dominant hybrid",
     "description": "Trap Zilla is a heavyweight indica hybrid built for impact \u2014 dense, loud, and unapologetically gassy. The jar opens with sharp citrus peel and cracked black pepper over a thick, fuel-soaked funk, with a faint candied sweetness underneath. The smoke is heavy and coating, rolling diesel and earthy spice across the palate before a zesty, lingering finish. The high lands quickly behind the eyes and settles into a deep, full-body calm that holds its ground for hours. Trap Zilla is for seasoned smokers who want their flower big, gassy, and built like a monster.",
     "terpenes": ["Limonene", "B-Caryophyllene", "Myrcene"],
@@ -24,7 +24,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Lineage is not stated here until the grow team confirms it. Type, formats and batch data come from Dada's menu and the linked COA.",
     "addedOn": "2026-12-15"
   },
   {
@@ -52,7 +51,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending.",
     "addedOn": "2026-12-15"
   },
   {
@@ -80,7 +78,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending.",
     "addedOn": "2026-12-15"
   },
   {
@@ -88,7 +85,7 @@
     "name": "Scotty OG",
     "path": "/scotty-og",
     "collections": ["exotics"],
-    "genetics": "OG lineage \u2014 full cross pending grow-team confirmation",
+    "genetics": "Scotty OG",
     "type": "Indica-dominant hybrid",
     "description": "Scotty OG is a classic-leaning indica hybrid with the weight and polish of a true OG \u2014 earthy, sharp, and seriously strong. Its aroma pairs lemon zest and pine with a deep, musky kush base and a pinch of black pepper. The smoke is dense and smooth, coating the palate with earthy gas, citrus rind, and a woody, slightly sweet finish. The high settles in steadily \u2014 calming the mind first, then sinking into a heavy, full-body ease. Scotty OG is for OG loyalists who want old-school character at modern strength.",
     "terpenes": ["Limonene", "B-Caryophyllene", "Myrcene"],
@@ -108,7 +105,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Lineage is not stated here until the grow team confirms it. Type, formats and batch data come from Dada's menu and the linked COA.",
     "addedOn": "2026-12-15",
     "sourceFacts": {
       "batch": "DE35SOG1010",
@@ -117,11 +113,38 @@
     }
   },
   {
+    "id": "g13-hashplant-x-garlic-cookies",
+    "name": "G13 Hashplant x Garlic Cookies",
+    "path": "/g13-hashplant-x-garlic-cookies",
+    "collections": ["exotics"],
+    "genetics": "G13 Hashplant x Garlic Cookies",
+    "type": "Indica-dominant hybrid",
+    "description": "G13 Hashplant x Garlic Cookies is a heavyweight indica hybrid that pairs old-world hash funk with modern savory gas \u2014 dense, pungent, and deeply grounding. The aroma opens with earthy hashish and roasted garlic, lifted by bright citrus rind and a peppery bite. The smoke is thick and resinous, laying down savory spice, sweet earth, and a fuel-tinged finish that lingers on the palate. The high settles in heavy and calm, melting tension from the body while the mind slows into a quiet, contented haze. G13 Hashplant x Garlic Cookies is for connoisseurs who want legacy depth with modern weight.",
+    "terpenes": ["Myrcene", "Limonene", "B-Caryophyllene"],
+    "flavors": ["FUNK", "GAS", "OG"],
+    "image": "/manus-storage/g13-hashplant-x-garlic-cookies_29515201.jpg",
+    "labReports": [
+      "https://drive.google.com/file/d/1Td-SMaTz-ngWUoInZH56o6b7gJOMBHIt/view?usp=drive_link"
+    ],
+    "source": "https://drive.google.com/file/d/1Td-SMaTz-ngWUoInZH56o6b7gJOMBHIt/view?usp=drive_link",
+    "legacyNumber": null,
+    "aliases": [],
+    "legacyAnchors": [],
+    "profileStatus": "complete",
+    "commercial": {
+      "thc": "30.18% total THC",
+      "thcNote": "Green Analytics NY COA for batch DE35GHP0725 (reported July 31, 2026). This is one tested batch, not a cultivar-wide range.",
+      "packSizes": ["3.5 g flower"],
+      "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
+    },
+    "addedOn": "2026-12-15"
+  },
+  {
     "id": "sour-starburst",
     "name": "Sour Starburst",
     "path": "/sour-starburst",
     "collections": ["exotics"],
-    "genetics": "Lineage pending grow-team confirmation",
+    "genetics": "Sour Starburst",
     "type": "Sativa-dominant hybrid",
     "description": "Sour Starburst is a vivid, candy-coated sativa hybrid \u2014 juicy, tangy, and bursting with color. The aroma pops with sour lemon, tropical fruit chews, and a sweet floral perfume, grounded by a faint diesel tang. The smoke is bright and mouthwatering, unwrapping tart citrus candy and ripe fruit before a sugary, slightly sour finish. The high is upbeat and fast \u2014 lifting mood and focus with a buoyant, sociable energy that stays light in the body. Sour Starburst is for flavor chasers who like their day sweet, sour, and full of momentum.",
     "terpenes": ["Limonene", "Linalool", "Myrcene"],
@@ -141,7 +164,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Lineage is not stated here until the grow team confirms it. Type, formats and batch data come from Dada's menu and the linked COA.",
     "addedOn": "2026-12-15"
   },
   {
@@ -169,7 +191,33 @@
       "packSizes": ["3.5 g flower", "14 g pouch"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending.",
+    "addedOn": "2026-12-15"
+  },
+  {
+    "id": "bleu-suede-cookies",
+    "name": "Bleu Suede Cookies",
+    "path": "/bleu-suede-cookies",
+    "collections": ["exotics"],
+    "genetics": "Bleu Suede Cookies",
+    "type": "Hybrid",
+    "description": "Bleu Suede Cookies is a smooth, high-octane hybrid \u2014 plush on the palate and loud in the jar. The nose layers sweet blueberry and vanilla cookie dough over a bright citrus zest and a warm, peppery spice. The smoke is soft and velvety, rolling berry sweetness and buttery cookie into an earthy, gassy finish. The high arrives with a euphoric lift before easing into a relaxed, full-body calm that stays steady for hours. Bleu Suede Cookies is for those who want their dessert strains with real weight behind the flavor.",
+    "terpenes": ["Limonene", "B-Caryophyllene", "Myrcene"],
+    "flavors": ["CANDY", "CREAM", "GAS"],
+    "image": "/manus-storage/bleu-suede-cookies_b1043330.jpg",
+    "labReports": [
+      "https://drive.google.com/file/d/1SF2FbY0pwkb24vtFwNfJocJMdO4u2PAm/view?usp=drive_link"
+    ],
+    "source": "https://drive.google.com/file/d/1SF2FbY0pwkb24vtFwNfJocJMdO4u2PAm/view?usp=drive_link",
+    "legacyNumber": null,
+    "aliases": [],
+    "legacyAnchors": [],
+    "profileStatus": "complete",
+    "commercial": {
+      "thc": "31.59% total THC",
+      "thcNote": "Green Analytics NY COA for batch DE35BSC0808 (reported August 17, 2026). This is one tested batch, not a cultivar-wide range.",
+      "packSizes": ["3.5 g flower"],
+      "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
+    },
     "addedOn": "2026-12-15"
   },
   {
@@ -197,7 +245,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending.",
     "addedOn": "2026-12-15"
   },
   {
@@ -205,7 +252,7 @@
     "name": "Deep Fried Oreoz",
     "path": "/deep-fried-oreoz",
     "collections": ["exotics"],
-    "genetics": "Oreoz lineage \u2014 full cross pending grow-team confirmation",
+    "genetics": "Deep Fried Oreoz",
     "type": "Indica-dominant hybrid",
     "description": "Deep Fried Oreoz is a rich, dessert-heavy indica hybrid \u2014 indulgent, funky, and boardwalk-sweet. Its aroma pairs chocolate cookie dough and vanilla cream with a savory, almost buttery funk and a warm peppery edge. The smoke is thick and decadent, rolling sweet batter and cocoa into an earthy, slightly gassy finish. The high melts in slowly \u2014 loosening the body and quieting the mind into a heavy, contented calm. Deep Fried Oreoz is for late nights and sweet cravings \u2014 dense, decadent, and built to unwind.",
     "terpenes": ["B-Caryophyllene", "Linalool", "Limonene"],
@@ -225,7 +272,6 @@
       "packSizes": ["3.5 g flower"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Lineage is not stated here until the grow team confirms it. Type, formats and batch data come from Dada's menu and the linked COA.",
     "addedOn": "2026-12-15"
   },
   {
@@ -253,7 +299,6 @@
       "packSizes": ["3.5 g flower", "7 g pouch", "14 g pouch"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending.",
     "addedOn": "2026-12-15"
   },
   {
@@ -274,12 +319,11 @@
     "legacyAnchors": [],
     "profileStatus": "complete",
     "commercial": {
-      "thc": "Batch-specific \u2014 see COA",
-      "thcNote": "No batch COA was attributable when this profile was added. Check the current retailer menu or batch COA.",
+      "thc": "30.17% THC",
+      "thcNote": "Dada wholesale menu value, December 15, 2026. Batch-specific.",
       "packSizes": ["7 g pouch"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending. Terpene results will be added from the batch COA.",
     "addedOn": "2026-12-15"
   },
   {
@@ -300,12 +344,11 @@
     "legacyAnchors": [],
     "profileStatus": "complete",
     "commercial": {
-      "thc": "Batch-specific \u2014 see COA",
-      "thcNote": "No batch COA was attributable when this profile was added. Check the current retailer menu or batch COA.",
+      "thc": "23.16% THC",
+      "thcNote": "Dada wholesale menu value, December 15, 2026. Batch-specific.",
       "packSizes": ["7 g pouch"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending. Terpene results will be added from the batch COA.",
     "addedOn": "2026-12-15"
   },
   {
@@ -333,7 +376,87 @@
       "packSizes": ["14 g pouch"],
       "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
     },
-    "archiveNote": "Named on Dada's menu by its cross, GMO x Ice Cream Cake. Genetics shown are the cross commonly published for this cultivar name; grow-team confirmation of Dada's cut is pending.",
+    "addedOn": "2026-12-15"
+  },
+  {
+    "id": "gdp-x-g41",
+    "name": "GDP x G41",
+    "path": "/gdp-x-g41",
+    "collections": ["daily"],
+    "genetics": "Granddaddy Purple x Gelato 41",
+    "type": "Indica-dominant hybrid",
+    "description": "GDP x G41 is a rich, purple-leaning indica hybrid that marries Granddaddy Purple's grape depth with Gelato 41's creamy dessert sweetness. The aroma pours out with ripe grape and dark berries layered over sweet cream and a peppery, earthy base. The smoke is smooth and full, delivering grape candy, vanilla gelato, and a soft spice on the exhale. The high eases in with a warm, happy calm that slowly settles into relaxed, heavy-lidded comfort. GDP x G41 is everyday flower with top-shelf character \u2014 sweet, mellow, and made for winding down.",
+    "terpenes": ["B-Caryophyllene", "Limonene", "Myrcene"],
+    "flavors": ["FRUIT", "CANDY", "CREAM"],
+    "image": "/manus-storage/gdp-x-g41_2efa0fd7.jpg",
+    "labReports": [
+      "https://drive.google.com/file/d/1AERkClk06BtUTMJngf-TlAgIU-iTceW7/view?usp=drive_link"
+    ],
+    "source": "https://drive.google.com/file/d/1AERkClk06BtUTMJngf-TlAgIU-iTceW7/view?usp=drive_link",
+    "legacyNumber": null,
+    "aliases": [],
+    "legacyAnchors": [],
+    "profileStatus": "complete",
+    "commercial": {
+      "thc": "25.92% total THC",
+      "thcNote": "Green Analytics NY COA for batch DD35GDP0725 (reported July 31, 2026). This is one tested batch, not a cultivar-wide range.",
+      "packSizes": ["3.5 g flower"],
+      "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
+    },
+    "addedOn": "2026-12-15"
+  },
+  {
+    "id": "sour-runtz",
+    "name": "Sour Runtz",
+    "path": "/sour-runtz",
+    "collections": ["daily"],
+    "genetics": "Sour Diesel x Runtz",
+    "type": "Hybrid",
+    "description": "Sour Runtz is a candy-and-gas hybrid that splits the difference between East Coast fuel and West Coast sweets. The nose hits with tart citrus and fruity candy over a sharp diesel snap and a warm, peppery spice. The smoke is bright and tangy, rolling sugary fruit into sour lemon gas and an earthy, herbal finish. The high is upbeat and euphoric at first, leveling into a relaxed, easygoing body calm. Sour Runtz is for those who want their candy with a little bite \u2014 sweet, sour, and easy to come back to.",
+    "terpenes": ["B-Caryophyllene", "A-Humulene", "Limonene"],
+    "flavors": ["CANDY", "GAS", "FRUIT"],
+    "image": "/manus-storage/sour-runtz_ae3cf5f0.jpg",
+    "labReports": [
+      "https://drive.google.com/file/d/18w8LuX-Ydrqz-a_F63oqltPQ5laNq0c1/view?usp=drive_link"
+    ],
+    "source": "https://drive.google.com/file/d/18w8LuX-Ydrqz-a_F63oqltPQ5laNq0c1/view?usp=drive_link",
+    "legacyNumber": null,
+    "aliases": [],
+    "legacyAnchors": [],
+    "profileStatus": "complete",
+    "commercial": {
+      "thc": "23.72% total THC",
+      "thcNote": "Green Analytics NY COA for batch DD35SR0725 (reported July 31, 2026). This is one tested batch, not a cultivar-wide range.",
+      "packSizes": ["3.5 g flower", "14 g pouch"],
+      "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
+    },
+    "addedOn": "2026-12-15"
+  },
+  {
+    "id": "pink-certz",
+    "name": "Pink Certz",
+    "path": "/pink-certz",
+    "collections": ["daily"],
+    "genetics": "Grape Gasoline x The Menthol",
+    "type": "Hybrid",
+    "description": "Pink Certz is a crisp, mint-kissed hybrid \u2014 cool, zesty, and unexpectedly fresh. The aroma opens with real lemon peel and cooling menthol over a base of grape fuel and sharp pine. The smoke is clean and bright, delivering citrus, minty sweetness, and a light gassy snap on the finish. The high is clear and energizing up front, lifting mood and focus before easing into a light, relaxed calm. Pink Certz is for those who like their flower fresh, bright, and built for the daytime.",
+    "terpenes": ["Limonene", "B-Caryophyllene", "Myrcene"],
+    "flavors": ["FRUIT", "GAS"],
+    "image": "/manus-storage/pink-certz_bb0f36a7.jpg",
+    "labReports": [
+      "https://drive.google.com/file/d/1iS12jCbihHscR_BZeOQkHptj7jwE9N9i/view?usp=drive_link"
+    ],
+    "source": "https://drive.google.com/file/d/1iS12jCbihHscR_BZeOQkHptj7jwE9N9i/view?usp=drive_link",
+    "legacyNumber": null,
+    "aliases": [],
+    "legacyAnchors": [],
+    "profileStatus": "complete",
+    "commercial": {
+      "thc": "22.46% total THC",
+      "thcNote": "Green Analytics NY COA for batch DD35PC0725 (reported July 31, 2026). This is one tested batch, not a cultivar-wide range.",
+      "packSizes": ["3.5 g flower", "7 g pouch"],
+      "packNote": "Formats on Dada's December 15, 2026 wholesale menu. Retailer availability varies; this is not a live stock claim."
+    },
     "addedOn": "2026-12-15"
   },
   {

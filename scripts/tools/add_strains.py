@@ -94,7 +94,7 @@ def product_ld(s):
         "additionalProperty": [
             {"@type": "PropertyValue", "name": "Genetics", "value": s["genetics"]},
             {"@type": "PropertyValue", "name": "Type", "value": s["type"]},
-            {"@type": "PropertyValue", "name": "Terpene profile", "value": ", ".join(terps) or "Pending batch COA"},
+            {"@type": "PropertyValue", "name": "Terpene profile", "value": ", ".join(terps)},
             {"@type": "PropertyValue", "name": "THC / tested batch", "value": s["commercial"]["thc"]},
             {"@type": "PropertyValue", "name": "Dada formats", "value": ", ".join(s["commercial"]["packSizes"])},
         ],
@@ -103,7 +103,7 @@ def product_ld(s):
 
 def strain_main(s, strains):
     c = s["commercial"]
-    terps = " · ".join(s["terpenes"]) or "Pending batch COA"
+    terps = " · ".join(s["terpenes"])
     flav = "".join(f'<a href="/strains?flavor={f}">{f}</a>' for f in s["flavors"])
     cols = "".join(f'<a href="/collections/{x}">{COLLECTIONS[x]}</a>' for x in s["collections"])
     eyebrow = " / ".join(COLLECTIONS[x] for x in s["collections"])
@@ -162,8 +162,10 @@ def build_records(old_by_id):
             "legacyNumber": None, "aliases": [], "legacyAnchors": [], "profileStatus": "complete",
             "commercial": {"thc": n["commercial"]["thc"], "thcNote": n["commercial"]["thcNote"],
                            "packSizes": n["commercial"]["packSizes"], "packNote": MENU_NOTE},
-            "archiveNote": n["archiveNote"], "addedOn": ADDED_ON,
+            "addedOn": ADDED_ON,
         }
+        if n.get("archiveNote"):
+            rec["archiveNote"] = n["archiveNote"]
         if n["id"] in old_by_id and old_by_id[n["id"]].get("sourceFacts"):
             rec["sourceFacts"] = old_by_id[n["id"]]["sourceFacts"]
         records.append((rec, img, name))
@@ -269,12 +271,13 @@ def main():
                           lambda m: m.group(1) + latest + m.group(2), page, count=1, flags=re.S)
         p.write_text(page)
 
-    # Sitemap: canonical strains sit between static routes and releases (completeStrains order)
+    # Sitemap: canonical strains in completeStrains (JSON) order between static routes and releases
     p = SITE / "sitemap.xml"
     sm = p.read_text()
-    first = re.search(r"<url><loc>https://dadaexotics\.com/" + re.escape(complete[len(new_ids)]["id"]) + "</loc></url>", sm)
-    add = "".join(f"<url><loc>{ORIGIN}/{i}</loc></url>" for i in [s["id"] for s in complete[: len(new_ids)]] if f"{ORIGIN}/{i}</loc>" not in sm)
-    sm = sm[: first.start()] + add + sm[first.start():]
+    ids = {s["id"] for s in strains}
+    sm = re.sub(r"<url><loc>https://dadaexotics\.com/([a-z0-9-]+)</loc></url>", lambda m: "" if m.group(1) in ids else m.group(0), sm)
+    first_release = sm.index(f"<url><loc>{ORIGIN}/releases/")
+    sm = sm[:first_release] + "".join(f"<url><loc>{ORIGIN}{s['path']}</loc></url>" for s in complete) + sm[first_release:]
     p.write_text(sm)
 
     # manus-routes.json: allRoutes = static + strains (JSON order) + releases
@@ -289,7 +292,7 @@ def main():
     p = SITE / "llms.txt"
     txt = p.read_text()
     txt = re.sub(r"\): \d+ permanent canonical strain identities", f"): {n_all} permanent canonical strain identities", txt)
-    txt = re.sub(r"## Verification-only profiles\n.*?\n\n", "", txt, count=1, flags=re.S)
+    txt = re.sub(r"(## Verification-only profiles\n).*?\n\n", lambda m: m.group(1) + "None.\n\n", txt, count=1, flags=re.S)
     lines = "\n".join(f"- [{s['name']}]({ORIGIN}{s['path']}): {s['genetics']}. Flavor families: {', '.join(s['flavors'])}. THC field: {s['commercial']['thc']}." for s in complete)
     txt = re.sub(r"(## Canonical strains\n)(?:- \[.*\n?)+", lambda m: m.group(1) + lines + ("\n" if txt.endswith("\n") else ""), txt, count=1)
     p.write_text(txt)
