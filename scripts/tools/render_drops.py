@@ -64,7 +64,7 @@ def drop_card(r, s, stores):
 
 HOME_DROP_COUNT = 6
 HOME_ASIDE = "New on the Dada menu. S-tier first.<br>The strain stays. The drop moves on."
-DROP_NOTICE = ("<strong>Latest drop — new on the Dada menu, {when}. S-tier first.</strong>"
+DROP_NOTICE = ("<strong>Latest drop — new on the Dada menu.</strong>"
                "<p>Strains newly added to Dada's wholesale menu. Not live inventory: each retailer stocks what it orders, "
                "so confirm availability with your stockist before visiting. Dated retailer listings live in the release history.</p>")
 
