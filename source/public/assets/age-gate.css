@@ -18,3 +18,10 @@ html.age-gate:has(#age-dialog[open])::after { content: none; }
   .page-intro h1.h1-fit{font-size:min(100px,23vw)}
   .wholesale-contact a{font-size:min(42px,9.6vw);overflow-wrap:anywhere}
 }
+@media (max-width:380px){
+  .wholesale-hero h1{font-size:min(90px,20.5vw)}
+}
+@media (max-width:360px){
+  .page-intro h1{font-size:min(100px,26vw)}
+  .about-story h2{font-size:min(56px,15.5vw)}
+}
