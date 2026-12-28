@@ -2,11 +2,15 @@
 
 This is how each item from the team's pre-launch notes is handled. Items marked **(team)** need an account login or a decision from the team.
 
-## Current status (Dec 15, 2026)
+## Current status (Dec 28, 2026)
 
-The site is public on **https://specyahn-star.github.io/dada/** (`siteUrl` in `site.config.json`): indexable, with canonicals, sitemap, social cards and structured data pointing at that link. When dadaexotics.com moves over, remove `siteUrl` and add the `CNAME` file. Everything then switches to the domain.
+**Live on https://dadaexotics.com** since Dec 28, 2026. The `CNAME` file at the repo root switches the build to production: canonicals, sitemap, social cards and structured data all point at dadaexotics.com, and the old github.io link forwards there.
 
-Search Console: URL-prefix property for the github.io link, owned by spencer@dadaexotics.com, verified with `site/googled25a591f4664616d.html` (keep that file).
+- DNS (Hostinger): four `A` records for `@` → 185.199.108–111.153, `www` CNAME → specyahn-star.github.io, TTL 300. MX `SMTP.GOOGLE.COM` untouched. Framer records removed (rollback: `ALIAS @ → sites.framer.app`, `A @ → 31.43.160.6` and `31.43.161.6`).
+- GitHub Pages: custom domain dadaexotics.com, DNS check passed, HTTPS enforced.
+- Search Console: URL-prefix property `https://dadaexotics.com/` owned by spencer@dadaexotics.com, verified with `site/googled25a591f4664616d.html` (keep that file); sitemap submitted, 148 pages discovered. The older github.io property can stay or be removed.
+- GA4 G-42E6VYYJLP: web stream URL set to https://dadaexotics.com.
+- Audit (Dec 28): every page crawled with no broken internal links, anchors or JSON-LD; all 72 COA files open logged-out; no script errors; every page fits 320–390px phones.
 
 ## Adding new strains
 
