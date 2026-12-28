@@ -12,3 +12,9 @@ html.age-gate:has(#age-dialog[open])::after { content: none; }
 .age-dialog::backdrop { background: rgba(13, 17, 12, 0.94); backdrop-filter: blur(16px); }
 /* Latest drop: S-tier badge */
 .card-code.s-tier{background:var(--acid);border-color:var(--ink);color:var(--ink)}
+
+/* Phones: keep the widest headline word and the wholesale email inside the screen. */
+@media (max-width:430px){
+  .page-intro h1.h1-fit{font-size:min(100px,23vw)}
+  .wholesale-contact a{font-size:min(42px,9.6vw);overflow-wrap:anywhere}
+}
